@@ -1513,5 +1513,24 @@
     document.addEventListener("keydown", (e) => { if (e.key === "Escape") maisMenu.classList.remove("aberto"); });
   }
 </script>
+
+<script>
+fetch('ranking.json').then(r=>r.json()).then(d=>{
+  const grade=document.querySelector('.perfil-grid'); if(!grade||!d.perfis) return;
+  const ordem=[d.perfis[1],d.perfis[0],d.perfis[2]].filter(Boolean);
+  grade.innerHTML=ordem.map(p=>`
+    <article class="perfil-card ${p.posicao===1?'primeiro':''}" style="background:${p.cor}">
+      <div class="perfil-banner">${p.banner?`<img src="${p.banner}" alt="">`:''}<span class="perfil-pos">#${p.posicao} no ranking</span></div>
+      <div class="perfil-corpo">
+        <div class="perfil-avatar-linha"><span class="perfil-avatar-wrap"><img class="perfil-avatar" src="${p.avatar}" alt="${p.nome}">${p.decoracao?`<img class="perfil-decoracao" src="${p.decoracao}" alt="">`:''}<span class="perfil-status-dot"></span></span><span class="perfil-status">obsessed.4pp</span></div>
+        <h4 class="perfil-nome">${p.nome}</h4>
+        <p class="perfil-user">${p.username}${p.tag?`<span class="perfil-tag">${p.tagIcone?`<img src="${p.tagIcone}" alt="" style="width:15px;height:15px;vertical-align:-3px;margin-right:5px">`:''}${p.tag}</span>`:''}</p>
+        <p class="perfil-bio">${p.bio}</p>
+        <p class="perfil-stats"><b>${p.tempoCall}</b> em call · <b>#${p.posicao}</b> posição · <b>${p.xp}</b> XP</p>
+        <p class="perfil-desde">Membro da Obsessed desde ${p.desde}</p>
+      </div>
+    </article>`).join('');
+}).catch(()=>{});
+</script>
 </body>
 </html>

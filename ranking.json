@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-23T23:16:42.523Z",
+  "atualizadoEm": "2026-12-23T23:26:23.625Z",
   "perfis": [
     {
       "posicao": 1,
@@ -30,7 +30,7 @@
       "decoracao": null,
       "cor": "linear-gradient(180deg,#232323,#000 60%)",
       "bio": "Sem bio pública no perfil.",
-      "tempoCall": "5h20",
+      "tempoCall": "5h24",
       "xp": 11,
       "nivel": 1,
       "desde": "26/12/2024"
@@ -48,9 +48,77 @@
       "cor": "linear-gradient(180deg,#232323,#000 60%)",
       "bio": "Sem bio pública no perfil.",
       "tempoCall": "1h27",
-      "xp": 0,
+      "xp": 17,
       "nivel": 1,
       "desde": "24/05/2020"
+    },
+    {
+      "posicao": 4,
+      "id": "1557217637451440239",
+      "nome": "Fov rlk",
+      "username": "naomemisturocomosiguais",
+      "avatar": "https://cdn.discordapp.com/avatars/1557217637451440239/877cf09be1aa533b3f4f0318f17f3ed0.png?size=256",
+      "banner": "https://cdn.discordapp.com/banners/1557217637451440239/360b8369d0187c24be52826330003c60.png?size=512",
+      "tag": "RLK",
+      "tagIcone": "https://cdn.discordapp.com/clan-badges/1583499310161461400/518d5b14c12e9f247bf5135da76a729f.png?size=32",
+      "decoracao": "https://cdn.discordapp.com/avatar-decoration-presets/a_13913a00bd9990ab4102a3bf069f0f3f.png?size=160",
+      "cor": "linear-gradient(180deg,#7a1c40,#3d1022 55%,#1c0711)",
+      "bio": "C.e.o dos Rlk<br><a href=\"https://discord.gg/5QaJmY7bu\" target=\"_blank\" rel=\"noopener noreferrer\">discord.gg/5QaJmY7bu</a>",
+      "tempoCall": "53min",
+      "xp": 0,
+      "nivel": 1,
+      "desde": "06/10/2026"
+    },
+    {
+      "posicao": 5,
+      "id": "1572009827306184936",
+      "nome": "Swy",
+      "username": "swyzzw.",
+      "avatar": "https://cdn.discordapp.com/avatars/1572009827306184936/f8943592106d5dfb6875a5aed478d024.png?size=256",
+      "banner": null,
+      "tag": null,
+      "tagIcone": null,
+      "decoracao": null,
+      "cor": "linear-gradient(180deg,#232323,#000 60%)",
+      "bio": "Sem bio pública no perfil.",
+      "tempoCall": "17min",
+      "xp": 0,
+      "nivel": 1,
+      "desde": "16/11/2026"
+    },
+    {
+      "posicao": 6,
+      "id": "1322519675703398503",
+      "nome": "Deixado no passado🚬",
+      "username": "tomylixo",
+      "avatar": "https://cdn.discordapp.com/avatars/1322519675703398503/44aaa490f38a4f9eac7735cd84adde10.png?size=256",
+      "banner": null,
+      "tag": "RLK",
+      "tagIcone": "https://cdn.discordapp.com/clan-badges/1583499310161461400/518d5b14c12e9f247bf5135da76a729f.png?size=32",
+      "decoracao": null,
+      "cor": "linear-gradient(180deg,#232323,#000 60%)",
+      "bio": "Sem bio pública no perfil.",
+      "tempoCall": "7min",
+      "xp": 0,
+      "nivel": 1,
+      "desde": "28/12/2024"
+    },
+    {
+      "posicao": 7,
+      "id": "1312163406400323584",
+      "nome": "MrWest",
+      "username": "alkmihia",
+      "avatar": "https://cdn.discordapp.com/avatars/1312163406400323584/69b50ec86d5e9acf189c4b4704d2e2de.png?size=256",
+      "banner": null,
+      "tag": "Mr",
+      "tagIcone": "https://cdn.discordapp.com/clan-badges/1532160310880768211/03265d08e992400057e83d993438ca96.png?size=32",
+      "decoracao": null,
+      "cor": "linear-gradient(180deg,#232323,#000 60%)",
+      "bio": "Sem bio pública no perfil.",
+      "tempoCall": "0min",
+      "xp": 0,
+      "nivel": 1,
+      "desde": "29/11/2024"
     }
   ]
 }

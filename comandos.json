@@ -1,0 +1,5134 @@
+{
+  "generatedAt": "2026-12-23T19:59:43.469Z",
+  "prefixDefault": "!",
+  "summary": {
+    "prefixCount": 111,
+    "slashCount": 91,
+    "uniqueActiveCount": 114,
+    "disabledCategoryCount": 2,
+    "disabledByCategory": {
+      "TICKET": 2
+    },
+    "errors": []
+  },
+  "categories": {
+    "slash": [
+      {
+        "key": "ADMIN",
+        "label": "Administração",
+        "description": "Configurações gerais do servidor, prefixo, logs e boas-vindas.",
+        "emoji": "⚙",
+        "count": 12
+      },
+      {
+        "key": "ANIME",
+        "label": "Anime",
+        "description": "Reações e interações inspiradas em anime.",
+        "emoji": "✿",
+        "count": 1
+      },
+      {
+        "key": "AUTOMOD",
+        "label": "Automod",
+        "description": "Regras automáticas contra spam, links e menções em massa.",
+        "emoji": "⛨",
+        "count": 3
+      },
+      {
+        "key": "INVITE",
+        "label": "Convites",
+        "description": "Rastreamento de convites e cargos por convites.",
+        "emoji": "✉",
+        "count": 9
+      },
+      {
+        "key": "FUN",
+        "label": "Diversão",
+        "description": "Brincadeiras, fatos, memes e mini-atividades.",
+        "emoji": "☻",
+        "count": 6
+      },
+      {
+        "key": "ECONOMY",
+        "label": "Economia",
+        "description": "Carteira, banco, apostas, esmola e recompensa diária.",
+        "emoji": "◉",
+        "count": 4
+      },
+      {
+        "key": "STATS",
+        "label": "Estatísticas",
+        "description": "XP, nível, rank e métricas reais de MemberStats.",
+        "emoji": "▦",
+        "count": 5
+      },
+      {
+        "key": "IMAGE",
+        "label": "Imagem",
+        "description": "Filtros, sobreposições e geradores de imagem.",
+        "emoji": "▣",
+        "count": 3
+      },
+      {
+        "key": "INFORMATION",
+        "label": "Informação",
+        "description": "Informações de servidor, membros, avatar, banner e rankings.",
+        "emoji": "☰",
+        "count": 5
+      },
+      {
+        "key": "MODERATION",
+        "label": "Moderação",
+        "description": "Banimento, expulsão, avisos, mute em call, lock e slowmode.",
+        "emoji": "⬣",
+        "count": 14
+      },
+      {
+        "key": "MUSIC",
+        "label": "Música",
+        "description": "YouTube, Spotify e SoundCloud, fila, playlists e controles da call.",
+        "emoji": "♪",
+        "count": 14
+      },
+      {
+        "key": "SOCIAL",
+        "label": "Social",
+        "description": "Reputação e interações entre membros.",
+        "emoji": "♥",
+        "count": 1
+      },
+      {
+        "key": "GIVEAWAY",
+        "label": "Sorteios",
+        "description": "Crie e gerencie sorteios no servidor.",
+        "emoji": "★",
+        "count": 1
+      },
+      {
+        "key": "SUGGESTION",
+        "label": "Sugestões",
+        "description": "Envio e moderação de sugestões da comunidade.",
+        "emoji": "✎",
+        "count": 2
+      },
+      {
+        "key": "UTILITY",
+        "label": "Utilidades",
+        "description": "Ajuda, tradução, clima, IA Obsessed e utilidades.",
+        "emoji": "⚒",
+        "count": 11
+      }
+    ],
+    "prefix": [
+      {
+        "key": "ADMIN",
+        "label": "Administração",
+        "description": "Configurações gerais do servidor, prefixo, logs e boas-vindas.",
+        "emoji": "⚙",
+        "count": 12
+      },
+      {
+        "key": "ANIME",
+        "label": "Anime",
+        "description": "Reações e interações inspiradas em anime.",
+        "emoji": "✿",
+        "count": 1
+      },
+      {
+        "key": "AUTOMOD",
+        "label": "Automod",
+        "description": "Regras automáticas contra spam, links e menções em massa.",
+        "emoji": "⛨",
+        "count": 3
+      },
+      {
+        "key": "INVITE",
+        "label": "Convites",
+        "description": "Rastreamento de convites e cargos por convites.",
+        "emoji": "✉",
+        "count": 9
+      },
+      {
+        "key": "FUN",
+        "label": "Diversão",
+        "description": "Brincadeiras, fatos, memes e mini-atividades.",
+        "emoji": "☻",
+        "count": 6
+      },
+      {
+        "key": "OWNER",
+        "label": "Dono",
+        "description": "Utilitários exclusivos do dono do bot.",
+        "emoji": "♛",
+        "count": 3
+      },
+      {
+        "key": "ECONOMY",
+        "label": "Economia",
+        "description": "Carteira, banco, apostas, esmola e recompensa diária.",
+        "emoji": "◉",
+        "count": 4
+      },
+      {
+        "key": "STATS",
+        "label": "Estatísticas",
+        "description": "XP, nível, rank e métricas reais de MemberStats.",
+        "emoji": "▦",
+        "count": 5
+      },
+      {
+        "key": "IMAGE",
+        "label": "Imagem",
+        "description": "Filtros, sobreposições e geradores de imagem.",
+        "emoji": "▣",
+        "count": 3
+      },
+      {
+        "key": "INFORMATION",
+        "label": "Informação",
+        "description": "Informações de servidor, membros, avatar, banner e rankings.",
+        "emoji": "☰",
+        "count": 11
+      },
+      {
+        "key": "MODERATION",
+        "label": "Moderação",
+        "description": "Banimento, expulsão, avisos, mute em call, lock e slowmode.",
+        "emoji": "⬣",
+        "count": 24
+      },
+      {
+        "key": "MUSIC",
+        "label": "Música",
+        "description": "YouTube, Spotify e SoundCloud, fila, playlists e controles da call.",
+        "emoji": "♪",
+        "count": 15
+      },
+      {
+        "key": "SOCIAL",
+        "label": "Social",
+        "description": "Reputação e interações entre membros.",
+        "emoji": "♥",
+        "count": 1
+      },
+      {
+        "key": "GIVEAWAY",
+        "label": "Sorteios",
+        "description": "Crie e gerencie sorteios no servidor.",
+        "emoji": "★",
+        "count": 1
+      },
+      {
+        "key": "SUGGESTION",
+        "label": "Sugestões",
+        "description": "Envio e moderação de sugestões da comunidade.",
+        "emoji": "✎",
+        "count": 2
+      },
+      {
+        "key": "UTILITY",
+        "label": "Utilidades",
+        "description": "Ajuda, tradução, clima, IA Obsessed e utilidades.",
+        "emoji": "⚒",
+        "count": 11
+      }
+    ]
+  },
+  "commands": {
+    "slash": [
+      {
+        "name": "addrr",
+        "description": "configurar cargo por reação para a mensagem especificada",
+        "category": "ADMIN",
+        "categoryLabel": "Administração",
+        "categoryEmoji": "⚙",
+        "cooldown": 0,
+        "userPermissions": [
+          "ManageGuild"
+        ],
+        "botPermissions": [],
+        "file": "src/commands/admin/reaction-role/addrr.js",
+        "mode": "slash",
+        "usage": "/addrr <channel> <message_id> <emoji> <role>",
+        "ephemeral": true,
+        "options": [
+          {
+            "name": "channel",
+            "description": "canal onde a mensagem existe",
+            "required": true,
+            "type": 7
+          },
+          {
+            "name": "message_id",
+            "description": "id da mensagem onde os cargos por reação devem ser configurados",
+            "required": true,
+            "type": 3
+          },
+          {
+            "name": "emoji",
+            "description": "emoji a ser usado",
+            "required": true,
+            "type": 3
+          },
+          {
+            "name": "role",
+            "description": "cargo a ser dado pelo emoji selecionado",
+            "required": true,
+            "type": 8
+          }
+        ]
+      },
+      {
+        "name": "autorole",
+        "description": "configurar o cargo dado ao entrar no servidor",
+        "category": "ADMIN",
+        "categoryLabel": "Administração",
+        "categoryEmoji": "⚙",
+        "cooldown": 0,
+        "userPermissions": [
+          "ManageGuild"
+        ],
+        "botPermissions": [],
+        "file": "src/commands/admin/autorole.js",
+        "mode": "slash",
+        "usage": "/autorole add | /autorole remove",
+        "ephemeral": true,
+        "options": [
+          {
+            "name": "add",
+            "description": "configurar o cargo automático",
+            "required": false,
+            "type": 1
+          },
+          {
+            "name": "remove",
+            "description": "desativar o cargo automático",
+            "required": false,
+            "type": 1
+          }
+        ]
+      },
+      {
+        "name": "counter",
+        "description": "configurar canal de contador no servidor",
+        "category": "ADMIN",
+        "categoryLabel": "Administração",
+        "categoryEmoji": "⚙",
+        "cooldown": 0,
+        "userPermissions": [
+          "ManageGuild"
+        ],
+        "botPermissions": [
+          "ManageChannels"
+        ],
+        "file": "src/commands/admin/counter-setup.js",
+        "mode": "slash",
+        "usage": "/counter <type> <name>",
+        "ephemeral": true,
+        "options": [
+          {
+            "name": "type",
+            "description": "tipo de canal do contador",
+            "required": true,
+            "type": 3
+          },
+          {
+            "name": "name",
+            "description": "nome do canal do contador",
+            "required": true,
+            "type": 3
+          }
+        ]
+      },
+      {
+        "name": "embed",
+        "description": "enviar mensagem embutida",
+        "category": "ADMIN",
+        "categoryLabel": "Administração",
+        "categoryEmoji": "⚙",
+        "cooldown": 0,
+        "userPermissions": [
+          "ManageMessages"
+        ],
+        "botPermissions": [],
+        "file": "src/commands/admin/embed.js",
+        "mode": "slash",
+        "usage": "/embed <channel>",
+        "ephemeral": true,
+        "options": [
+          {
+            "name": "channel",
+            "description": "canal para enviar a mensagem embutida",
+            "required": true,
+            "type": 7
+          }
+        ]
+      },
+      {
+        "name": "farewell",
+        "description": "configurar mensagem de despedida",
+        "category": "ADMIN",
+        "categoryLabel": "Administração",
+        "categoryEmoji": "⚙",
+        "cooldown": 0,
+        "userPermissions": [
+          "ManageGuild"
+        ],
+        "botPermissions": [],
+        "file": "src/commands/admin/greeting/farewell.js",
+        "mode": "slash",
+        "usage": "/farewell status | /farewell preview | /farewell channel | /farewell desc | /farewell thumbnail | /farewell color | /farewell footer | /farewell image",
+        "ephemeral": true,
+        "options": [
+          {
+            "name": "status",
+            "description": "ativar ou desativar mensagem de despedida",
+            "required": false,
+            "type": 1
+          },
+          {
+            "name": "preview",
+            "description": "visualizar a mensagem de despedida configurada",
+            "required": false,
+            "type": 1
+          },
+          {
+            "name": "channel",
+            "description": "definir canal de despedida",
+            "required": false,
+            "type": 1
+          },
+          {
+            "name": "desc",
+            "description": "definir descrição do embed",
+            "required": false,
+            "type": 1
+          },
+          {
+            "name": "thumbnail",
+            "description": "configurar miniatura do embed",
+            "required": false,
+            "type": 1
+          },
+          {
+            "name": "color",
+            "description": "definir cor do embed",
+            "required": false,
+            "type": 1
+          },
+          {
+            "name": "footer",
+            "description": "definir rodapé do embed",
+            "required": false,
+            "type": 1
+          },
+          {
+            "name": "image",
+            "description": "definir imagem do embed",
+            "required": false,
+            "type": 1
+          }
+        ]
+      },
+      {
+        "name": "flagtranslation",
+        "description": "configurar tradução por bandeira no servidor",
+        "category": "ADMIN",
+        "categoryLabel": "Administração",
+        "categoryEmoji": "⚙",
+        "cooldown": 0,
+        "userPermissions": [
+          "ManageGuild"
+        ],
+        "botPermissions": [],
+        "file": "src/commands/admin/flag-translation.js",
+        "mode": "slash",
+        "usage": "/flagtranslation <status>",
+        "ephemeral": true,
+        "options": [
+          {
+            "name": "status",
+            "description": "ativado ou desativado",
+            "required": true,
+            "type": 3
+          }
+        ]
+      },
+      {
+        "name": "maxwarn",
+        "description": "definir configuração máxima de avisos",
+        "category": "ADMIN",
+        "categoryLabel": "Administração",
+        "categoryEmoji": "⚙",
+        "cooldown": 0,
+        "userPermissions": [
+          "ManageGuild"
+        ],
+        "botPermissions": [],
+        "file": "src/commands/admin/maxwarn.js",
+        "mode": "slash",
+        "usage": "/maxwarn limit | /maxwarn action",
+        "ephemeral": true,
+        "options": [
+          {
+            "name": "limit",
+            "description": "define o máx. de avisos que um membro pode receber antes de uma ação",
+            "required": false,
+            "type": 1
+          },
+          {
+            "name": "action",
+            "description": "define a ação a ser feita após o limite de avisos",
+            "required": false,
+            "type": 1
+          }
+        ]
+      },
+      {
+        "name": "modlog",
+        "description": "ativar ou desativar registros de moderação",
+        "category": "ADMIN",
+        "categoryLabel": "Administração",
+        "categoryEmoji": "⚙",
+        "cooldown": 0,
+        "userPermissions": [
+          "ManageGuild"
+        ],
+        "botPermissions": [],
+        "file": "src/commands/admin/modlog.js",
+        "mode": "slash",
+        "usage": "/modlog [channel]",
+        "ephemeral": true,
+        "options": [
+          {
+            "name": "channel",
+            "description": "canais para enviar registros de mod",
+            "required": false,
+            "type": 7
+          }
+        ]
+      },
+      {
+        "name": "removerr",
+        "description": "remover reação configurada da mensagem especificada",
+        "category": "ADMIN",
+        "categoryLabel": "Administração",
+        "categoryEmoji": "⚙",
+        "cooldown": 0,
+        "userPermissions": [
+          "ManageGuild"
+        ],
+        "botPermissions": [],
+        "file": "src/commands/admin/reaction-role/removerr.js",
+        "mode": "slash",
+        "usage": "/removerr <channel> <message_id>",
+        "ephemeral": true,
+        "options": [
+          {
+            "name": "channel",
+            "description": "canal onde a mensagem existe",
+            "required": true,
+            "type": 7
+          },
+          {
+            "name": "message_id",
+            "description": "id da mensagem para a qual os cargos por reação foram configurados",
+            "required": true,
+            "type": 3
+          }
+        ]
+      },
+      {
+        "name": "setprefix",
+        "description": "define um novo prefixo para este servidor",
+        "category": "ADMIN",
+        "categoryLabel": "Administração",
+        "categoryEmoji": "⚙",
+        "cooldown": 0,
+        "userPermissions": [
+          "ManageGuild"
+        ],
+        "botPermissions": [],
+        "file": "src/commands/admin/setprefix.js",
+        "mode": "slash",
+        "usage": "/setprefix <newprefix>",
+        "ephemeral": true,
+        "options": [
+          {
+            "name": "newprefix",
+            "description": "o novo prefixo a ser definido",
+            "required": true,
+            "type": 3
+          }
+        ]
+      },
+      {
+        "name": "welcome",
+        "description": "configurar mensagem de boas-vindas",
+        "category": "ADMIN",
+        "categoryLabel": "Administração",
+        "categoryEmoji": "⚙",
+        "cooldown": 0,
+        "userPermissions": [
+          "ManageGuild"
+        ],
+        "botPermissions": [],
+        "file": "src/commands/admin/greeting/welcome.js",
+        "mode": "slash",
+        "usage": "/welcome status | /welcome preview | /welcome channel | /welcome desc | /welcome thumbnail | /welcome color | /welcome footer | /welcome image",
+        "ephemeral": true,
+        "options": [
+          {
+            "name": "status",
+            "description": "ativar ou desativar mensagem de boas-vindas",
+            "required": false,
+            "type": 1
+          },
+          {
+            "name": "preview",
+            "description": "visualizar a mensagem de boas-vindas configurada",
+            "required": false,
+            "type": 1
+          },
+          {
+            "name": "channel",
+            "description": "definir canal de boas-vindas",
+            "required": false,
+            "type": 1
+          },
+          {
+            "name": "desc",
+            "description": "definir descrição do embed",
+            "required": false,
+            "type": 1
+          },
+          {
+            "name": "thumbnail",
+            "description": "configurar miniatura do embed",
+            "required": false,
+            "type": 1
+          },
+          {
+            "name": "color",
+            "description": "definir cor do embed",
+            "required": false,
+            "type": 1
+          },
+          {
+            "name": "footer",
+            "description": "definir rodapé do embed",
+            "required": false,
+            "type": 1
+          },
+          {
+            "name": "image",
+            "description": "definir imagem do embed",
+            "required": false,
+            "type": 1
+          }
+        ]
+      },
+      {
+        "name": "react",
+        "description": "reações de anime",
+        "category": "ANIME",
+        "categoryLabel": "Anime",
+        "categoryEmoji": "✿",
+        "cooldown": 5,
+        "userPermissions": [],
+        "botPermissions": [],
+        "file": "src/commands/anime/react.js",
+        "mode": "slash",
+        "usage": "/react <category>",
+        "ephemeral": false,
+        "options": [
+          {
+            "name": "category",
+            "description": "tipo de reação",
+            "required": true,
+            "type": 3
+          }
+        ]
+      },
+      {
+        "name": "anti",
+        "description": "gerencia várias configurações de moderação automática do servidor",
+        "category": "AUTOMOD",
+        "categoryLabel": "Automod",
+        "categoryEmoji": "⛨",
+        "cooldown": 0,
+        "userPermissions": [
+          "ManageGuild"
+        ],
+        "botPermissions": [],
+        "file": "src/commands/admin/automod/anti.js",
+        "mode": "slash",
+        "usage": "/anti ghostping | /anti spam | /anti massmention",
+        "ephemeral": true,
+        "options": [
+          {
+            "name": "ghostping",
+            "description": "detecta e registra menções fantasmas no seu servidor",
+            "required": false,
+            "type": 1
+          },
+          {
+            "name": "spam",
+            "description": "ativar ou desativar detecção de antispam",
+            "required": false,
+            "type": 1
+          },
+          {
+            "name": "massmention",
+            "description": "ativa ou desativa a detecção de menções em massa",
+            "required": false,
+            "type": 1
+          }
+        ]
+      },
+      {
+        "name": "autodelete",
+        "description": "gerencia as configurações de exclusão automática do servidor",
+        "category": "AUTOMOD",
+        "categoryLabel": "Automod",
+        "categoryEmoji": "⛨",
+        "cooldown": 0,
+        "userPermissions": [
+          "ManageGuild"
+        ],
+        "botPermissions": [],
+        "file": "src/commands/admin/automod/autodelete.js",
+        "mode": "slash",
+        "usage": "/autodelete attachments | /autodelete invites | /autodelete links | /autodelete maxlines",
+        "ephemeral": true,
+        "options": [
+          {
+            "name": "attachments",
+            "description": "permitir ou proibir anexos na mensagem",
+            "required": false,
+            "type": 1
+          },
+          {
+            "name": "invites",
+            "description": "permite ou proíbe convites do Discord em mensagens",
+            "required": false,
+            "type": 1
+          },
+          {
+            "name": "links",
+            "description": "permitir ou proibir links na mensagem",
+            "required": false,
+            "type": 1
+          },
+          {
+            "name": "maxlines",
+            "description": "define o máximo de linhas permitidas por mensagem",
+            "required": false,
+            "type": 1
+          }
+        ]
+      },
+      {
+        "name": "automod",
+        "description": "várias configurações de moderação automática",
+        "category": "AUTOMOD",
+        "categoryLabel": "Automod",
+        "categoryEmoji": "⛨",
+        "cooldown": 0,
+        "userPermissions": [
+          "ManageGuild"
+        ],
+        "botPermissions": [],
+        "file": "src/commands/admin/automod/automod.js",
+        "mode": "slash",
+        "usage": "/automod status | /automod strikes | /automod action | /automod debug | /automod whitelist | /automod whitelistadd | /automod whitelistremove",
+        "ephemeral": true,
+        "options": [
+          {
+            "name": "status",
+            "description": "verifica a configuração de moderação automática",
+            "required": false,
+            "type": 1
+          },
+          {
+            "name": "strikes",
+            "description": "define o número máximo de infrações antes de sofrer uma ação",
+            "required": false,
+            "type": 1
+          },
+          {
+            "name": "action",
+            "description": "definir ação após receber o limite de punições",
+            "required": false,
+            "type": 1
+          },
+          {
+            "name": "debug",
+            "description": "ativa/desativa a moderação automática para mensagens enviadas por administradores e moderadores",
+            "required": false,
+            "type": 1
+          },
+          {
+            "name": "whitelist",
+            "description": "ver canais na lista branca",
+            "required": false,
+            "type": 1
+          },
+          {
+            "name": "whitelistadd",
+            "description": "adicionar um canal à lista branca",
+            "required": false,
+            "type": 1
+          },
+          {
+            "name": "whitelistremove",
+            "description": "remover um canal da lista branca",
+            "required": false,
+            "type": 1
+          }
+        ]
+      },
+      {
+        "name": "addinvites",
+        "description": "adiciona convites a um membro",
+        "category": "INVITE",
+        "categoryLabel": "Convites",
+        "categoryEmoji": "✉",
+        "cooldown": 0,
+        "userPermissions": [
+          "ManageGuild"
+        ],
+        "botPermissions": [
+          "EmbedLinks"
+        ],
+        "file": "src/commands/invites/addinvites.js",
+        "mode": "slash",
+        "usage": "/addinvites <user> <invites>",
+        "ephemeral": false,
+        "options": [
+          {
+            "name": "user",
+            "description": "o usuário que receberá os convites",
+            "required": true,
+            "type": 6
+          },
+          {
+            "name": "invites",
+            "description": "o número de convites para dar",
+            "required": true,
+            "type": 4
+          }
+        ]
+      },
+      {
+        "name": "invitecodes",
+        "description": "lista todos os seus códigos de convite neste servidor",
+        "category": "INVITE",
+        "categoryLabel": "Convites",
+        "categoryEmoji": "✉",
+        "cooldown": 0,
+        "userPermissions": [],
+        "botPermissions": [
+          "EmbedLinks",
+          "ManageGuild"
+        ],
+        "file": "src/commands/invites/invitecodes.js",
+        "mode": "slash",
+        "usage": "/invitecodes [user]",
+        "ephemeral": false,
+        "options": [
+          {
+            "name": "user",
+            "description": "o usuário para buscar os códigos de convite",
+            "required": false,
+            "type": 6
+          }
+        ]
+      },
+      {
+        "name": "inviter",
+        "description": "mostra informações de quem convvidou",
+        "category": "INVITE",
+        "categoryLabel": "Convites",
+        "categoryEmoji": "✉",
+        "cooldown": 0,
+        "userPermissions": [],
+        "botPermissions": [
+          "EmbedLinks"
+        ],
+        "file": "src/commands/invites/inviter.js",
+        "mode": "slash",
+        "usage": "/inviter [user]",
+        "ephemeral": false,
+        "options": [
+          {
+            "name": "user",
+            "description": "o usuário para buscar informações de quem o convidou",
+            "required": false,
+            "type": 6
+          }
+        ]
+      },
+      {
+        "name": "inviterank",
+        "description": "configura cargos por convite",
+        "category": "INVITE",
+        "categoryLabel": "Convites",
+        "categoryEmoji": "✉",
+        "cooldown": 0,
+        "userPermissions": [
+          "ManageGuild"
+        ],
+        "botPermissions": [],
+        "file": "src/commands/invites/inviterank.js",
+        "mode": "slash",
+        "usage": "/inviterank add | /inviterank remove",
+        "ephemeral": true,
+        "options": [
+          {
+            "name": "add",
+            "description": "adiciona um novo cargo por convite",
+            "required": false,
+            "type": 1
+          },
+          {
+            "name": "remove",
+            "description": "remove um cargo por convite configurado anteriormente",
+            "required": false,
+            "type": 1
+          }
+        ]
+      },
+      {
+        "name": "inviteranks",
+        "description": "mostra os cargos por convite configurados neste servidor",
+        "category": "INVITE",
+        "categoryLabel": "Convites",
+        "categoryEmoji": "✉",
+        "cooldown": 0,
+        "userPermissions": [],
+        "botPermissions": [
+          "EmbedLinks"
+        ],
+        "file": "src/commands/invites/inviteranks.js",
+        "mode": "slash",
+        "usage": "/inviteranks",
+        "ephemeral": false,
+        "options": []
+      },
+      {
+        "name": "invites",
+        "description": "mostra o número de convites neste servidor",
+        "category": "INVITE",
+        "categoryLabel": "Convites",
+        "categoryEmoji": "✉",
+        "cooldown": 0,
+        "userPermissions": [],
+        "botPermissions": [
+          "EmbedLinks"
+        ],
+        "file": "src/commands/invites/invites.js",
+        "mode": "slash",
+        "usage": "/invites [user]",
+        "ephemeral": false,
+        "options": [
+          {
+            "name": "user",
+            "description": "o usuário para ver os convites",
+            "required": false,
+            "type": 6
+          }
+        ]
+      },
+      {
+        "name": "invitesimport",
+        "description": "adicionar convites existentes do servidor aos usuários",
+        "category": "INVITE",
+        "categoryLabel": "Convites",
+        "categoryEmoji": "✉",
+        "cooldown": 0,
+        "userPermissions": [
+          "ManageGuild"
+        ],
+        "botPermissions": [
+          "ManageGuild"
+        ],
+        "file": "src/commands/invites/invitesimport.js",
+        "mode": "slash",
+        "usage": "/invitesimport [user]",
+        "ephemeral": false,
+        "options": [
+          {
+            "name": "user",
+            "description": "o usuário para importar convites",
+            "required": false,
+            "type": 6
+          }
+        ]
+      },
+      {
+        "name": "invitetracker",
+        "description": "ativar ou desativar o rastreamento de convites no servidor",
+        "category": "INVITE",
+        "categoryLabel": "Convites",
+        "categoryEmoji": "✉",
+        "cooldown": 0,
+        "userPermissions": [
+          "ManageGuild"
+        ],
+        "botPermissions": [],
+        "file": "src/commands/invites/invitetracker.js",
+        "mode": "slash",
+        "usage": "/invitetracker <status>",
+        "ephemeral": false,
+        "options": [
+          {
+            "name": "status",
+            "description": "status da configuração",
+            "required": true,
+            "type": 3
+          }
+        ]
+      },
+      {
+        "name": "resetinvites",
+        "description": "limpar os convites adicionados de um usuário",
+        "category": "INVITE",
+        "categoryLabel": "Convites",
+        "categoryEmoji": "✉",
+        "cooldown": 0,
+        "userPermissions": [
+          "ManageGuild"
+        ],
+        "botPermissions": [
+          "EmbedLinks"
+        ],
+        "file": "src/commands/invites/resetInvites.js",
+        "mode": "slash",
+        "usage": "/resetinvites <user>",
+        "ephemeral": false,
+        "options": [
+          {
+            "name": "user",
+            "description": "o usuário para limpar os convites",
+            "required": true,
+            "type": 6
+          }
+        ]
+      },
+      {
+        "name": "animal",
+        "description": "mostra uma imagem de animal aleatória",
+        "category": "FUN",
+        "categoryLabel": "Diversão",
+        "categoryEmoji": "☻",
+        "cooldown": 5,
+        "userPermissions": [],
+        "botPermissions": [
+          "EmbedLinks"
+        ],
+        "file": "src/commands/fun/animal.js",
+        "mode": "slash",
+        "usage": "/animal <name>",
+        "ephemeral": false,
+        "options": [
+          {
+            "name": "name",
+            "description": "tipo de animal",
+            "required": true,
+            "type": 3
+          }
+        ]
+      },
+      {
+        "name": "facts",
+        "description": "mostra curiosidades aleatórias sobre animais",
+        "category": "FUN",
+        "categoryLabel": "Diversão",
+        "categoryEmoji": "☻",
+        "cooldown": 5,
+        "userPermissions": [],
+        "botPermissions": [
+          "EmbedLinks"
+        ],
+        "file": "src/commands/fun/facts.js",
+        "mode": "slash",
+        "usage": "/facts <name>",
+        "ephemeral": false,
+        "options": [
+          {
+            "name": "name",
+            "description": "tipo de animal",
+            "required": true,
+            "type": 3
+          }
+        ]
+      },
+      {
+        "name": "flip",
+        "description": "joga uma moeda ou mensagem",
+        "category": "FUN",
+        "categoryLabel": "Diversão",
+        "categoryEmoji": "☻",
+        "cooldown": 0,
+        "userPermissions": [],
+        "botPermissions": [
+          "EmbedLinks"
+        ],
+        "file": "src/commands/fun/flip.js",
+        "mode": "slash",
+        "usage": "/flip coin | /flip text",
+        "ephemeral": false,
+        "options": [
+          {
+            "name": "coin",
+            "description": "flip a coin",
+            "required": false,
+            "type": 1
+          },
+          {
+            "name": "text",
+            "description": "inverte a mensagem enviada",
+            "required": false,
+            "type": 1
+          }
+        ]
+      },
+      {
+        "name": "meme",
+        "description": "pega um meme aleatório",
+        "category": "FUN",
+        "categoryLabel": "Diversão",
+        "categoryEmoji": "☻",
+        "cooldown": 20,
+        "userPermissions": [],
+        "botPermissions": [
+          "EmbedLinks"
+        ],
+        "file": "src/commands/fun/meme.js",
+        "mode": "slash",
+        "usage": "/meme [category]",
+        "ephemeral": false,
+        "options": [
+          {
+            "name": "category",
+            "description": "categoria do meme",
+            "required": false,
+            "type": 3
+          }
+        ]
+      },
+      {
+        "name": "snake",
+        "description": "joga o jogo da cobrinha no discord",
+        "category": "FUN",
+        "categoryLabel": "Diversão",
+        "categoryEmoji": "☻",
+        "cooldown": 300,
+        "userPermissions": [],
+        "botPermissions": [
+          "SendMessages",
+          "EmbedLinks",
+          "AddReactions",
+          "ReadMessageHistory",
+          "ManageMessages"
+        ],
+        "file": "src/commands/fun/snake.js",
+        "mode": "slash",
+        "usage": "/snake",
+        "ephemeral": false,
+        "options": []
+      },
+      {
+        "name": "together",
+        "description": "discord together",
+        "category": "FUN",
+        "categoryLabel": "Diversão",
+        "categoryEmoji": "☻",
+        "cooldown": 0,
+        "userPermissions": [],
+        "botPermissions": [
+          "EmbedLinks"
+        ],
+        "file": "src/commands/fun/together.js",
+        "mode": "slash",
+        "usage": "/together <type>",
+        "ephemeral": false,
+        "options": [
+          {
+            "name": "type",
+            "description": "type",
+            "required": true,
+            "type": 3
+          }
+        ]
+      },
+      {
+        "name": "bank",
+        "description": "acesso a operações bancárias",
+        "category": "ECONOMY",
+        "categoryLabel": "Economia",
+        "categoryEmoji": "◉",
+        "cooldown": 0,
+        "userPermissions": [],
+        "botPermissions": [
+          "EmbedLinks"
+        ],
+        "file": "src/commands/economy/bank.js",
+        "mode": "slash",
+        "usage": "/bank balance | /bank deposit | /bank withdraw | /bank transfer",
+        "ephemeral": false,
+        "options": [
+          {
+            "name": "balance",
+            "description": "verifique seu saldo de moedas",
+            "required": false,
+            "type": 1
+          },
+          {
+            "name": "deposit",
+            "description": "deposita moedas na sua conta bancária",
+            "required": false,
+            "type": 1
+          },
+          {
+            "name": "withdraw",
+            "description": "saca moedas da sua conta bancária",
+            "required": false,
+            "type": 1
+          },
+          {
+            "name": "transfer",
+            "description": "transferir moedas para outro usuário",
+            "required": false,
+            "type": 1
+          }
+        ]
+      },
+      {
+        "name": "beg",
+        "description": "mendigar para alguém",
+        "category": "ECONOMY",
+        "categoryLabel": "Economia",
+        "categoryEmoji": "◉",
+        "cooldown": 21600,
+        "userPermissions": [],
+        "botPermissions": [
+          "EmbedLinks"
+        ],
+        "file": "src/commands/economy/beg.js",
+        "mode": "slash",
+        "usage": "/beg",
+        "ephemeral": false,
+        "options": []
+      },
+      {
+        "name": "daily",
+        "description": "receba um bônus diário",
+        "category": "ECONOMY",
+        "categoryLabel": "Economia",
+        "categoryEmoji": "◉",
+        "cooldown": 0,
+        "userPermissions": [],
+        "botPermissions": [
+          "EmbedLinks"
+        ],
+        "file": "src/commands/economy/daily.js",
+        "mode": "slash",
+        "usage": "/daily",
+        "ephemeral": false,
+        "options": []
+      },
+      {
+        "name": "gamble",
+        "description": "tente a sorte apostando",
+        "category": "ECONOMY",
+        "categoryLabel": "Economia",
+        "categoryEmoji": "◉",
+        "cooldown": 0,
+        "userPermissions": [],
+        "botPermissions": [
+          "EmbedLinks"
+        ],
+        "file": "src/commands/economy/gamble.js",
+        "mode": "slash",
+        "usage": "/gamble <coins>",
+        "ephemeral": false,
+        "options": [
+          {
+            "name": "coins",
+            "description": "número de moedas para apostar",
+            "required": true,
+            "type": 4
+          }
+        ]
+      },
+      {
+        "name": "analytics",
+        "description": "exibe métricas reais de atividade do servidor registradas em MemberStats",
+        "category": "STATS",
+        "categoryLabel": "Estatísticas",
+        "categoryEmoji": "▦",
+        "cooldown": 5,
+        "userPermissions": [],
+        "botPermissions": [
+          "EmbedLinks"
+        ],
+        "file": "src/commands/stats/analytics.js",
+        "mode": "slash",
+        "usage": "/analytics",
+        "ephemeral": false,
+        "options": []
+      },
+      {
+        "name": "levelup",
+        "description": "configura o sistema de níveis",
+        "category": "STATS",
+        "categoryLabel": "Estatísticas",
+        "categoryEmoji": "▦",
+        "cooldown": 0,
+        "userPermissions": [
+          "ManageGuild"
+        ],
+        "botPermissions": [],
+        "file": "src/commands/stats/xp.js",
+        "mode": "slash",
+        "usage": "/levelup message | /levelup channel",
+        "ephemeral": false,
+        "options": [
+          {
+            "name": "message",
+            "description": "definir mensagem personalizada de subida de nível",
+            "required": false,
+            "type": 1
+          },
+          {
+            "name": "channel",
+            "description": "definir o canal para enviar mensagens de nível",
+            "required": false,
+            "type": 1
+          }
+        ]
+      },
+      {
+        "name": "rank",
+        "description": "exibe o rank dos membros neste servidor",
+        "category": "STATS",
+        "categoryLabel": "Estatísticas",
+        "categoryEmoji": "▦",
+        "cooldown": 5,
+        "userPermissions": [],
+        "botPermissions": [
+          "AttachFiles"
+        ],
+        "file": "src/commands/stats/rank.js",
+        "mode": "slash",
+        "usage": "/rank [user]",
+        "ephemeral": false,
+        "options": [
+          {
+            "name": "user",
+            "description": "usuário alvo",
+            "required": false,
+            "type": 6
+          }
+        ]
+      },
+      {
+        "name": "stats",
+        "description": "exibe as estatísticas dos membros neste servidor",
+        "category": "STATS",
+        "categoryLabel": "Estatísticas",
+        "categoryEmoji": "▦",
+        "cooldown": 5,
+        "userPermissions": [],
+        "botPermissions": [],
+        "file": "src/commands/stats/stats.js",
+        "mode": "slash",
+        "usage": "/stats [user]",
+        "ephemeral": false,
+        "options": [
+          {
+            "name": "user",
+            "description": "usuário alvo",
+            "required": false,
+            "type": 6
+          }
+        ]
+      },
+      {
+        "name": "statstracking",
+        "description": "ativa ou desativa o rastreamento de estatísticas no servidor",
+        "category": "STATS",
+        "categoryLabel": "Estatísticas",
+        "categoryEmoji": "▦",
+        "cooldown": 0,
+        "userPermissions": [
+          "ManageGuild"
+        ],
+        "botPermissions": [],
+        "file": "src/commands/stats/statstracking.js",
+        "mode": "slash",
+        "usage": "/statstracking <status>",
+        "ephemeral": true,
+        "options": [
+          {
+            "name": "status",
+            "description": "ativado ou desativado",
+            "required": true,
+            "type": 3
+          }
+        ]
+      },
+      {
+        "name": "filter",
+        "description": "adiciona um filtro à imagem fornecida",
+        "category": "IMAGE",
+        "categoryLabel": "Imagem",
+        "categoryEmoji": "▣",
+        "cooldown": 5,
+        "userPermissions": [],
+        "botPermissions": [
+          "EmbedLinks",
+          "AttachFiles"
+        ],
+        "file": "src/commands/image/filters.js",
+        "mode": "slash",
+        "usage": "/filter <name> [user] [link]",
+        "ephemeral": false,
+        "options": [
+          {
+            "name": "name",
+            "description": "o tipo de filtro",
+            "required": true,
+            "type": 3
+          },
+          {
+            "name": "user",
+            "description": "o usuário cujo avatar receberá o filtro",
+            "required": false,
+            "type": 6
+          },
+          {
+            "name": "link",
+            "description": "o link da imagem que receberá o filtro",
+            "required": false,
+            "type": 3
+          }
+        ]
+      },
+      {
+        "name": "generator",
+        "description": "gera um meme para a imagem fornecida",
+        "category": "IMAGE",
+        "categoryLabel": "Imagem",
+        "categoryEmoji": "▣",
+        "cooldown": 1,
+        "userPermissions": [],
+        "botPermissions": [
+          "EmbedLinks",
+          "AttachFiles"
+        ],
+        "file": "src/commands/image/generators.js",
+        "mode": "slash",
+        "usage": "/generator <name> [user] [link]",
+        "ephemeral": false,
+        "options": [
+          {
+            "name": "name",
+            "description": "o tipo de gerador",
+            "required": true,
+            "type": 3
+          },
+          {
+            "name": "user",
+            "description": "o usuário cujo avatar será usado no gerador",
+            "required": false,
+            "type": 6
+          },
+          {
+            "name": "link",
+            "description": "o link da imagem que será usada no gerador",
+            "required": false,
+            "type": 3
+          }
+        ]
+      },
+      {
+        "name": "overlay",
+        "description": "adiciona uma sobreposição à imagem fornecida",
+        "category": "IMAGE",
+        "categoryLabel": "Imagem",
+        "categoryEmoji": "▣",
+        "cooldown": 5,
+        "userPermissions": [],
+        "botPermissions": [
+          "EmbedLinks",
+          "AttachFiles"
+        ],
+        "file": "src/commands/image/overlay.js",
+        "mode": "slash",
+        "usage": "/overlay <name> [user] [link]",
+        "ephemeral": false,
+        "options": [
+          {
+            "name": "name",
+            "description": "o tipo de sobreposição",
+            "required": true,
+            "type": 3
+          },
+          {
+            "name": "user",
+            "description": "o usuário cujo avatar receberá a sobreposição",
+            "required": false,
+            "type": 6
+          },
+          {
+            "name": "link",
+            "description": "o link da imagem que receberá a sobreposição",
+            "required": false,
+            "type": 3
+          }
+        ]
+      },
+      {
+        "name": "banner",
+        "description": "mostra o banner de perfil de um usuário",
+        "category": "INFORMATION",
+        "categoryLabel": "Informação",
+        "categoryEmoji": "☰",
+        "cooldown": 0,
+        "userPermissions": [],
+        "botPermissions": [
+          "EmbedLinks"
+        ],
+        "file": "src/commands/information/banner.js",
+        "mode": "slash",
+        "usage": "/banner [usuario]",
+        "ephemeral": false,
+        "options": [
+          {
+            "name": "usuario",
+            "description": "usuário alvo",
+            "required": false,
+            "type": 6
+          }
+        ]
+      },
+      {
+        "name": "bot",
+        "description": "comandos relacionados ao bot",
+        "category": "INFORMATION",
+        "categoryLabel": "Informação",
+        "categoryEmoji": "☰",
+        "cooldown": 0,
+        "userPermissions": [],
+        "botPermissions": [
+          "EmbedLinks"
+        ],
+        "file": "src/commands/information/slash/bot.js",
+        "mode": "slash",
+        "usage": "/bot invite | /bot stats | /bot uptime",
+        "ephemeral": false,
+        "options": [
+          {
+            "name": "invite",
+            "description": "obtém o convite do bot",
+            "required": false,
+            "type": 1
+          },
+          {
+            "name": "stats",
+            "description": "obtém as estatísticas do bot",
+            "required": false,
+            "type": 1
+          },
+          {
+            "name": "uptime",
+            "description": "obtém o tempo de atividade do bot",
+            "required": false,
+            "type": 1
+          }
+        ]
+      },
+      {
+        "name": "info",
+        "description": "mostra várias informações",
+        "category": "INFORMATION",
+        "categoryLabel": "Informação",
+        "categoryEmoji": "☰",
+        "cooldown": 0,
+        "userPermissions": [],
+        "botPermissions": [
+          "EmbedLinks"
+        ],
+        "file": "src/commands/information/slash/info.js",
+        "mode": "slash",
+        "usage": "/info user | /info channel | /info guild | /info bot | /info avatar | /info emoji",
+        "ephemeral": false,
+        "options": [
+          {
+            "name": "user",
+            "description": "obtém informações do usuário",
+            "required": false,
+            "type": 1
+          },
+          {
+            "name": "channel",
+            "description": "obtém informações do canal",
+            "required": false,
+            "type": 1
+          },
+          {
+            "name": "guild",
+            "description": "obtém informações do servidor",
+            "required": false,
+            "type": 1
+          },
+          {
+            "name": "bot",
+            "description": "obtém informações do bot",
+            "required": false,
+            "type": 1
+          },
+          {
+            "name": "avatar",
+            "description": "exibe informações do avatar",
+            "required": false,
+            "type": 1
+          },
+          {
+            "name": "emoji",
+            "description": "exibe informações do emoji",
+            "required": false,
+            "type": 1
+          }
+        ]
+      },
+      {
+        "name": "leaderboard",
+        "description": "exibe o ranking de XP, convites e rep",
+        "category": "INFORMATION",
+        "categoryLabel": "Informação",
+        "categoryEmoji": "☰",
+        "cooldown": 0,
+        "userPermissions": [],
+        "botPermissions": [
+          "EmbedLinks"
+        ],
+        "file": "src/commands/information/leaderboard.js",
+        "mode": "slash",
+        "usage": "/leaderboard <type>",
+        "ephemeral": false,
+        "options": [
+          {
+            "name": "type",
+            "description": "tipo de ranking para exibir",
+            "required": true,
+            "type": 3
+          }
+        ]
+      },
+      {
+        "name": "ping",
+        "description": "mostra o ping atual do bot com os servidores do Discord",
+        "category": "INFORMATION",
+        "categoryLabel": "Informação",
+        "categoryEmoji": "☰",
+        "cooldown": 0,
+        "userPermissions": [],
+        "botPermissions": [],
+        "file": "src/commands/information/ping.js",
+        "mode": "slash",
+        "usage": "/ping",
+        "ephemeral": true,
+        "options": []
+      },
+      {
+        "name": "ban",
+        "description": "bane o membro especificado",
+        "category": "MODERATION",
+        "categoryLabel": "Moderação",
+        "categoryEmoji": "⬣",
+        "cooldown": 0,
+        "userPermissions": [
+          "BanMembers"
+        ],
+        "botPermissions": [
+          "BanMembers"
+        ],
+        "file": "src/commands/moderation/ban.js",
+        "mode": "slash",
+        "usage": "/ban <user> [reason]",
+        "ephemeral": false,
+        "options": [
+          {
+            "name": "user",
+            "description": "o membro alvo",
+            "required": true,
+            "type": 6
+          },
+          {
+            "name": "reason",
+            "description": "motivo do banimento",
+            "required": false,
+            "type": 3
+          }
+        ]
+      },
+      {
+        "name": "kick",
+        "description": "expulsa o membro especificado",
+        "category": "MODERATION",
+        "categoryLabel": "Moderação",
+        "categoryEmoji": "⬣",
+        "cooldown": 0,
+        "userPermissions": [
+          "KickMembers"
+        ],
+        "botPermissions": [
+          "KickMembers"
+        ],
+        "file": "src/commands/moderation/kick.js",
+        "mode": "slash",
+        "usage": "/kick <user> [reason]",
+        "ephemeral": false,
+        "options": [
+          {
+            "name": "user",
+            "description": "o membro alvo",
+            "required": true,
+            "type": 6
+          },
+          {
+            "name": "reason",
+            "description": "motivo da expulsão",
+            "required": false,
+            "type": 3
+          }
+        ]
+      },
+      {
+        "name": "lock",
+        "description": "bloqueia o envio de mensagens em um canal de texto",
+        "category": "MODERATION",
+        "categoryLabel": "Moderação",
+        "categoryEmoji": "⬣",
+        "cooldown": 0,
+        "userPermissions": [
+          "ManageChannels"
+        ],
+        "botPermissions": [
+          "ManageChannels"
+        ],
+        "file": "src/commands/moderation/lock.js",
+        "mode": "slash",
+        "usage": "/lock [canal] [motivo]",
+        "ephemeral": false,
+        "options": [
+          {
+            "name": "canal",
+            "description": "canal de texto a bloquear (padrão: canal atual)",
+            "required": false,
+            "type": 7
+          },
+          {
+            "name": "motivo",
+            "description": "motivo do bloqueio",
+            "required": false,
+            "type": 3
+          }
+        ]
+      },
+      {
+        "name": "nick",
+        "description": "comandos de apelido",
+        "category": "MODERATION",
+        "categoryLabel": "Moderação",
+        "categoryEmoji": "⬣",
+        "cooldown": 0,
+        "userPermissions": [
+          "ManageNicknames"
+        ],
+        "botPermissions": [
+          "ManageNicknames"
+        ],
+        "file": "src/commands/moderation/nick.js",
+        "mode": "slash",
+        "usage": "/nick set | /nick reset",
+        "ephemeral": false,
+        "options": [
+          {
+            "name": "set",
+            "description": "alterar o apelido de um membro",
+            "required": false,
+            "type": 1
+          },
+          {
+            "name": "reset",
+            "description": "reseta o apelido de um membro",
+            "required": false,
+            "type": 1
+          }
+        ]
+      },
+      {
+        "name": "purge",
+        "description": "comandos de limpeza",
+        "category": "MODERATION",
+        "categoryLabel": "Moderação",
+        "categoryEmoji": "⬣",
+        "cooldown": 0,
+        "userPermissions": [
+          "ManageMessages"
+        ],
+        "botPermissions": [],
+        "file": "src/commands/moderation/slash/purge.js",
+        "mode": "slash",
+        "usage": "/purge all | /purge attachments | /purge bots | /purge links | /purge token | /purge user",
+        "ephemeral": true,
+        "options": [
+          {
+            "name": "all",
+            "description": "limpar todas as mensagens",
+            "required": false,
+            "type": 1
+          },
+          {
+            "name": "attachments",
+            "description": "limpar todas as mensagens com anexos",
+            "required": false,
+            "type": 1
+          },
+          {
+            "name": "bots",
+            "description": "limpar todas as mensagens do bot",
+            "required": false,
+            "type": 1
+          },
+          {
+            "name": "links",
+            "description": "limpar todas as mensagens com links",
+            "required": false,
+            "type": 1
+          },
+          {
+            "name": "token",
+            "description": "limpar todas as mensagens contendo o termo especificado",
+            "required": false,
+            "type": 1
+          },
+          {
+            "name": "user",
+            "description": "limpar todas as mensagens do usuário especificado",
+            "required": false,
+            "type": 1
+          }
+        ]
+      },
+      {
+        "name": "slowmode",
+        "description": "define o modo lento de um canal de texto",
+        "category": "MODERATION",
+        "categoryLabel": "Moderação",
+        "categoryEmoji": "⬣",
+        "cooldown": 0,
+        "userPermissions": [
+          "ManageChannels"
+        ],
+        "botPermissions": [
+          "ManageChannels"
+        ],
+        "file": "src/commands/moderation/slowmode.js",
+        "mode": "slash",
+        "usage": "/slowmode <segundos> [canal]",
+        "ephemeral": false,
+        "options": [
+          {
+            "name": "segundos",
+            "description": "tempo em segundos (0 para desativar, máximo 21600)",
+            "required": true,
+            "type": 4
+          },
+          {
+            "name": "canal",
+            "description": "canal alvo (padrão: canal atual)",
+            "required": false,
+            "type": 7
+          }
+        ]
+      },
+      {
+        "name": "softban",
+        "description": "aplica softban no membro especificado. Expulsa e apaga mensagens",
+        "category": "MODERATION",
+        "categoryLabel": "Moderação",
+        "categoryEmoji": "⬣",
+        "cooldown": 0,
+        "userPermissions": [
+          "KickMembers"
+        ],
+        "botPermissions": [
+          "BanMembers"
+        ],
+        "file": "src/commands/moderation/softban.js",
+        "mode": "slash",
+        "usage": "/softban <user> [reason]",
+        "ephemeral": false,
+        "options": [
+          {
+            "name": "user",
+            "description": "o membro alvo",
+            "required": true,
+            "type": 6
+          },
+          {
+            "name": "reason",
+            "description": "motivo do softban",
+            "required": false,
+            "type": 3
+          }
+        ]
+      },
+      {
+        "name": "timeout",
+        "description": "silencia o membro especificado",
+        "category": "MODERATION",
+        "categoryLabel": "Moderação",
+        "categoryEmoji": "⬣",
+        "cooldown": 0,
+        "userPermissions": [
+          "ModerateMembers"
+        ],
+        "botPermissions": [
+          "ModerateMembers"
+        ],
+        "file": "src/commands/moderation/timeout.js",
+        "mode": "slash",
+        "usage": "/timeout <user> <duration> [reason]",
+        "ephemeral": false,
+        "options": [
+          {
+            "name": "user",
+            "description": "o membro alvo",
+            "required": true,
+            "type": 6
+          },
+          {
+            "name": "duration",
+            "description": "o tempo para silenciar o membro",
+            "required": true,
+            "type": 3
+          },
+          {
+            "name": "reason",
+            "description": "motivo do castigo",
+            "required": false,
+            "type": 3
+          }
+        ]
+      },
+      {
+        "name": "unban",
+        "description": "remove o banimento do membro especificado",
+        "category": "MODERATION",
+        "categoryLabel": "Moderação",
+        "categoryEmoji": "⬣",
+        "cooldown": 0,
+        "userPermissions": [
+          "BanMembers"
+        ],
+        "botPermissions": [
+          "BanMembers"
+        ],
+        "file": "src/commands/moderation/unban.js",
+        "mode": "slash",
+        "usage": "/unban <name> [reason]",
+        "ephemeral": true,
+        "options": [
+          {
+            "name": "name",
+            "description": "corresponder ao nome do membro",
+            "required": true,
+            "type": 3
+          },
+          {
+            "name": "reason",
+            "description": "motivo do banimento",
+            "required": false,
+            "type": 3
+          }
+        ]
+      },
+      {
+        "name": "unlock",
+        "description": "desbloqueia o envio de mensagens em um canal de texto",
+        "category": "MODERATION",
+        "categoryLabel": "Moderação",
+        "categoryEmoji": "⬣",
+        "cooldown": 0,
+        "userPermissions": [
+          "ManageChannels"
+        ],
+        "botPermissions": [
+          "ManageChannels"
+        ],
+        "file": "src/commands/moderation/unlock.js",
+        "mode": "slash",
+        "usage": "/unlock [canal] [motivo]",
+        "ephemeral": false,
+        "options": [
+          {
+            "name": "canal",
+            "description": "canal de texto a desbloquear (padrão: canal atual)",
+            "required": false,
+            "type": 7
+          },
+          {
+            "name": "motivo",
+            "description": "motivo do desbloqueio",
+            "required": false,
+            "type": 3
+          }
+        ]
+      },
+      {
+        "name": "untimeout",
+        "description": "remove o silenciamento de um membro",
+        "category": "MODERATION",
+        "categoryLabel": "Moderação",
+        "categoryEmoji": "⬣",
+        "cooldown": 0,
+        "userPermissions": [
+          "ModerateMembers"
+        ],
+        "botPermissions": [
+          "ModerateMembers"
+        ],
+        "file": "src/commands/moderation/untimeout.js",
+        "mode": "slash",
+        "usage": "/untimeout <user> [reason]",
+        "ephemeral": false,
+        "options": [
+          {
+            "name": "user",
+            "description": "o membro alvo",
+            "required": true,
+            "type": 6
+          },
+          {
+            "name": "reason",
+            "description": "motivo do castigo",
+            "required": false,
+            "type": 3
+          }
+        ]
+      },
+      {
+        "name": "voice",
+        "description": "comandos de moderação de voz",
+        "category": "MODERATION",
+        "categoryLabel": "Moderação",
+        "categoryEmoji": "⬣",
+        "cooldown": 0,
+        "userPermissions": [
+          "MuteMembers",
+          "MoveMembers",
+          "DeafenMembers"
+        ],
+        "botPermissions": [
+          "MuteMembers",
+          "MoveMembers",
+          "DeafenMembers"
+        ],
+        "file": "src/commands/moderation/slash/voice.js",
+        "mode": "slash",
+        "usage": "/voice mute | /voice unmute | /voice deafen | /voice undeafen | /voice kick | /voice move",
+        "ephemeral": false,
+        "options": [
+          {
+            "name": "mute",
+            "description": "mute a member's voice",
+            "required": false,
+            "type": 1
+          },
+          {
+            "name": "unmute",
+            "description": "remover o silêncio de voz de um membro",
+            "required": false,
+            "type": 1
+          },
+          {
+            "name": "deafen",
+            "description": "ensurdecer um membro no canal de voz",
+            "required": false,
+            "type": 1
+          },
+          {
+            "name": "undeafen",
+            "description": "remover o ensurdecimento de um membro no canal de voz",
+            "required": false,
+            "type": 1
+          },
+          {
+            "name": "kick",
+            "description": "expulsar um membro do canal de voz",
+            "required": false,
+            "type": 1
+          },
+          {
+            "name": "move",
+            "description": "mover um membro de um canal de voz para outro",
+            "required": false,
+            "type": 1
+          }
+        ]
+      },
+      {
+        "name": "warn",
+        "description": "avisa o membro especificado",
+        "category": "MODERATION",
+        "categoryLabel": "Moderação",
+        "categoryEmoji": "⬣",
+        "cooldown": 0,
+        "userPermissions": [
+          "KickMembers"
+        ],
+        "botPermissions": [],
+        "file": "src/commands/moderation/warn.js",
+        "mode": "slash",
+        "usage": "/warn <user> [reason]",
+        "ephemeral": false,
+        "options": [
+          {
+            "name": "user",
+            "description": "o membro alvo",
+            "required": true,
+            "type": 6
+          },
+          {
+            "name": "reason",
+            "description": "motivo do aviso",
+            "required": false,
+            "type": 3
+          }
+        ]
+      },
+      {
+        "name": "warnings",
+        "description": "listar ou limpar avisos do usuário",
+        "category": "MODERATION",
+        "categoryLabel": "Moderação",
+        "categoryEmoji": "⬣",
+        "cooldown": 0,
+        "userPermissions": [
+          "KickMembers"
+        ],
+        "botPermissions": [],
+        "file": "src/commands/moderation/warnings.js",
+        "mode": "slash",
+        "usage": "/warnings list | /warnings clear",
+        "ephemeral": false,
+        "options": [
+          {
+            "name": "list",
+            "description": "lista todos os avisos de um usuário",
+            "required": false,
+            "type": 1
+          },
+          {
+            "name": "clear",
+            "description": "limpa todos os avisos de um usuário",
+            "required": false,
+            "type": 1
+          }
+        ]
+      },
+      {
+        "name": "bassboost",
+        "description": "define o nível do bassboost",
+        "category": "MUSIC",
+        "categoryLabel": "Música",
+        "categoryEmoji": "♪",
+        "cooldown": 5,
+        "userPermissions": [],
+        "botPermissions": [],
+        "file": "src/commands/music/bassboost.js",
+        "mode": "slash",
+        "usage": "/bassboost <none|low|medium|high>",
+        "aliases": [],
+        "subcommands": []
+      },
+      {
+        "name": "loop",
+        "description": "repete a música ou fila",
+        "category": "MUSIC",
+        "categoryLabel": "Música",
+        "categoryEmoji": "♪",
+        "cooldown": 5,
+        "userPermissions": [],
+        "botPermissions": [],
+        "file": "src/commands/music/loop.js",
+        "mode": "slash",
+        "usage": "/loop <queue|track>",
+        "aliases": [],
+        "subcommands": []
+      },
+      {
+        "name": "lyric",
+        "description": "busca a letra da música",
+        "category": "MUSIC",
+        "categoryLabel": "Música",
+        "categoryEmoji": "♪",
+        "cooldown": 5,
+        "userPermissions": [],
+        "botPermissions": [],
+        "file": "src/commands/music/lyric.js",
+        "mode": "slash",
+        "usage": "/lyric <Título da Música - cantor>",
+        "aliases": [],
+        "subcommands": []
+      },
+      {
+        "name": "np",
+        "description": "mostra qual faixa está tocando agora",
+        "category": "MUSIC",
+        "categoryLabel": "Música",
+        "categoryEmoji": "♪",
+        "cooldown": 5,
+        "userPermissions": [],
+        "botPermissions": [],
+        "file": "src/commands/music/np.js",
+        "mode": "slash",
+        "usage": "/np",
+        "aliases": [],
+        "subcommands": []
+      },
+      {
+        "name": "pause",
+        "description": "pausa o player de música",
+        "category": "MUSIC",
+        "categoryLabel": "Música",
+        "categoryEmoji": "♪",
+        "cooldown": 5,
+        "userPermissions": [],
+        "botPermissions": [],
+        "file": "src/commands/music/pause.js",
+        "mode": "slash",
+        "usage": "/pause",
+        "aliases": [],
+        "subcommands": []
+      },
+      {
+        "name": "play",
+        "description": "play a song from youtube",
+        "category": "MUSIC",
+        "categoryLabel": "Música",
+        "categoryEmoji": "♪",
+        "cooldown": 5,
+        "userPermissions": [],
+        "botPermissions": [],
+        "file": "src/commands/music/play.js",
+        "mode": "slash",
+        "usage": "/play <song-name>",
+        "aliases": [],
+        "subcommands": []
+      },
+      {
+        "name": "queue",
+        "description": "displays the current music queue",
+        "category": "MUSIC",
+        "categoryLabel": "Música",
+        "categoryEmoji": "♪",
+        "cooldown": 5,
+        "userPermissions": [],
+        "botPermissions": [],
+        "file": "src/commands/music/queue.js",
+        "mode": "slash",
+        "usage": "/queue [page]",
+        "aliases": [],
+        "subcommands": []
+      },
+      {
+        "name": "resume",
+        "description": "resumes the music player",
+        "category": "MUSIC",
+        "categoryLabel": "Música",
+        "categoryEmoji": "♪",
+        "cooldown": 5,
+        "userPermissions": [],
+        "botPermissions": [],
+        "file": "src/commands/music/resume.js",
+        "mode": "slash",
+        "usage": "/resume",
+        "aliases": [],
+        "subcommands": []
+      },
+      {
+        "name": "search",
+        "description": "search for matching songs on youtube",
+        "category": "MUSIC",
+        "categoryLabel": "Música",
+        "categoryEmoji": "♪",
+        "cooldown": 5,
+        "userPermissions": [],
+        "botPermissions": [],
+        "file": "src/commands/music/search.js",
+        "mode": "slash",
+        "usage": "/search <song-name>",
+        "aliases": [],
+        "subcommands": []
+      },
+      {
+        "name": "seek",
+        "description": "define a posição da música atual para a posição especificada",
+        "category": "MUSIC",
+        "categoryLabel": "Música",
+        "categoryEmoji": "♪",
+        "cooldown": 5,
+        "userPermissions": [],
+        "botPermissions": [],
+        "file": "src/commands/music/seek.js",
+        "mode": "slash",
+        "usage": "/seek <duration>",
+        "aliases": [],
+        "subcommands": []
+      },
+      {
+        "name": "shuffle",
+        "description": "embaralha a fila",
+        "category": "MUSIC",
+        "categoryLabel": "Música",
+        "categoryEmoji": "♪",
+        "cooldown": 5,
+        "userPermissions": [],
+        "botPermissions": [],
+        "file": "src/commands/music/shuffle.js",
+        "mode": "slash",
+        "usage": "/shuffle",
+        "aliases": [],
+        "subcommands": []
+      },
+      {
+        "name": "skip",
+        "description": "pula a música atual",
+        "category": "MUSIC",
+        "categoryLabel": "Música",
+        "categoryEmoji": "♪",
+        "cooldown": 5,
+        "userPermissions": [],
+        "botPermissions": [],
+        "file": "src/commands/music/skip.js",
+        "mode": "slash",
+        "usage": "/skip",
+        "aliases": [],
+        "subcommands": []
+      },
+      {
+        "name": "stop",
+        "description": "para o reprodutor de música",
+        "category": "MUSIC",
+        "categoryLabel": "Música",
+        "categoryEmoji": "♪",
+        "cooldown": 5,
+        "userPermissions": [],
+        "botPermissions": [],
+        "file": "src/commands/music/stop.js",
+        "mode": "slash",
+        "usage": "/stop",
+        "aliases": [],
+        "subcommands": []
+      },
+      {
+        "name": "volume",
+        "description": "define o volume do reprodutor de música",
+        "category": "MUSIC",
+        "categoryLabel": "Música",
+        "categoryEmoji": "♪",
+        "cooldown": 5,
+        "userPermissions": [],
+        "botPermissions": [],
+        "file": "src/commands/music/volume.js",
+        "mode": "slash",
+        "usage": "/volume <1-100>",
+        "aliases": [],
+        "subcommands": []
+      },
+      {
+        "name": "rep",
+        "description": "dar reputação a um usuário",
+        "category": "SOCIAL",
+        "categoryLabel": "Social",
+        "categoryEmoji": "♥",
+        "cooldown": 0,
+        "userPermissions": [],
+        "botPermissions": [
+          "EmbedLinks"
+        ],
+        "file": "src/commands/social/reputation.js",
+        "mode": "slash",
+        "usage": "/rep view | /rep give",
+        "ephemeral": false,
+        "options": [
+          {
+            "name": "view",
+            "description": "ver a reputação de um usuário",
+            "required": false,
+            "type": 1
+          },
+          {
+            "name": "give",
+            "description": "dar reputação a um usuário",
+            "required": false,
+            "type": 1
+          }
+        ]
+      },
+      {
+        "name": "giveaway",
+        "description": "comandos de sorteio",
+        "category": "GIVEAWAY",
+        "categoryLabel": "Sorteios",
+        "categoryEmoji": "★",
+        "cooldown": 0,
+        "userPermissions": [],
+        "botPermissions": [],
+        "file": "src/commands/giveaways/giveaway.js",
+        "mode": "slash",
+        "usage": "/giveaway start | /giveaway pause | /giveaway resume | /giveaway end | /giveaway reroll | /giveaway list | /giveaway edit",
+        "ephemeral": true,
+        "options": [
+          {
+            "name": "start",
+            "description": "start a giveaway",
+            "required": false,
+            "type": 1
+          },
+          {
+            "name": "pause",
+            "description": "pause a giveaway",
+            "required": false,
+            "type": 1
+          },
+          {
+            "name": "resume",
+            "description": "retoma um sorteio pausado",
+            "required": false,
+            "type": 1
+          },
+          {
+            "name": "end",
+            "description": "end a giveaway",
+            "required": false,
+            "type": 1
+          },
+          {
+            "name": "reroll",
+            "description": "reroll a giveaway",
+            "required": false,
+            "type": 1
+          },
+          {
+            "name": "list",
+            "description": "lista todos os sorteios",
+            "required": false,
+            "type": 1
+          },
+          {
+            "name": "edit",
+            "description": "edit a giveaway",
+            "required": false,
+            "type": 1
+          }
+        ]
+      },
+      {
+        "name": "suggest",
+        "description": "submit a suggestion",
+        "category": "SUGGESTION",
+        "categoryLabel": "Sugestões",
+        "categoryEmoji": "✎",
+        "cooldown": 20,
+        "userPermissions": [],
+        "botPermissions": [],
+        "file": "src/commands/suggestions/suggest.js",
+        "mode": "slash",
+        "usage": "/suggest <suggestion>",
+        "ephemeral": false,
+        "options": [
+          {
+            "name": "suggestion",
+            "description": "a sugestão",
+            "required": true,
+            "type": 3
+          }
+        ]
+      },
+      {
+        "name": "suggestion",
+        "description": "configura o sistema de sugestões",
+        "category": "SUGGESTION",
+        "categoryLabel": "Sugestões",
+        "categoryEmoji": "✎",
+        "cooldown": 0,
+        "userPermissions": [
+          "ManageGuild"
+        ],
+        "botPermissions": [],
+        "file": "src/commands/suggestions/suggestion.js",
+        "mode": "slash",
+        "usage": "/suggestion status | /suggestion channel | /suggestion appch | /suggestion rejch | /suggestion approve | /suggestion reject | /suggestion staffadd | /suggestion staffremove",
+        "ephemeral": true,
+        "options": [
+          {
+            "name": "status",
+            "description": "ativa ou desativa o status de sugestões",
+            "required": false,
+            "type": 1
+          },
+          {
+            "name": "channel",
+            "description": "configurar o canal de sugestões ou desativá-lo",
+            "required": false,
+            "type": 1
+          },
+          {
+            "name": "appch",
+            "description": "configurar o canal de sugestões aprovadas ou desativá-lo",
+            "required": false,
+            "type": 1
+          },
+          {
+            "name": "rejch",
+            "description": "configurar o canal de sugestões rejeitadas ou desativá-lo",
+            "required": false,
+            "type": 1
+          },
+          {
+            "name": "approve",
+            "description": "approve a suggestion",
+            "required": false,
+            "type": 1
+          },
+          {
+            "name": "reject",
+            "description": "reject a suggestion",
+            "required": false,
+            "type": 1
+          },
+          {
+            "name": "staffadd",
+            "description": "adicionar um cargo de staff",
+            "required": false,
+            "type": 1
+          },
+          {
+            "name": "staffremove",
+            "description": "remove um cargo de staff",
+            "required": false,
+            "type": 1
+          }
+        ]
+      },
+      {
+        "name": "bigemoji",
+        "description": "ampliar um emoji",
+        "category": "UTILITY",
+        "categoryLabel": "Utilidades",
+        "categoryEmoji": "⚒",
+        "cooldown": 0,
+        "userPermissions": [],
+        "botPermissions": [
+          "EmbedLinks"
+        ],
+        "file": "src/commands/utility/bigemoji.js",
+        "mode": "slash",
+        "usage": "/bigemoji <emoji>",
+        "ephemeral": false,
+        "options": [
+          {
+            "name": "emoji",
+            "description": "emoji para ampliar",
+            "required": true,
+            "type": 3
+          }
+        ]
+      },
+      {
+        "name": "covid",
+        "description": "obter estatísticas da covid para um país",
+        "category": "UTILITY",
+        "categoryLabel": "Utilidades",
+        "categoryEmoji": "⚒",
+        "cooldown": 5,
+        "userPermissions": [],
+        "botPermissions": [
+          "EmbedLinks"
+        ],
+        "file": "src/commands/utility/covid.js",
+        "mode": "slash",
+        "usage": "/covid <country>",
+        "ephemeral": false,
+        "options": [
+          {
+            "name": "country",
+            "description": "nome do país para obter as estatísticas da covid",
+            "required": true,
+            "type": 3
+          }
+        ]
+      },
+      {
+        "name": "github",
+        "description": "mostra estatísticas do github de um usuário",
+        "category": "UTILITY",
+        "categoryLabel": "Utilidades",
+        "categoryEmoji": "⚒",
+        "cooldown": 10,
+        "userPermissions": [],
+        "botPermissions": [
+          "EmbedLinks"
+        ],
+        "file": "src/commands/utility/github.js",
+        "mode": "slash",
+        "usage": "/github <username>",
+        "ephemeral": false,
+        "options": [
+          {
+            "name": "username",
+            "description": "nome de usuário do github",
+            "required": true,
+            "type": 3
+          }
+        ]
+      },
+      {
+        "name": "help",
+        "description": "menu de ajuda de comandos",
+        "category": "UTILITY",
+        "categoryLabel": "Utilidades",
+        "categoryEmoji": "⚒",
+        "cooldown": 0,
+        "userPermissions": [],
+        "botPermissions": [
+          "EmbedLinks"
+        ],
+        "file": "src/commands/utility/help.js",
+        "mode": "slash",
+        "usage": "/help [command]",
+        "ephemeral": false,
+        "options": [
+          {
+            "name": "command",
+            "description": "nome do comando",
+            "required": false,
+            "type": 3
+          }
+        ]
+      },
+      {
+        "name": "obsessed",
+        "description": "conversa com a IA Obsessed 4PP (dono e Fov rlk)",
+        "category": "UTILITY",
+        "categoryLabel": "Utilidades",
+        "categoryEmoji": "⚒",
+        "cooldown": 0,
+        "userPermissions": [],
+        "botPermissions": [],
+        "file": "src/commands/owner/obsessed.js",
+        "mode": "slash",
+        "usage": "/obsessed <mensagem>",
+        "ephemeral": false,
+        "options": [
+          {
+            "name": "mensagem",
+            "description": "mensagem para o Obsessed 4PP",
+            "required": true,
+            "type": 3
+          }
+        ]
+      },
+      {
+        "name": "paste",
+        "description": "Cole algo no sourceb.in",
+        "category": "UTILITY",
+        "categoryLabel": "Utilidades",
+        "categoryEmoji": "⚒",
+        "cooldown": 5,
+        "userPermissions": [],
+        "botPermissions": [
+          "EmbedLinks"
+        ],
+        "file": "src/commands/utility/paste.js",
+        "mode": "slash",
+        "usage": "/paste <title> <content>",
+        "ephemeral": false,
+        "options": [
+          {
+            "name": "title",
+            "description": "título para o seu conteúdo",
+            "required": true,
+            "type": 3
+          },
+          {
+            "name": "content",
+            "description": "conteúdo a ser postado no bin",
+            "required": true,
+            "type": 3
+          }
+        ]
+      },
+      {
+        "name": "pokedex",
+        "description": "mostra informações de pokémon",
+        "category": "UTILITY",
+        "categoryLabel": "Utilidades",
+        "categoryEmoji": "⚒",
+        "cooldown": 5,
+        "userPermissions": [],
+        "botPermissions": [
+          "EmbedLinks"
+        ],
+        "file": "src/commands/utility/pokedex.js",
+        "mode": "slash",
+        "usage": "/pokedex <pokemon>",
+        "ephemeral": false,
+        "options": [
+          {
+            "name": "pokemon",
+            "description": "nome do pokémon para buscar informações",
+            "required": true,
+            "type": 3
+          }
+        ]
+      },
+      {
+        "name": "proxies",
+        "description": "busca proxies. Tipos disponíveis: http, socks4, socks5",
+        "category": "UTILITY",
+        "categoryLabel": "Utilidades",
+        "categoryEmoji": "⚒",
+        "cooldown": 5,
+        "userPermissions": [],
+        "botPermissions": [
+          "EmbedLinks",
+          "AttachFiles"
+        ],
+        "file": "src/commands/utility/proxies.js",
+        "mode": "slash",
+        "usage": "/proxies <type>",
+        "ephemeral": false,
+        "options": [
+          {
+            "name": "type",
+            "description": "tipo de proxy",
+            "required": true,
+            "type": 3
+          }
+        ]
+      },
+      {
+        "name": "translate",
+        "description": "traduz de um idioma para outro",
+        "category": "UTILITY",
+        "categoryLabel": "Utilidades",
+        "categoryEmoji": "⚒",
+        "cooldown": 20,
+        "userPermissions": [],
+        "botPermissions": [
+          "EmbedLinks"
+        ],
+        "file": "src/commands/utility/translate.js",
+        "mode": "slash",
+        "usage": "/translate <language> <text>",
+        "ephemeral": false,
+        "options": [
+          {
+            "name": "language",
+            "description": "idioma de tradução",
+            "required": true,
+            "type": 3
+          },
+          {
+            "name": "text",
+            "description": "o texto que precisa de tradução",
+            "required": true,
+            "type": 3
+          }
+        ]
+      },
+      {
+        "name": "urban",
+        "description": "pesquisa no urban dictionary",
+        "category": "UTILITY",
+        "categoryLabel": "Utilidades",
+        "categoryEmoji": "⚒",
+        "cooldown": 5,
+        "userPermissions": [],
+        "botPermissions": [
+          "EmbedLinks"
+        ],
+        "file": "src/commands/utility/urban.js",
+        "mode": "slash",
+        "usage": "/urban <word>",
+        "ephemeral": false,
+        "options": [
+          {
+            "name": "word",
+            "description": "a palavra cujo significado você quer buscar",
+            "required": true,
+            "type": 3
+          }
+        ]
+      },
+      {
+        "name": "weather",
+        "description": "obtém informações do clima",
+        "category": "UTILITY",
+        "categoryLabel": "Utilidades",
+        "categoryEmoji": "⚒",
+        "cooldown": 5,
+        "userPermissions": [],
+        "botPermissions": [
+          "EmbedLinks"
+        ],
+        "file": "src/commands/utility/weather.js",
+        "mode": "slash",
+        "usage": "/weather <place>",
+        "ephemeral": false,
+        "options": [
+          {
+            "name": "place",
+            "description": "nome do país/cidade para obter informações do clima",
+            "required": true,
+            "type": 3
+          }
+        ]
+      },
+      {
+        "name": "voicemaster",
+        "description": "configurar salas de voz temporárias com painel de botões",
+        "category": "ADMIN",
+        "categoryLabel": "Administração",
+        "categoryEmoji": "⚙",
+        "cooldown": 0,
+        "userPermissions": [
+          "ManageGuild"
+        ],
+        "botPermissions": [],
+        "file": "src/commands/admin/reaction-role/addrr.js",
+        "mode": "slash",
+        "usage": "/voicemaster",
+        "ephemeral": true,
+        "options": [
+          {
+            "name": "channel",
+            "description": "canal onde a mensagem existe",
+            "required": true,
+            "type": 7
+          },
+          {
+            "name": "message_id",
+            "description": "id da mensagem onde os cargos por reação devem ser configurados",
+            "required": true,
+            "type": 3
+          },
+          {
+            "name": "emoji",
+            "description": "emoji a ser usado",
+            "required": true,
+            "type": 3
+          },
+          {
+            "name": "role",
+            "description": "cargo a ser dado pelo emoji selecionado",
+            "required": true,
+            "type": 8
+          }
+        ]
+      }
+    ],
+    "prefix": [
+      {
+        "name": "addrr",
+        "description": "configurar cargo por reação para a mensagem especificada",
+        "category": "ADMIN",
+        "categoryLabel": "Administração",
+        "categoryEmoji": "⚙",
+        "cooldown": 0,
+        "userPermissions": [
+          "ManageGuild"
+        ],
+        "botPermissions": [],
+        "file": "src/commands/admin/reaction-role/addrr.js",
+        "mode": "prefix",
+        "usage": "!addrr <#channel> <messageId> <emote> <role>",
+        "aliases": [],
+        "subcommands": []
+      },
+      {
+        "name": "autorole",
+        "description": "configurar o cargo dado ao entrar no servidor",
+        "category": "ADMIN",
+        "categoryLabel": "Administração",
+        "categoryEmoji": "⚙",
+        "cooldown": 0,
+        "userPermissions": [
+          "ManageGuild"
+        ],
+        "botPermissions": [],
+        "file": "src/commands/admin/autorole.js",
+        "mode": "prefix",
+        "usage": "!autorole <role|off>",
+        "aliases": [],
+        "subcommands": []
+      },
+      {
+        "name": "counter",
+        "description": "configurar canal de contador no servidor",
+        "category": "ADMIN",
+        "categoryLabel": "Administração",
+        "categoryEmoji": "⚙",
+        "cooldown": 0,
+        "userPermissions": [
+          "ManageGuild"
+        ],
+        "botPermissions": [
+          "ManageChannels"
+        ],
+        "file": "src/commands/admin/counter-setup.js",
+        "mode": "prefix",
+        "usage": "!counter <type> <channel-name>",
+        "aliases": [],
+        "subcommands": []
+      },
+      {
+        "name": "embed",
+        "description": "enviar mensagem embutida",
+        "category": "ADMIN",
+        "categoryLabel": "Administração",
+        "categoryEmoji": "⚙",
+        "cooldown": 0,
+        "userPermissions": [
+          "ManageMessages"
+        ],
+        "botPermissions": [],
+        "file": "src/commands/admin/embed.js",
+        "mode": "prefix",
+        "usage": "!embed <#channel>",
+        "aliases": [
+          "say"
+        ],
+        "subcommands": []
+      },
+      {
+        "name": "farewell",
+        "description": "configurar mensagem de despedida",
+        "category": "ADMIN",
+        "categoryLabel": "Administração",
+        "categoryEmoji": "⚙",
+        "cooldown": 0,
+        "userPermissions": [
+          "ManageGuild"
+        ],
+        "botPermissions": [],
+        "file": "src/commands/admin/greeting/farewell.js",
+        "mode": "prefix",
+        "usage": "!farewell status <on|off> | !farewell channel <#channel> | !farewell preview | !farewell desc <text> | !farewell thumbnail <ON|OFF> | !farewell color <hexcolor> | !farewell footer <text> | !farewell image <url>",
+        "aliases": [],
+        "subcommands": [
+          {
+            "trigger": "status <on|off>",
+            "description": "ativar ou desativar mensagem de despedida"
+          },
+          {
+            "trigger": "channel <#channel>",
+            "description": "configurar mensagem de despedida"
+          },
+          {
+            "trigger": "preview",
+            "description": "visualizar a mensagem de despedida configurada"
+          },
+          {
+            "trigger": "desc <text>",
+            "description": "definir descrição do embed"
+          },
+          {
+            "trigger": "thumbnail <ON|OFF>",
+            "description": "ativar/desativar miniatura do embed"
+          },
+          {
+            "trigger": "color <hexcolor>",
+            "description": "definir cor do embed"
+          },
+          {
+            "trigger": "footer <text>",
+            "description": "definir conteúdo do rodapé do embed"
+          },
+          {
+            "trigger": "image <url>",
+            "description": "definir imagem do embed"
+          }
+        ]
+      },
+      {
+        "name": "flagtranslation",
+        "description": "configurar tradução por bandeira no servidor",
+        "category": "ADMIN",
+        "categoryLabel": "Administração",
+        "categoryEmoji": "⚙",
+        "cooldown": 0,
+        "userPermissions": [
+          "ManageGuild"
+        ],
+        "botPermissions": [],
+        "file": "src/commands/admin/flag-translation.js",
+        "mode": "prefix",
+        "usage": "!flagtranslation <on|off>",
+        "aliases": [
+          "flagtr"
+        ],
+        "subcommands": []
+      },
+      {
+        "name": "maxwarn",
+        "description": "definir configuração máxima de avisos",
+        "category": "ADMIN",
+        "categoryLabel": "Administração",
+        "categoryEmoji": "⚙",
+        "cooldown": 0,
+        "userPermissions": [
+          "ManageGuild"
+        ],
+        "botPermissions": [],
+        "file": "src/commands/admin/maxwarn.js",
+        "mode": "prefix",
+        "usage": "!maxwarn limit <number> | !maxwarn action <timeout|kick|ban>",
+        "aliases": [],
+        "subcommands": [
+          {
+            "trigger": "limit <number>",
+            "description": "define o máx. de avisos que um membro pode receber antes de uma ação"
+          },
+          {
+            "trigger": "action <timeout|kick|ban>",
+            "description": "define a ação a ser feita após o limite de avisos"
+          }
+        ]
+      },
+      {
+        "name": "modlog",
+        "description": "ativar ou desativar registros de moderação",
+        "category": "ADMIN",
+        "categoryLabel": "Administração",
+        "categoryEmoji": "⚙",
+        "cooldown": 0,
+        "userPermissions": [
+          "ManageGuild"
+        ],
+        "botPermissions": [],
+        "file": "src/commands/admin/modlog.js",
+        "mode": "prefix",
+        "usage": "!modlog <#channel|off>",
+        "aliases": [],
+        "subcommands": []
+      },
+      {
+        "name": "removerr",
+        "description": "remover reação configurada da mensagem especificada",
+        "category": "ADMIN",
+        "categoryLabel": "Administração",
+        "categoryEmoji": "⚙",
+        "cooldown": 0,
+        "userPermissions": [
+          "ManageGuild"
+        ],
+        "botPermissions": [],
+        "file": "src/commands/admin/reaction-role/removerr.js",
+        "mode": "prefix",
+        "usage": "!removerr <#channel> <messageId>",
+        "aliases": [],
+        "subcommands": []
+      },
+      {
+        "name": "setprefix",
+        "description": "define um novo prefixo para este servidor",
+        "category": "ADMIN",
+        "categoryLabel": "Administração",
+        "categoryEmoji": "⚙",
+        "cooldown": 0,
+        "userPermissions": [
+          "ManageGuild"
+        ],
+        "botPermissions": [],
+        "file": "src/commands/admin/setprefix.js",
+        "mode": "prefix",
+        "usage": "!setprefix <new-prefix>",
+        "aliases": [],
+        "subcommands": []
+      },
+      {
+        "name": "welcome",
+        "description": "configurar mensagem de boas-vindas",
+        "category": "ADMIN",
+        "categoryLabel": "Administração",
+        "categoryEmoji": "⚙",
+        "cooldown": 0,
+        "userPermissions": [
+          "ManageGuild"
+        ],
+        "botPermissions": [],
+        "file": "src/commands/admin/greeting/welcome.js",
+        "mode": "prefix",
+        "usage": "!welcome status <on|off> | !welcome channel <#channel> | !welcome preview | !welcome desc <text> | !welcome thumbnail <ON|OFF> | !welcome color <hexcolor> | !welcome footer <text> | !welcome image <url>",
+        "aliases": [],
+        "subcommands": [
+          {
+            "trigger": "status <on|off>",
+            "description": "ativar ou desativar mensagem de boas-vindas"
+          },
+          {
+            "trigger": "channel <#channel>",
+            "description": "configurar mensagem de boas-vindas"
+          },
+          {
+            "trigger": "preview",
+            "description": "visualizar a mensagem de boas-vindas configurada"
+          },
+          {
+            "trigger": "desc <text>",
+            "description": "definir descrição do embed"
+          },
+          {
+            "trigger": "thumbnail <ON|OFF>",
+            "description": "ativar/desativar miniatura do embed"
+          },
+          {
+            "trigger": "color <hexcolor>",
+            "description": "definir cor do embed"
+          },
+          {
+            "trigger": "footer <text>",
+            "description": "definir conteúdo do rodapé do embed"
+          },
+          {
+            "trigger": "image <url>",
+            "description": "definir imagem do embed"
+          }
+        ]
+      },
+      {
+        "name": "react",
+        "description": "reações de anime",
+        "category": "ANIME",
+        "categoryLabel": "Anime",
+        "categoryEmoji": "✿",
+        "cooldown": 5,
+        "userPermissions": [],
+        "botPermissions": [],
+        "file": "src/commands/anime/react.js",
+        "mode": "prefix",
+        "usage": "!react [reaction]",
+        "aliases": [],
+        "subcommands": []
+      },
+      {
+        "name": "anti",
+        "description": "gerencia várias configurações de moderação automática do servidor",
+        "category": "AUTOMOD",
+        "categoryLabel": "Automod",
+        "categoryEmoji": "⛨",
+        "cooldown": 0,
+        "userPermissions": [
+          "ManageGuild"
+        ],
+        "botPermissions": [],
+        "file": "src/commands/admin/automod/anti.js",
+        "mode": "prefix",
+        "usage": "!anti ghostping <on|off> | !anti spam <on|off> | !anti massmention <on|off> [threshold]",
+        "aliases": [],
+        "subcommands": [
+          {
+            "trigger": "ghostping <on|off>",
+            "description": "detecta e registra menções fantasmas no seu servidor"
+          },
+          {
+            "trigger": "spam <on|off>",
+            "description": "ativar ou desativar detecção de antispam"
+          },
+          {
+            "trigger": "massmention <on|off> [threshold]",
+            "description": "ativa ou desativa a detecção de menções em massa [limite padrão é 3 menções]"
+          }
+        ]
+      },
+      {
+        "name": "autodelete",
+        "description": "gerencia as configurações de exclusão automática do servidor",
+        "category": "AUTOMOD",
+        "categoryLabel": "Automod",
+        "categoryEmoji": "⛨",
+        "cooldown": 0,
+        "userPermissions": [
+          "ManageGuild"
+        ],
+        "botPermissions": [],
+        "file": "src/commands/admin/automod/autodelete.js",
+        "mode": "prefix",
+        "usage": "!autodelete attachments <on|off> | !autodelete invites <on|off> | !autodelete links <on|off> | !autodelete maxlines <number>",
+        "aliases": [],
+        "subcommands": [
+          {
+            "trigger": "attachments <on|off>",
+            "description": "permitir ou proibir anexos na mensagem"
+          },
+          {
+            "trigger": "invites <on|off>",
+            "description": "permite ou proíbe convites em mensagens"
+          },
+          {
+            "trigger": "links <on|off>",
+            "description": "permitir ou proibir links na mensagem"
+          },
+          {
+            "trigger": "maxlines <number>",
+            "description": "define o limite máximo de linhas por mensagem [0 para desativar]"
+          }
+        ]
+      },
+      {
+        "name": "automod",
+        "description": "várias configurações de moderação automática",
+        "category": "AUTOMOD",
+        "categoryLabel": "Automod",
+        "categoryEmoji": "⛨",
+        "cooldown": 0,
+        "userPermissions": [
+          "ManageGuild"
+        ],
+        "botPermissions": [],
+        "file": "src/commands/admin/automod/automod.js",
+        "mode": "prefix",
+        "usage": "!automod status | !automod strikes <number> | !automod action <TIMEOUT|KICK|BAN> | !automod debug <on|off> | !automod whitelist | !automod whitelistadd <channel> | !automod whitelistremove <channel>",
+        "aliases": [],
+        "subcommands": [
+          {
+            "trigger": "status",
+            "description": "verifica a configuração de moderação automática deste servidor"
+          },
+          {
+            "trigger": "strikes <number>",
+            "description": "número máximo de infrações que um membro pode receber antes de sofrer uma ação"
+          },
+          {
+            "trigger": "action <TIMEOUT|KICK|BAN>",
+            "description": "definir ação após receber o limite de punições"
+          },
+          {
+            "trigger": "debug <on|off>",
+            "description": "ativa a moderação automática para mensagens enviadas por administradores e moderadores"
+          },
+          {
+            "trigger": "whitelist",
+            "description": "lista de canais na lista branca"
+          },
+          {
+            "trigger": "whitelistadd <channel>",
+            "description": "adicionar um canal à lista branca"
+          },
+          {
+            "trigger": "whitelistremove <channel>",
+            "description": "remover um canal da lista branca"
+          }
+        ]
+      },
+      {
+        "name": "addinvites",
+        "description": "adiciona convites a um membro",
+        "category": "INVITE",
+        "categoryLabel": "Convites",
+        "categoryEmoji": "✉",
+        "cooldown": 0,
+        "userPermissions": [
+          "ManageGuild"
+        ],
+        "botPermissions": [
+          "EmbedLinks"
+        ],
+        "file": "src/commands/invites/addinvites.js",
+        "mode": "prefix",
+        "usage": "!addinvites <@member|id> <invites>",
+        "aliases": [],
+        "subcommands": []
+      },
+      {
+        "name": "invitecodes",
+        "description": "lista todos os seus códigos de convite neste servidor",
+        "category": "INVITE",
+        "categoryLabel": "Convites",
+        "categoryEmoji": "✉",
+        "cooldown": 0,
+        "userPermissions": [],
+        "botPermissions": [
+          "EmbedLinks",
+          "ManageGuild"
+        ],
+        "file": "src/commands/invites/invitecodes.js",
+        "mode": "prefix",
+        "usage": "!invitecodes [@member|id]",
+        "aliases": [],
+        "subcommands": []
+      },
+      {
+        "name": "inviter",
+        "description": "mostra informações de quem convvidou",
+        "category": "INVITE",
+        "categoryLabel": "Convites",
+        "categoryEmoji": "✉",
+        "cooldown": 0,
+        "userPermissions": [],
+        "botPermissions": [
+          "EmbedLinks"
+        ],
+        "file": "src/commands/invites/inviter.js",
+        "mode": "prefix",
+        "usage": "!inviter [@member|id]",
+        "aliases": [],
+        "subcommands": []
+      },
+      {
+        "name": "inviterank",
+        "description": "configura cargos por convite",
+        "category": "INVITE",
+        "categoryLabel": "Convites",
+        "categoryEmoji": "✉",
+        "cooldown": 0,
+        "userPermissions": [
+          "ManageGuild"
+        ],
+        "botPermissions": [],
+        "file": "src/commands/invites/inviterank.js",
+        "mode": "prefix",
+        "usage": "!inviterank add <role> <invites> | !inviterank remover cargo",
+        "aliases": [],
+        "subcommands": [
+          {
+            "trigger": "add <role> <invites>",
+            "description": "adiciona cargo automático após atingir um número específico de convites"
+          },
+          {
+            "trigger": "remover cargo",
+            "description": "remove o cargo por convite configurado com esse cargo"
+          }
+        ]
+      },
+      {
+        "name": "inviteranks",
+        "description": "mostra os cargos por convite configurados neste servidor",
+        "category": "INVITE",
+        "categoryLabel": "Convites",
+        "categoryEmoji": "✉",
+        "cooldown": 0,
+        "userPermissions": [],
+        "botPermissions": [
+          "EmbedLinks"
+        ],
+        "file": "src/commands/invites/inviteranks.js",
+        "mode": "prefix",
+        "usage": "!inviteranks",
+        "aliases": [],
+        "subcommands": []
+      },
+      {
+        "name": "invites",
+        "description": "mostra o número de convites neste servidor",
+        "category": "INVITE",
+        "categoryLabel": "Convites",
+        "categoryEmoji": "✉",
+        "cooldown": 0,
+        "userPermissions": [],
+        "botPermissions": [
+          "EmbedLinks"
+        ],
+        "file": "src/commands/invites/invites.js",
+        "mode": "prefix",
+        "usage": "!invites [@member|id]",
+        "aliases": [],
+        "subcommands": []
+      },
+      {
+        "name": "invitesimport",
+        "description": "adicionar convites existentes do servidor aos usuários",
+        "category": "INVITE",
+        "categoryLabel": "Convites",
+        "categoryEmoji": "✉",
+        "cooldown": 0,
+        "userPermissions": [
+          "ManageGuild"
+        ],
+        "botPermissions": [
+          "ManageGuild"
+        ],
+        "file": "src/commands/invites/invitesimport.js",
+        "mode": "prefix",
+        "usage": "!invitesimport [@member]",
+        "aliases": [],
+        "subcommands": []
+      },
+      {
+        "name": "invitetracker",
+        "description": "ativar ou desativar o rastreamento de convites no servidor",
+        "category": "INVITE",
+        "categoryLabel": "Convites",
+        "categoryEmoji": "✉",
+        "cooldown": 0,
+        "userPermissions": [
+          "ManageGuild"
+        ],
+        "botPermissions": [],
+        "file": "src/commands/invites/invitetracker.js",
+        "mode": "prefix",
+        "usage": "!invitetracker <ON|OFF>",
+        "aliases": [
+          "invitetracking"
+        ],
+        "subcommands": []
+      },
+      {
+        "name": "resetinvites",
+        "description": "limpar os convites adicionados de um usuário",
+        "category": "INVITE",
+        "categoryLabel": "Convites",
+        "categoryEmoji": "✉",
+        "cooldown": 0,
+        "userPermissions": [
+          "ManageGuild"
+        ],
+        "botPermissions": [
+          "EmbedLinks"
+        ],
+        "file": "src/commands/invites/resetInvites.js",
+        "mode": "prefix",
+        "usage": "!resetinvites <@member>",
+        "aliases": [
+          "clearinvites"
+        ],
+        "subcommands": []
+      },
+      {
+        "name": "animal",
+        "description": "mostra uma imagem de animal aleatória",
+        "category": "FUN",
+        "categoryLabel": "Diversão",
+        "categoryEmoji": "☻",
+        "cooldown": 5,
+        "userPermissions": [],
+        "botPermissions": [
+          "EmbedLinks"
+        ],
+        "file": "src/commands/fun/animal.js",
+        "mode": "prefix",
+        "usage": "!animal <type>",
+        "aliases": [],
+        "subcommands": []
+      },
+      {
+        "name": "facts",
+        "description": "mostra curiosidades aleatórias sobre animais",
+        "category": "FUN",
+        "categoryLabel": "Diversão",
+        "categoryEmoji": "☻",
+        "cooldown": 5,
+        "userPermissions": [],
+        "botPermissions": [
+          "EmbedLinks"
+        ],
+        "file": "src/commands/fun/facts.js",
+        "mode": "prefix",
+        "usage": "!facts <animal>",
+        "aliases": [
+          "fact"
+        ],
+        "subcommands": []
+      },
+      {
+        "name": "flip",
+        "description": "joga uma moeda ou mensagem",
+        "category": "FUN",
+        "categoryLabel": "Diversão",
+        "categoryEmoji": "☻",
+        "cooldown": 0,
+        "userPermissions": [],
+        "botPermissions": [
+          "EmbedLinks"
+        ],
+        "file": "src/commands/fun/flip.js",
+        "mode": "prefix",
+        "usage": "!flip coin | !flip text <input>",
+        "aliases": [],
+        "subcommands": [
+          {
+            "trigger": "coin",
+            "description": "joga uma moeda cara ou coroa"
+          },
+          {
+            "trigger": "text <input>",
+            "description": "inverte a mensagem enviada"
+          }
+        ]
+      },
+      {
+        "name": "meme",
+        "description": "pega um meme aleatório",
+        "category": "FUN",
+        "categoryLabel": "Diversão",
+        "categoryEmoji": "☻",
+        "cooldown": 20,
+        "userPermissions": [],
+        "botPermissions": [
+          "EmbedLinks"
+        ],
+        "file": "src/commands/fun/meme.js",
+        "mode": "prefix",
+        "usage": "!meme [category]",
+        "aliases": [],
+        "subcommands": []
+      },
+      {
+        "name": "snake",
+        "description": "joga o jogo da cobrinha no discord",
+        "category": "FUN",
+        "categoryLabel": "Diversão",
+        "categoryEmoji": "☻",
+        "cooldown": 300,
+        "userPermissions": [],
+        "botPermissions": [
+          "SendMessages",
+          "EmbedLinks",
+          "AddReactions",
+          "ReadMessageHistory",
+          "ManageMessages"
+        ],
+        "file": "src/commands/fun/snake.js",
+        "mode": "prefix",
+        "usage": "!snake",
+        "aliases": [],
+        "subcommands": []
+      },
+      {
+        "name": "together",
+        "description": "discord together",
+        "category": "FUN",
+        "categoryLabel": "Diversão",
+        "categoryEmoji": "☻",
+        "cooldown": 0,
+        "userPermissions": [],
+        "botPermissions": [
+          "EmbedLinks"
+        ],
+        "file": "src/commands/fun/together.js",
+        "mode": "prefix",
+        "usage": "!together <game>",
+        "aliases": [
+          "discordtogether"
+        ],
+        "subcommands": []
+      },
+      {
+        "name": "eval",
+        "description": "avalia algo",
+        "category": "OWNER",
+        "categoryLabel": "Dono",
+        "categoryEmoji": "♛",
+        "cooldown": 0,
+        "userPermissions": [],
+        "botPermissions": [
+          "EmbedLinks"
+        ],
+        "file": "src/commands/owner/eval.js",
+        "mode": "prefix",
+        "usage": "!eval <script>",
+        "aliases": [],
+        "subcommands": []
+      },
+      {
+        "name": "leaveserver",
+        "description": "leave a server.",
+        "category": "OWNER",
+        "categoryLabel": "Dono",
+        "categoryEmoji": "♛",
+        "cooldown": 0,
+        "userPermissions": [],
+        "botPermissions": [
+          "EmbedLinks"
+        ],
+        "file": "src/commands/owner/leaveserver.js",
+        "mode": "prefix",
+        "usage": "!leaveserver <serverId>",
+        "aliases": [],
+        "subcommands": []
+      },
+      {
+        "name": "listservers",
+        "description": "lista todos os servidores correspondentes",
+        "category": "OWNER",
+        "categoryLabel": "Dono",
+        "categoryEmoji": "♛",
+        "cooldown": 0,
+        "userPermissions": [],
+        "botPermissions": [
+          "EmbedLinks"
+        ],
+        "file": "src/commands/owner/listservers.js",
+        "mode": "prefix",
+        "usage": "!listservers [match]",
+        "aliases": [
+          "listserver",
+          "findserver",
+          "findservers"
+        ],
+        "subcommands": []
+      },
+      {
+        "name": "bank",
+        "description": "acesso a operações bancárias",
+        "category": "ECONOMY",
+        "categoryLabel": "Economia",
+        "categoryEmoji": "◉",
+        "cooldown": 0,
+        "userPermissions": [],
+        "botPermissions": [
+          "EmbedLinks"
+        ],
+        "file": "src/commands/economy/bank.js",
+        "mode": "prefix",
+        "usage": "!bank balance | !bank deposit <coins> | !bank withdraw <coins> | !bank transfer <user> <coins>",
+        "aliases": [],
+        "subcommands": [
+          {
+            "trigger": "balance",
+            "description": "verifique seu saldo"
+          },
+          {
+            "trigger": "deposit <coins>",
+            "description": "deposita moedas na sua conta bancária"
+          },
+          {
+            "trigger": "withdraw <coins>",
+            "description": "saca moedas da sua conta bancária"
+          },
+          {
+            "trigger": "transfer <user> <coins>",
+            "description": "transferir moedas para outro usuário"
+          }
+        ]
+      },
+      {
+        "name": "beg",
+        "description": "mendigar para alguém",
+        "category": "ECONOMY",
+        "categoryLabel": "Economia",
+        "categoryEmoji": "◉",
+        "cooldown": 21600,
+        "userPermissions": [],
+        "botPermissions": [
+          "EmbedLinks"
+        ],
+        "file": "src/commands/economy/beg.js",
+        "mode": "prefix",
+        "usage": "!beg",
+        "aliases": [],
+        "subcommands": []
+      },
+      {
+        "name": "daily",
+        "description": "receba um bônus diário",
+        "category": "ECONOMY",
+        "categoryLabel": "Economia",
+        "categoryEmoji": "◉",
+        "cooldown": 0,
+        "userPermissions": [],
+        "botPermissions": [
+          "EmbedLinks"
+        ],
+        "file": "src/commands/economy/daily.js",
+        "mode": "prefix",
+        "usage": "!daily",
+        "aliases": [],
+        "subcommands": []
+      },
+      {
+        "name": "gamble",
+        "description": "tente a sorte apostando",
+        "category": "ECONOMY",
+        "categoryLabel": "Economia",
+        "categoryEmoji": "◉",
+        "cooldown": 0,
+        "userPermissions": [],
+        "botPermissions": [
+          "EmbedLinks"
+        ],
+        "file": "src/commands/economy/gamble.js",
+        "mode": "prefix",
+        "usage": "!gamble <amount>",
+        "aliases": [
+          "slot"
+        ],
+        "subcommands": []
+      },
+      {
+        "name": "analytics",
+        "description": "exibe métricas reais de atividade do servidor registradas em MemberStats",
+        "category": "STATS",
+        "categoryLabel": "Estatísticas",
+        "categoryEmoji": "▦",
+        "cooldown": 5,
+        "userPermissions": [],
+        "botPermissions": [
+          "EmbedLinks"
+        ],
+        "file": "src/commands/stats/analytics.js",
+        "mode": "prefix",
+        "usage": "!analytics",
+        "aliases": [
+          "metricas"
+        ],
+        "subcommands": []
+      },
+      {
+        "name": "levelup",
+        "description": "configura o sistema de níveis",
+        "category": "STATS",
+        "categoryLabel": "Estatísticas",
+        "categoryEmoji": "▦",
+        "cooldown": 0,
+        "userPermissions": [
+          "ManageGuild"
+        ],
+        "botPermissions": [],
+        "file": "src/commands/stats/xp.js",
+        "mode": "prefix",
+        "usage": "!levelup message <new-message> | !levelup channel <#channel|off>",
+        "aliases": [],
+        "subcommands": [
+          {
+            "trigger": "message <new-message>",
+            "description": "definir mensagem personalizada de subida de nível"
+          },
+          {
+            "trigger": "channel <#channel|off>",
+            "description": "definir o canal para enviar mensagens de nível"
+          }
+        ]
+      },
+      {
+        "name": "rank",
+        "description": "exibe o rank dos membros neste servidor",
+        "category": "STATS",
+        "categoryLabel": "Estatísticas",
+        "categoryEmoji": "▦",
+        "cooldown": 5,
+        "userPermissions": [],
+        "botPermissions": [
+          "AttachFiles"
+        ],
+        "file": "src/commands/stats/rank.js",
+        "mode": "prefix",
+        "usage": "!rank [@member|id]",
+        "aliases": [],
+        "subcommands": []
+      },
+      {
+        "name": "stats",
+        "description": "exibe as estatísticas dos membros neste servidor",
+        "category": "STATS",
+        "categoryLabel": "Estatísticas",
+        "categoryEmoji": "▦",
+        "cooldown": 5,
+        "userPermissions": [],
+        "botPermissions": [],
+        "file": "src/commands/stats/stats.js",
+        "mode": "prefix",
+        "usage": "!stats [@member|id]",
+        "aliases": [],
+        "subcommands": []
+      },
+      {
+        "name": "statstracking",
+        "description": "ativa ou desativa o rastreamento de estatísticas no servidor",
+        "category": "STATS",
+        "categoryLabel": "Estatísticas",
+        "categoryEmoji": "▦",
+        "cooldown": 0,
+        "userPermissions": [
+          "ManageGuild"
+        ],
+        "botPermissions": [],
+        "file": "src/commands/stats/statstracking.js",
+        "mode": "prefix",
+        "usage": "!statstracking <on|off>",
+        "aliases": [
+          "statssystem",
+          "statstracking"
+        ],
+        "subcommands": []
+      },
+      {
+        "name": "filter",
+        "description": "adiciona um filtro à imagem fornecida",
+        "category": "IMAGE",
+        "categoryLabel": "Imagem",
+        "categoryEmoji": "▣",
+        "cooldown": 5,
+        "userPermissions": [],
+        "botPermissions": [
+          "EmbedLinks",
+          "AttachFiles"
+        ],
+        "file": "src/commands/image/filters.js",
+        "mode": "prefix",
+        "usage": "!filter",
+        "aliases": [
+          "blur",
+          "brighten",
+          "burn",
+          "darken",
+          "distort",
+          "greyscale",
+          "invert",
+          "pixelate",
+          "sepia",
+          "sharpen",
+          "threshold"
+        ],
+        "subcommands": []
+      },
+      {
+        "name": "generator",
+        "description": "gera um meme para a imagem fornecida",
+        "category": "IMAGE",
+        "categoryLabel": "Imagem",
+        "categoryEmoji": "▣",
+        "cooldown": 1,
+        "userPermissions": [],
+        "botPermissions": [
+          "EmbedLinks",
+          "AttachFiles"
+        ],
+        "file": "src/commands/image/generators.js",
+        "mode": "prefix",
+        "usage": "!generator",
+        "aliases": [
+          "ad",
+          "affect",
+          "beautiful",
+          "bobross",
+          "challenger",
+          "confusedstonk",
+          "delete",
+          "dexter",
+          "facepalm",
+          "hitler",
+          "jail",
+          "jokeoverhead",
+          "karaba",
+          "kyon-gun",
+          "mms",
+          "notstonk",
+          "poutine",
+          "rip",
+          "shit",
+          "stonk",
+          "tattoo",
+          "thomas",
+          "trash",
+          "wanted",
+          "worthless"
+        ],
+        "subcommands": []
+      },
+      {
+        "name": "overlay",
+        "description": "adiciona uma sobreposição à imagem fornecida",
+        "category": "IMAGE",
+        "categoryLabel": "Imagem",
+        "categoryEmoji": "▣",
+        "cooldown": 5,
+        "userPermissions": [],
+        "botPermissions": [
+          "EmbedLinks",
+          "AttachFiles"
+        ],
+        "file": "src/commands/image/overlay.js",
+        "mode": "prefix",
+        "usage": "!overlay",
+        "aliases": [
+          "approved",
+          "brazzers",
+          "gay",
+          "halloween",
+          "rejected",
+          "thuglife",
+          "to-be-continued",
+          "wasted"
+        ],
+        "subcommands": []
+      },
+      {
+        "name": "avatar",
+        "description": "mostra informações do avatar de um usuário",
+        "category": "INFORMATION",
+        "categoryLabel": "Informação",
+        "categoryEmoji": "☰",
+        "cooldown": 0,
+        "userPermissions": [],
+        "botPermissions": [
+          "EmbedLinks"
+        ],
+        "file": "src/commands/information/message/avatar.js",
+        "mode": "prefix",
+        "usage": "!avatar [@member|id]",
+        "aliases": [],
+        "subcommands": []
+      },
+      {
+        "name": "banner",
+        "description": "mostra o banner de perfil de um usuário",
+        "category": "INFORMATION",
+        "categoryLabel": "Informação",
+        "categoryEmoji": "☰",
+        "cooldown": 0,
+        "userPermissions": [],
+        "botPermissions": [
+          "EmbedLinks"
+        ],
+        "file": "src/commands/information/banner.js",
+        "mode": "prefix",
+        "usage": "!banner [@membro|id]",
+        "aliases": [],
+        "subcommands": []
+      },
+      {
+        "name": "botinvite",
+        "description": "fornece o convite do bot",
+        "category": "INFORMATION",
+        "categoryLabel": "Informação",
+        "categoryEmoji": "☰",
+        "cooldown": 0,
+        "userPermissions": [],
+        "botPermissions": [
+          "EmbedLinks"
+        ],
+        "file": "src/commands/information/message/botinvite.js",
+        "mode": "prefix",
+        "usage": "!botinvite",
+        "aliases": [],
+        "subcommands": []
+      },
+      {
+        "name": "botstats",
+        "description": "mostra informações do bot",
+        "category": "INFORMATION",
+        "categoryLabel": "Informação",
+        "categoryEmoji": "☰",
+        "cooldown": 5,
+        "userPermissions": [],
+        "botPermissions": [
+          "EmbedLinks"
+        ],
+        "file": "src/commands/information/message/botstats.js",
+        "mode": "prefix",
+        "usage": "!botstats",
+        "aliases": [
+          "botstat",
+          "botinfo"
+        ],
+        "subcommands": []
+      },
+      {
+        "name": "channelinfo",
+        "description": "mostra informações sobre um canal",
+        "category": "INFORMATION",
+        "categoryLabel": "Informação",
+        "categoryEmoji": "☰",
+        "cooldown": 0,
+        "userPermissions": [],
+        "botPermissions": [
+          "EmbedLinks"
+        ],
+        "file": "src/commands/information/message/channelinfo.js",
+        "mode": "prefix",
+        "usage": "!channelinfo [#channel|id]",
+        "aliases": [
+          "chinfo"
+        ],
+        "subcommands": []
+      },
+      {
+        "name": "emojiinfo",
+        "description": "mostra informações sobre um emoji",
+        "category": "INFORMATION",
+        "categoryLabel": "Informação",
+        "categoryEmoji": "☰",
+        "cooldown": 0,
+        "userPermissions": [],
+        "botPermissions": [
+          "EmbedLinks"
+        ],
+        "file": "src/commands/information/message/emojiinfo.js",
+        "mode": "prefix",
+        "usage": "!emojiinfo <emoji>",
+        "aliases": [],
+        "subcommands": []
+      },
+      {
+        "name": "guildinfo",
+        "description": "mostra informações sobre o servidor",
+        "category": "INFORMATION",
+        "categoryLabel": "Informação",
+        "categoryEmoji": "☰",
+        "cooldown": 5,
+        "userPermissions": [],
+        "botPermissions": [
+          "EmbedLinks"
+        ],
+        "file": "src/commands/information/message/guildinfo.js",
+        "mode": "prefix",
+        "usage": "!guildinfo",
+        "aliases": [
+          "serverinfo"
+        ],
+        "subcommands": []
+      },
+      {
+        "name": "leaderboard",
+        "description": "exibe o ranking de XP, convites e rep",
+        "category": "INFORMATION",
+        "categoryLabel": "Informação",
+        "categoryEmoji": "☰",
+        "cooldown": 0,
+        "userPermissions": [],
+        "botPermissions": [
+          "EmbedLinks"
+        ],
+        "file": "src/commands/information/leaderboard.js",
+        "mode": "prefix",
+        "usage": "!leaderboard <xp|invite|rep>",
+        "aliases": [
+          "lb"
+        ],
+        "subcommands": []
+      },
+      {
+        "name": "ping",
+        "description": "mostra o ping atual do bot com os servidores do Discord",
+        "category": "INFORMATION",
+        "categoryLabel": "Informação",
+        "categoryEmoji": "☰",
+        "cooldown": 0,
+        "userPermissions": [],
+        "botPermissions": [],
+        "file": "src/commands/information/ping.js",
+        "mode": "prefix",
+        "usage": "!ping",
+        "aliases": [],
+        "subcommands": []
+      },
+      {
+        "name": "uptime",
+        "description": "mostra o tempo de atividade do bot",
+        "category": "INFORMATION",
+        "categoryLabel": "Informação",
+        "categoryEmoji": "☰",
+        "cooldown": 0,
+        "userPermissions": [],
+        "botPermissions": [
+          "EmbedLinks"
+        ],
+        "file": "src/commands/information/message/uptime.js",
+        "mode": "prefix",
+        "usage": "!uptime",
+        "aliases": [],
+        "subcommands": []
+      },
+      {
+        "name": "userinfo",
+        "description": "mostra informações sobre o usuário",
+        "category": "INFORMATION",
+        "categoryLabel": "Informação",
+        "categoryEmoji": "☰",
+        "cooldown": 0,
+        "userPermissions": [],
+        "botPermissions": [
+          "EmbedLinks"
+        ],
+        "file": "src/commands/information/message/userinfo.js",
+        "mode": "prefix",
+        "usage": "!userinfo [@member|id]",
+        "aliases": [
+          "uinfo",
+          "memberinfo"
+        ],
+        "subcommands": []
+      },
+      {
+        "name": "ban",
+        "description": "bane o membro especificado",
+        "category": "MODERATION",
+        "categoryLabel": "Moderação",
+        "categoryEmoji": "⬣",
+        "cooldown": 0,
+        "userPermissions": [
+          "BanMembers"
+        ],
+        "botPermissions": [
+          "BanMembers"
+        ],
+        "file": "src/commands/moderation/ban.js",
+        "mode": "prefix",
+        "usage": "!ban <ID|@member> [reason]",
+        "aliases": [],
+        "subcommands": []
+      },
+      {
+        "name": "deafen",
+        "description": "ensurdecer o membro especificado nos canais de voz",
+        "category": "MODERATION",
+        "categoryLabel": "Moderação",
+        "categoryEmoji": "⬣",
+        "cooldown": 0,
+        "userPermissions": [
+          "DeafenMembers"
+        ],
+        "botPermissions": [
+          "DeafenMembers"
+        ],
+        "file": "src/commands/moderation/message/deafen.js",
+        "mode": "prefix",
+        "usage": "!deafen <ID|@member> [reason]",
+        "aliases": [],
+        "subcommands": []
+      },
+      {
+        "name": "disconnect",
+        "description": "desconectar o membro especificado do canal de voz",
+        "category": "MODERATION",
+        "categoryLabel": "Moderação",
+        "categoryEmoji": "⬣",
+        "cooldown": 0,
+        "userPermissions": [
+          "MuteMembers"
+        ],
+        "botPermissions": [],
+        "file": "src/commands/moderation/message/disconnect.js",
+        "mode": "prefix",
+        "usage": "!disconnect <ID|@member> [reason]",
+        "aliases": [],
+        "subcommands": []
+      },
+      {
+        "name": "kick",
+        "description": "expulsa o membro especificado",
+        "category": "MODERATION",
+        "categoryLabel": "Moderação",
+        "categoryEmoji": "⬣",
+        "cooldown": 0,
+        "userPermissions": [
+          "KickMembers"
+        ],
+        "botPermissions": [
+          "KickMembers"
+        ],
+        "file": "src/commands/moderation/kick.js",
+        "mode": "prefix",
+        "usage": "!kick <ID|@member> [reason]",
+        "aliases": [],
+        "subcommands": []
+      },
+      {
+        "name": "lock",
+        "description": "bloqueia o envio de mensagens em um canal de texto",
+        "category": "MODERATION",
+        "categoryLabel": "Moderação",
+        "categoryEmoji": "⬣",
+        "cooldown": 0,
+        "userPermissions": [
+          "ManageChannels"
+        ],
+        "botPermissions": [
+          "ManageChannels"
+        ],
+        "file": "src/commands/moderation/lock.js",
+        "mode": "prefix",
+        "usage": "!lock [#canal] [motivo]",
+        "aliases": [],
+        "subcommands": []
+      },
+      {
+        "name": "move",
+        "description": "mover o membro especificado para o canal de voz",
+        "category": "MODERATION",
+        "categoryLabel": "Moderação",
+        "categoryEmoji": "⬣",
+        "cooldown": 0,
+        "userPermissions": [
+          "MoveMembers"
+        ],
+        "botPermissions": [
+          "MoveMembers"
+        ],
+        "file": "src/commands/moderation/message/move.js",
+        "mode": "prefix",
+        "usage": "!move <ID|@member> <channel> [reason]",
+        "aliases": [],
+        "subcommands": []
+      },
+      {
+        "name": "nick",
+        "description": "comandos de apelido",
+        "category": "MODERATION",
+        "categoryLabel": "Moderação",
+        "categoryEmoji": "⬣",
+        "cooldown": 0,
+        "userPermissions": [
+          "ManageNicknames"
+        ],
+        "botPermissions": [
+          "ManageNicknames"
+        ],
+        "file": "src/commands/moderation/nick.js",
+        "mode": "prefix",
+        "usage": "!nick set <@member> <name> | !nick reset <@member>",
+        "aliases": [],
+        "subcommands": [
+          {
+            "trigger": "set <@member> <name>",
+            "description": "define o apelido do membro especificado"
+          },
+          {
+            "trigger": "reset <@member>",
+            "description": "reseta o apelido de um membro"
+          }
+        ]
+      },
+      {
+        "name": "purge",
+        "description": "exclui a quantidade especificada de mensagens",
+        "category": "MODERATION",
+        "categoryLabel": "Moderação",
+        "categoryEmoji": "⬣",
+        "cooldown": 0,
+        "userPermissions": [
+          "ManageMessages"
+        ],
+        "botPermissions": [
+          "ManageMessages",
+          "ReadMessageHistory"
+        ],
+        "file": "src/commands/moderation/message/purge.js",
+        "mode": "prefix",
+        "usage": "!purge <amount>",
+        "aliases": [],
+        "subcommands": []
+      },
+      {
+        "name": "purgeattach",
+        "description": "deleta a quantidade especificada de mensagens com anexos",
+        "category": "MODERATION",
+        "categoryLabel": "Moderação",
+        "categoryEmoji": "⬣",
+        "cooldown": 0,
+        "userPermissions": [
+          "ManageMessages"
+        ],
+        "botPermissions": [
+          "ManageMessages",
+          "ReadMessageHistory"
+        ],
+        "file": "src/commands/moderation/message/purgeattachment.js",
+        "mode": "prefix",
+        "usage": "!purgeattach [amount]",
+        "aliases": [
+          "purgeattachment",
+          "purgeattachments"
+        ],
+        "subcommands": []
+      },
+      {
+        "name": "purgebots",
+        "description": "deleta a quantidade especificada de mensagens de bots",
+        "category": "MODERATION",
+        "categoryLabel": "Moderação",
+        "categoryEmoji": "⬣",
+        "cooldown": 0,
+        "userPermissions": [
+          "ManageMessages"
+        ],
+        "botPermissions": [
+          "ManageMessages",
+          "ReadMessageHistory"
+        ],
+        "file": "src/commands/moderation/message/purgebots.js",
+        "mode": "prefix",
+        "usage": "!purgebots [amount]",
+        "aliases": [
+          "purgebot"
+        ],
+        "subcommands": []
+      },
+      {
+        "name": "purgelinks",
+        "description": "deleta a quantidade especificada de mensagens com links",
+        "category": "MODERATION",
+        "categoryLabel": "Moderação",
+        "categoryEmoji": "⬣",
+        "cooldown": 0,
+        "userPermissions": [
+          "ManageMessages"
+        ],
+        "botPermissions": [
+          "ManageMessages",
+          "ReadMessageHistory"
+        ],
+        "file": "src/commands/moderation/message/purgelinks.js",
+        "mode": "prefix",
+        "usage": "!purgelinks [amount]",
+        "aliases": [
+          "purgelink"
+        ],
+        "subcommands": []
+      },
+      {
+        "name": "purgetoken",
+        "description": "deleta a quantidade especificada de mensagens contendo o termo",
+        "category": "MODERATION",
+        "categoryLabel": "Moderação",
+        "categoryEmoji": "⬣",
+        "cooldown": 0,
+        "userPermissions": [
+          "ManageMessages"
+        ],
+        "botPermissions": [
+          "ManageMessages",
+          "ReadMessageHistory"
+        ],
+        "file": "src/commands/moderation/message/purgetoken.js",
+        "mode": "prefix",
+        "usage": "!purgetoken <token> [amount]",
+        "aliases": [],
+        "subcommands": []
+      },
+      {
+        "name": "purgeuser",
+        "description": "exclui a quantidade especificada de mensagens",
+        "category": "MODERATION",
+        "categoryLabel": "Moderação",
+        "categoryEmoji": "⬣",
+        "cooldown": 0,
+        "userPermissions": [
+          "ManageMessages"
+        ],
+        "botPermissions": [
+          "ManageMessages",
+          "ReadMessageHistory"
+        ],
+        "file": "src/commands/moderation/message/purgeuser.js",
+        "mode": "prefix",
+        "usage": "!purgeuser <@user|ID> [amount]",
+        "aliases": [
+          "purgeusers"
+        ],
+        "subcommands": []
+      },
+      {
+        "name": "slowmode",
+        "description": "define o modo lento de um canal de texto",
+        "category": "MODERATION",
+        "categoryLabel": "Moderação",
+        "categoryEmoji": "⬣",
+        "cooldown": 0,
+        "userPermissions": [
+          "ManageChannels"
+        ],
+        "botPermissions": [
+          "ManageChannels"
+        ],
+        "file": "src/commands/moderation/slowmode.js",
+        "mode": "prefix",
+        "usage": "!slowmode <segundos|10s|2m|1h|off> [#canal]",
+        "aliases": [],
+        "subcommands": []
+      },
+      {
+        "name": "softban",
+        "description": "aplica softban no membro especificado. Expulsa e apaga mensagens",
+        "category": "MODERATION",
+        "categoryLabel": "Moderação",
+        "categoryEmoji": "⬣",
+        "cooldown": 0,
+        "userPermissions": [
+          "KickMembers"
+        ],
+        "botPermissions": [
+          "BanMembers"
+        ],
+        "file": "src/commands/moderation/softban.js",
+        "mode": "prefix",
+        "usage": "!softban <ID|@member> [reason]",
+        "aliases": [],
+        "subcommands": []
+      },
+      {
+        "name": "timeout",
+        "description": "silencia o membro especificado",
+        "category": "MODERATION",
+        "categoryLabel": "Moderação",
+        "categoryEmoji": "⬣",
+        "cooldown": 0,
+        "userPermissions": [
+          "ModerateMembers"
+        ],
+        "botPermissions": [
+          "ModerateMembers"
+        ],
+        "file": "src/commands/moderation/timeout.js",
+        "mode": "prefix",
+        "usage": "!timeout <ID|@member> <duration> [reason]",
+        "aliases": [
+          "mute"
+        ],
+        "subcommands": []
+      },
+      {
+        "name": "unban",
+        "description": "remove o banimento do membro especificado",
+        "category": "MODERATION",
+        "categoryLabel": "Moderação",
+        "categoryEmoji": "⬣",
+        "cooldown": 0,
+        "userPermissions": [
+          "BanMembers"
+        ],
+        "botPermissions": [
+          "BanMembers"
+        ],
+        "file": "src/commands/moderation/unban.js",
+        "mode": "prefix",
+        "usage": "!unban <ID|@member> [reason]",
+        "aliases": [],
+        "subcommands": []
+      },
+      {
+        "name": "undeafen",
+        "description": "remover o ensurdecimento do membro especificado nos canais de voz",
+        "category": "MODERATION",
+        "categoryLabel": "Moderação",
+        "categoryEmoji": "⬣",
+        "cooldown": 0,
+        "userPermissions": [
+          "DeafenMembers"
+        ],
+        "botPermissions": [
+          "DeafenMembers"
+        ],
+        "file": "src/commands/moderation/message/undeafen.js",
+        "mode": "prefix",
+        "usage": "!undeafen <ID|@member> [reason]",
+        "aliases": [],
+        "subcommands": []
+      },
+      {
+        "name": "unlock",
+        "description": "desbloqueia o envio de mensagens em um canal de texto",
+        "category": "MODERATION",
+        "categoryLabel": "Moderação",
+        "categoryEmoji": "⬣",
+        "cooldown": 0,
+        "userPermissions": [
+          "ManageChannels"
+        ],
+        "botPermissions": [
+          "ManageChannels"
+        ],
+        "file": "src/commands/moderation/unlock.js",
+        "mode": "prefix",
+        "usage": "!unlock [#canal] [motivo]",
+        "aliases": [],
+        "subcommands": []
+      },
+      {
+        "name": "untimeout",
+        "description": "remove o silenciamento de um membro",
+        "category": "MODERATION",
+        "categoryLabel": "Moderação",
+        "categoryEmoji": "⬣",
+        "cooldown": 0,
+        "userPermissions": [
+          "ModerateMembers"
+        ],
+        "botPermissions": [
+          "ModerateMembers"
+        ],
+        "file": "src/commands/moderation/untimeout.js",
+        "mode": "prefix",
+        "usage": "!untimeout <ID|@member> [reason]",
+        "aliases": [
+          "unmute"
+        ],
+        "subcommands": []
+      },
+      {
+        "name": "vmute",
+        "description": "silencia o canal de voz do membro especificado",
+        "category": "MODERATION",
+        "categoryLabel": "Moderação",
+        "categoryEmoji": "⬣",
+        "cooldown": 0,
+        "userPermissions": [
+          "MuteMembers"
+        ],
+        "botPermissions": [
+          "MuteMembers"
+        ],
+        "file": "src/commands/moderation/message/vmute.js",
+        "mode": "prefix",
+        "usage": "!vmute <ID|@member> [reason]",
+        "aliases": [],
+        "subcommands": []
+      },
+      {
+        "name": "vunmute",
+        "description": "remove o silêncio de voz do membro especificado",
+        "category": "MODERATION",
+        "categoryLabel": "Moderação",
+        "categoryEmoji": "⬣",
+        "cooldown": 0,
+        "userPermissions": [
+          "MuteMembers"
+        ],
+        "botPermissions": [
+          "MuteMembers"
+        ],
+        "file": "src/commands/moderation/message/vunmute.js",
+        "mode": "prefix",
+        "usage": "!vunmute <ID|@member> [reason]",
+        "aliases": [],
+        "subcommands": []
+      },
+      {
+        "name": "warn",
+        "description": "avisa o membro especificado",
+        "category": "MODERATION",
+        "categoryLabel": "Moderação",
+        "categoryEmoji": "⬣",
+        "cooldown": 0,
+        "userPermissions": [
+          "KickMembers"
+        ],
+        "botPermissions": [],
+        "file": "src/commands/moderation/warn.js",
+        "mode": "prefix",
+        "usage": "!warn <ID|@member> [reason]",
+        "aliases": [],
+        "subcommands": []
+      },
+      {
+        "name": "warnings",
+        "description": "listar ou limpar avisos do usuário",
+        "category": "MODERATION",
+        "categoryLabel": "Moderação",
+        "categoryEmoji": "⬣",
+        "cooldown": 0,
+        "userPermissions": [
+          "KickMembers"
+        ],
+        "botPermissions": [],
+        "file": "src/commands/moderation/warnings.js",
+        "mode": "prefix",
+        "usage": "!warnings list [member] | !warnings clear <member>",
+        "aliases": [],
+        "subcommands": [
+          {
+            "trigger": "list [member]",
+            "description": "lista todos os avisos de um usuário"
+          },
+          {
+            "trigger": "clear <member>",
+            "description": "limpa todos os avisos de um usuário"
+          }
+        ]
+      },
+      {
+        "name": "bassboost",
+        "description": "define o nível do bassboost",
+        "category": "MUSIC",
+        "categoryLabel": "Música",
+        "categoryEmoji": "♪",
+        "cooldown": 5,
+        "userPermissions": [],
+        "botPermissions": [],
+        "file": "src/commands/music/bassboost.js",
+        "mode": "prefix",
+        "usage": "!bassboost <none|low|medium|high>",
+        "aliases": [],
+        "subcommands": []
+      },
+      {
+        "name": "loop",
+        "description": "repete a música ou fila",
+        "category": "MUSIC",
+        "categoryLabel": "Música",
+        "categoryEmoji": "♪",
+        "cooldown": 5,
+        "userPermissions": [],
+        "botPermissions": [],
+        "file": "src/commands/music/loop.js",
+        "mode": "prefix",
+        "usage": "!loop <queue|track>",
+        "aliases": [],
+        "subcommands": []
+      },
+      {
+        "name": "lyric",
+        "description": "busca a letra da música",
+        "category": "MUSIC",
+        "categoryLabel": "Música",
+        "categoryEmoji": "♪",
+        "cooldown": 5,
+        "userPermissions": [],
+        "botPermissions": [],
+        "file": "src/commands/music/lyric.js",
+        "mode": "prefix",
+        "usage": "!lyric <Título da Música - cantor>",
+        "aliases": [],
+        "subcommands": []
+      },
+      {
+        "name": "np",
+        "description": "mostra qual faixa está tocando agora",
+        "category": "MUSIC",
+        "categoryLabel": "Música",
+        "categoryEmoji": "♪",
+        "cooldown": 5,
+        "userPermissions": [],
+        "botPermissions": [],
+        "file": "src/commands/music/np.js",
+        "mode": "prefix",
+        "usage": "!np",
+        "aliases": [],
+        "subcommands": []
+      },
+      {
+        "name": "pause",
+        "description": "pausa o player de música",
+        "category": "MUSIC",
+        "categoryLabel": "Música",
+        "categoryEmoji": "♪",
+        "cooldown": 5,
+        "userPermissions": [],
+        "botPermissions": [],
+        "file": "src/commands/music/pause.js",
+        "mode": "prefix",
+        "usage": "!pause",
+        "aliases": [],
+        "subcommands": []
+      },
+      {
+        "name": "play",
+        "description": "play a song from youtube",
+        "category": "MUSIC",
+        "categoryLabel": "Música",
+        "categoryEmoji": "♪",
+        "cooldown": 5,
+        "userPermissions": [],
+        "botPermissions": [],
+        "file": "src/commands/music/play.js",
+        "mode": "prefix",
+        "usage": "!play <song-name>",
+        "aliases": [],
+        "subcommands": []
+      },
+      {
+        "name": "playlist",
+        "description": "salva e toca playlists da fila",
+        "category": "MUSIC",
+        "categoryLabel": "Música",
+        "categoryEmoji": "♪",
+        "cooldown": 5,
+        "userPermissions": [],
+        "botPermissions": [],
+        "file": "src/commands/music/playlist.js",
+        "mode": "prefix",
+        "usage": "!playlist <salvar|tocar|listar|apagar> [nome]",
+        "aliases": [],
+        "subcommands": []
+      },
+      {
+        "name": "queue",
+        "description": "displays the current music queue",
+        "category": "MUSIC",
+        "categoryLabel": "Música",
+        "categoryEmoji": "♪",
+        "cooldown": 5,
+        "userPermissions": [],
+        "botPermissions": [],
+        "file": "src/commands/music/queue.js",
+        "mode": "prefix",
+        "usage": "!queue [page]",
+        "aliases": [],
+        "subcommands": []
+      },
+      {
+        "name": "resume",
+        "description": "resumes the music player",
+        "category": "MUSIC",
+        "categoryLabel": "Música",
+        "categoryEmoji": "♪",
+        "cooldown": 5,
+        "userPermissions": [],
+        "botPermissions": [],
+        "file": "src/commands/music/resume.js",
+        "mode": "prefix",
+        "usage": "!resume",
+        "aliases": [],
+        "subcommands": []
+      },
+      {
+        "name": "search",
+        "description": "search for matching songs on youtube",
+        "category": "MUSIC",
+        "categoryLabel": "Música",
+        "categoryEmoji": "♪",
+        "cooldown": 5,
+        "userPermissions": [],
+        "botPermissions": [],
+        "file": "src/commands/music/search.js",
+        "mode": "prefix",
+        "usage": "!search <song-name>",
+        "aliases": [],
+        "subcommands": []
+      },
+      {
+        "name": "seek",
+        "description": "define a posição da música atual para a posição especificada",
+        "category": "MUSIC",
+        "categoryLabel": "Música",
+        "categoryEmoji": "♪",
+        "cooldown": 5,
+        "userPermissions": [],
+        "botPermissions": [],
+        "file": "src/commands/music/seek.js",
+        "mode": "prefix",
+        "usage": "!seek <duration>",
+        "aliases": [],
+        "subcommands": []
+      },
+      {
+        "name": "shuffle",
+        "description": "embaralha a fila",
+        "category": "MUSIC",
+        "categoryLabel": "Música",
+        "categoryEmoji": "♪",
+        "cooldown": 5,
+        "userPermissions": [],
+        "botPermissions": [],
+        "file": "src/commands/music/shuffle.js",
+        "mode": "prefix",
+        "usage": "!shuffle",
+        "aliases": [],
+        "subcommands": []
+      },
+      {
+        "name": "skip",
+        "description": "pula a música atual",
+        "category": "MUSIC",
+        "categoryLabel": "Música",
+        "categoryEmoji": "♪",
+        "cooldown": 5,
+        "userPermissions": [],
+        "botPermissions": [],
+        "file": "src/commands/music/skip.js",
+        "mode": "prefix",
+        "usage": "!skip",
+        "aliases": [],
+        "subcommands": []
+      },
+      {
+        "name": "stop",
+        "description": "para o reprodutor de música",
+        "category": "MUSIC",
+        "categoryLabel": "Música",
+        "categoryEmoji": "♪",
+        "cooldown": 5,
+        "userPermissions": [],
+        "botPermissions": [],
+        "file": "src/commands/music/stop.js",
+        "mode": "prefix",
+        "usage": "!stop",
+        "aliases": [],
+        "subcommands": []
+      },
+      {
+        "name": "volume",
+        "description": "define o volume do reprodutor de música",
+        "category": "MUSIC",
+        "categoryLabel": "Música",
+        "categoryEmoji": "♪",
+        "cooldown": 5,
+        "userPermissions": [],
+        "botPermissions": [],
+        "file": "src/commands/music/volume.js",
+        "mode": "prefix",
+        "usage": "!volume <1-100>",
+        "aliases": [],
+        "subcommands": []
+      },
+      {
+        "name": "rep",
+        "description": "dar reputação a um usuário",
+        "category": "SOCIAL",
+        "categoryLabel": "Social",
+        "categoryEmoji": "♥",
+        "cooldown": 0,
+        "userPermissions": [],
+        "botPermissions": [
+          "EmbedLinks"
+        ],
+        "file": "src/commands/social/reputation.js",
+        "mode": "prefix",
+        "usage": "!rep view [user] | !rep give [user]",
+        "aliases": [
+          "reputation"
+        ],
+        "subcommands": [
+          {
+            "trigger": "view [user]",
+            "description": "ver a reputação de um usuário"
+          },
+          {
+            "trigger": "give [user]",
+            "description": "dar reputação a um usuário"
+          }
+        ]
+      },
+      {
+        "name": "giveaway",
+        "description": "comandos de sorteio",
+        "category": "GIVEAWAY",
+        "categoryLabel": "Sorteios",
+        "categoryEmoji": "★",
+        "cooldown": 0,
+        "userPermissions": [],
+        "botPermissions": [],
+        "file": "src/commands/giveaways/giveaway.js",
+        "mode": "prefix",
+        "usage": "!giveaway start <#channel> | !giveaway pause <messageId> | !giveaway resume <messageId> | !giveaway end <messageId> | !giveaway reroll <messageId> | !giveaway list | !giveaway edit <messageId>",
+        "aliases": [],
+        "subcommands": [
+          {
+            "trigger": "start <#channel>",
+            "description": "configurar um novo sorteio"
+          },
+          {
+            "trigger": "pause <messageId>",
+            "description": "pause a giveaway"
+          },
+          {
+            "trigger": "resume <messageId>",
+            "description": "retoma um sorteio pausado"
+          },
+          {
+            "trigger": "end <messageId>",
+            "description": "end a giveaway"
+          },
+          {
+            "trigger": "reroll <messageId>",
+            "description": "reroll a giveaway"
+          },
+          {
+            "trigger": "list",
+            "description": "lista todos os sorteios"
+          },
+          {
+            "trigger": "edit <messageId>",
+            "description": "edit a giveaway"
+          }
+        ]
+      },
+      {
+        "name": "suggest",
+        "description": "submit a suggestion",
+        "category": "SUGGESTION",
+        "categoryLabel": "Sugestões",
+        "categoryEmoji": "✎",
+        "cooldown": 20,
+        "userPermissions": [],
+        "botPermissions": [],
+        "file": "src/commands/suggestions/suggest.js",
+        "mode": "prefix",
+        "usage": "!suggest <suggestion>",
+        "aliases": [],
+        "subcommands": []
+      },
+      {
+        "name": "suggestion",
+        "description": "configura o sistema de sugestões",
+        "category": "SUGGESTION",
+        "categoryLabel": "Sugestões",
+        "categoryEmoji": "✎",
+        "cooldown": 0,
+        "userPermissions": [
+          "ManageGuild"
+        ],
+        "botPermissions": [],
+        "file": "src/commands/suggestions/suggestion.js",
+        "mode": "prefix",
+        "usage": "!suggestion status <on|off> | !suggestion channel <#channel|off> | !suggestion appch <#channel> | !suggestion rejch <#channel> | !suggestion approve <channel> <messageId> [reason] | !suggestion reject <channel> <messageId> [reason] | !suggestion staffadd <roleId> | !suggestion staffremove <roleId>",
+        "aliases": [],
+        "subcommands": [
+          {
+            "trigger": "status <on|off>",
+            "description": "ativa/desativa o sistema de sugestões"
+          },
+          {
+            "trigger": "channel <#channel|off>",
+            "description": "configurar o canal de sugestões ou desativá-lo"
+          },
+          {
+            "trigger": "appch <#channel>",
+            "description": "configurar o canal de sugestões aprovadas ou desativá-lo"
+          },
+          {
+            "trigger": "rejch <#channel>",
+            "description": "configurar o canal de sugestões rejeitadas ou desativá-lo"
+          },
+          {
+            "trigger": "approve <channel> <messageId> [reason]",
+            "description": "approve a suggestion"
+          },
+          {
+            "trigger": "reject <channel> <messageId> [reason]",
+            "description": "reject a suggestion"
+          },
+          {
+            "trigger": "staffadd <roleId>",
+            "description": "adicionar um cargo de staff"
+          },
+          {
+            "trigger": "staffremove <roleId>",
+            "description": "remove um cargo de staff"
+          }
+        ]
+      },
+      {
+        "name": "bigemoji",
+        "description": "ampliar um emoji",
+        "category": "UTILITY",
+        "categoryLabel": "Utilidades",
+        "categoryEmoji": "⚒",
+        "cooldown": 0,
+        "userPermissions": [],
+        "botPermissions": [
+          "EmbedLinks"
+        ],
+        "file": "src/commands/utility/bigemoji.js",
+        "mode": "prefix",
+        "usage": "!bigemoji <emoji>",
+        "aliases": [
+          "enlarge"
+        ],
+        "subcommands": []
+      },
+      {
+        "name": "covid",
+        "description": "obter estatísticas da covid para um país",
+        "category": "UTILITY",
+        "categoryLabel": "Utilidades",
+        "categoryEmoji": "⚒",
+        "cooldown": 5,
+        "userPermissions": [],
+        "botPermissions": [
+          "EmbedLinks"
+        ],
+        "file": "src/commands/utility/covid.js",
+        "mode": "prefix",
+        "usage": "!covid <country>",
+        "aliases": [],
+        "subcommands": []
+      },
+      {
+        "name": "github",
+        "description": "mostra estatísticas do github de um usuário",
+        "category": "UTILITY",
+        "categoryLabel": "Utilidades",
+        "categoryEmoji": "⚒",
+        "cooldown": 10,
+        "userPermissions": [],
+        "botPermissions": [
+          "EmbedLinks"
+        ],
+        "file": "src/commands/utility/github.js",
+        "mode": "prefix",
+        "usage": "!github <username>",
+        "aliases": [
+          "git"
+        ],
+        "subcommands": []
+      },
+      {
+        "name": "help",
+        "description": "menu de ajuda de comandos",
+        "category": "UTILITY",
+        "categoryLabel": "Utilidades",
+        "categoryEmoji": "⚒",
+        "cooldown": 0,
+        "userPermissions": [],
+        "botPermissions": [
+          "EmbedLinks"
+        ],
+        "file": "src/commands/utility/help.js",
+        "mode": "prefix",
+        "usage": "!help [command]",
+        "aliases": [],
+        "subcommands": []
+      },
+      {
+        "name": "obsessed",
+        "description": "conversa com a IA Obsessed 4PP (dono e Fov rlk)",
+        "category": "UTILITY",
+        "categoryLabel": "Utilidades",
+        "categoryEmoji": "⚒",
+        "cooldown": 0,
+        "userPermissions": [],
+        "botPermissions": [],
+        "file": "src/commands/owner/obsessed.js",
+        "mode": "prefix",
+        "usage": "!obsessed <mensagem>",
+        "aliases": [],
+        "subcommands": []
+      },
+      {
+        "name": "paste",
+        "description": "Cole algo no sourceb.in",
+        "category": "UTILITY",
+        "categoryLabel": "Utilidades",
+        "categoryEmoji": "⚒",
+        "cooldown": 5,
+        "userPermissions": [],
+        "botPermissions": [
+          "EmbedLinks"
+        ],
+        "file": "src/commands/utility/paste.js",
+        "mode": "prefix",
+        "usage": "!paste <title> <content>",
+        "aliases": [],
+        "subcommands": []
+      },
+      {
+        "name": "pokedex",
+        "description": "mostra informações de pokémon",
+        "category": "UTILITY",
+        "categoryLabel": "Utilidades",
+        "categoryEmoji": "⚒",
+        "cooldown": 5,
+        "userPermissions": [],
+        "botPermissions": [
+          "EmbedLinks"
+        ],
+        "file": "src/commands/utility/pokedex.js",
+        "mode": "prefix",
+        "usage": "!pokedex <pokemon>",
+        "aliases": [],
+        "subcommands": []
+      },
+      {
+        "name": "proxies",
+        "description": "busca proxies. Tipos disponíveis: http, socks4, socks5",
+        "category": "UTILITY",
+        "categoryLabel": "Utilidades",
+        "categoryEmoji": "⚒",
+        "cooldown": 5,
+        "userPermissions": [],
+        "botPermissions": [
+          "EmbedLinks",
+          "AttachFiles"
+        ],
+        "file": "src/commands/utility/proxies.js",
+        "mode": "prefix",
+        "usage": "!proxies [type]",
+        "aliases": [],
+        "subcommands": []
+      },
+      {
+        "name": "translate",
+        "description": "traduz de um idioma para outro",
+        "category": "UTILITY",
+        "categoryLabel": "Utilidades",
+        "categoryEmoji": "⚒",
+        "cooldown": 20,
+        "userPermissions": [],
+        "botPermissions": [
+          "EmbedLinks"
+        ],
+        "file": "src/commands/utility/translate.js",
+        "mode": "prefix",
+        "usage": "!translate <iso-code> <message>",
+        "aliases": [
+          "tr"
+        ],
+        "subcommands": []
+      },
+      {
+        "name": "urban",
+        "description": "pesquisa no urban dictionary",
+        "category": "UTILITY",
+        "categoryLabel": "Utilidades",
+        "categoryEmoji": "⚒",
+        "cooldown": 5,
+        "userPermissions": [],
+        "botPermissions": [
+          "EmbedLinks"
+        ],
+        "file": "src/commands/utility/urban.js",
+        "mode": "prefix",
+        "usage": "!urban <word>",
+        "aliases": [],
+        "subcommands": []
+      },
+      {
+        "name": "weather",
+        "description": "obtém informações do clima",
+        "category": "UTILITY",
+        "categoryLabel": "Utilidades",
+        "categoryEmoji": "⚒",
+        "cooldown": 5,
+        "userPermissions": [],
+        "botPermissions": [
+          "EmbedLinks"
+        ],
+        "file": "src/commands/utility/weather.js",
+        "mode": "prefix",
+        "usage": "!weather <place>",
+        "aliases": [],
+        "subcommands": []
+      },
+      {
+        "name": "voicemaster",
+        "description": "configurar salas de voz temporárias com painel de botões",
+        "category": "ADMIN",
+        "categoryLabel": "Administração",
+        "categoryEmoji": "⚙",
+        "cooldown": 0,
+        "userPermissions": [
+          "ManageGuild"
+        ],
+        "botPermissions": [],
+        "file": "src/commands/admin/reaction-role/addrr.js",
+        "mode": "prefix",
+        "usage": "!voicemaster setup",
+        "aliases": [],
+        "subcommands": []
+      }
+    ]
+  }
+}

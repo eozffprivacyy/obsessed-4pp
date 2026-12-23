@@ -1,0 +1,1005 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Seus servidores · Obsessed 4PP</title>
+<link rel="icon" href="https://cdn.discordapp.com/avatars/1572934664937668721/fde5ad8c991cea2e311407d788278c5e.png?size=256">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #060606;
+    --surface: #0d0d0d;
+    --surface-2: #151515;
+    --border: rgba(255, 255, 255, 0.08);
+    --text: #f5f5f5;
+    --muted: #9f9f9f;
+    --red: #ff5c8a;
+    --pink: #ff7aa2;
+    --rose: #ff7aa2;
+    --ease: cubic-bezier(0.22, 1, 0.36, 1);
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html, body { background: var(--bg); color: var(--text); font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; font-size: 14px; }
+  a { color: inherit; text-decoration: none; }
+  button { font-family: inherit; color: inherit; cursor: pointer; }
+
+  .dashboard {
+    min-height: 100vh;
+    padding-left: 268px;
+    transition: padding-left 0.28s var(--ease);
+  }
+
+  .dashboard[data-sidebar="false"] {
+    padding-left: 0;
+  }
+
+  /* Sidebar fixa 268px (proporções da referência) */
+  .sidebar {
+    position: fixed;
+    inset: 0 auto 0 0;
+    width: 268px;
+    background: #080808;
+    border-right: 1px solid var(--border);
+    display: flex;
+    flex-direction: column;
+    padding: 18px 8px 10px;
+    z-index: 40;
+    overflow-y: auto;
+    transition: translate 0.28s var(--ease), visibility 0.28s;
+  }
+
+  .dashboard[data-sidebar="false"] .sidebar {
+    translate: -100% 0;
+    visibility: hidden;
+  }
+
+  .sidebar-brand {
+    padding: 0 12px 21px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  .brand {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+
+  .brand img {
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 1px solid rgba(255, 122, 162, 0.35);
+  }
+
+  .brand strong {
+    display: block;
+    font-size: 14px;
+    font-family: "Plus Jakarta Sans", Inter, sans-serif;
+    line-height: 1.15;
+  }
+
+  .brand small {
+    display: block;
+    font-size: 11px;
+    color: var(--muted);
+  }
+
+  .mobile-close {
+    display: none;
+    width: 32px;
+    height: 32px;
+    border-radius: 9px;
+    border: 1px solid var(--border);
+    background: rgba(255, 255, 255, 0.04);
+    align-items: center;
+    justify-content: center;
+  }
+
+  .easy-nav {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+  }
+
+  .easy-nav-group {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+  }
+
+  .easy-nav-label {
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: #727272;
+    padding: 0 12px 4px;
+  }
+
+  .easy-nav-item {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    min-height: 56px;
+    padding: 8px 12px 8px 8px;
+    border-radius: 16px;
+    color: var(--muted);
+    background: transparent;
+    border: 1px solid transparent;
+    text-align: left;
+    width: 100%;
+    transition: color 0.18s, background 0.18s, border-color 0.18s;
+  }
+
+  .easy-nav-item:hover {
+    color: var(--text);
+    background: rgba(255, 255, 255, 0.04);
+  }
+
+  .easy-nav-item.active {
+    color: var(--text);
+    background: rgba(255, 255, 255, 0.04);
+    border-color: rgba(255, 255, 255, 0.07);
+  }
+
+  .easy-nav-tile {
+    display: grid;
+    place-items: center;
+    width: 40px;
+    height: 40px;
+    flex: none;
+    border-radius: 12px;
+    background: var(--surface-2);
+    border: 1px solid rgba(255, 255, 255, 0.06);
+    color: var(--muted);
+  }
+
+  .easy-nav-item.active .easy-nav-tile {
+    background: var(--red);
+    color: #fff;
+    border-color: transparent;
+    box-shadow: 0 6px 18px rgba(255, 92, 138, 0.35);
+  }
+
+  .easy-nav-text strong {
+    display: block;
+    font-size: 13.5px;
+    font-weight: 600;
+    line-height: 1.25;
+  }
+
+  .easy-nav-text small {
+    display: block;
+    font-size: 11px;
+    color: #828282;
+    line-height: 1.25;
+    margin-top: 2px;
+  }
+
+  .soon-dot {
+    margin-left: auto;
+    font-size: 10px;
+    padding: 2px 7px;
+    border-radius: 999px;
+    background: rgba(255, 122, 162, 0.14);
+    color: var(--rose);
+    font-weight: 600;
+    flex: none;
+  }
+
+  .sidebar-bottom {
+    margin-top: auto;
+    padding-top: 24px;
+    position: relative;
+  }
+
+  .profile-menu {
+    display: none;
+    background: #131313;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 18px;
+    padding: 8px;
+    margin-bottom: 10px;
+    box-shadow: 0 18px 40px rgba(0, 0, 0, 0.5);
+  }
+
+  .profile-menu.is-open {
+    display: block;
+  }
+
+  .profile-menu a,
+  .profile-menu button {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 10px 10px;
+    border-radius: 11px;
+    border: 0;
+    background: transparent;
+    font-size: 13px;
+    text-align: left;
+    color: #d8d8d8;
+    transition: background 0.16s, color 0.16s;
+  }
+
+  .profile-menu a:hover,
+  .profile-menu button:hover {
+    background: rgba(255, 255, 255, 0.06);
+    color: #fff;
+  }
+
+  .profile-menu em {
+    margin-left: auto;
+    font-style: normal;
+    font-size: 11px;
+    padding: 2px 7px;
+    border-radius: 999px;
+    background: rgba(255, 92, 138, 0.22);
+    color: #ff7aa2;
+  }
+
+  .profile-menu .menu-sep {
+    height: 1px;
+    background: var(--border);
+    margin: 6px 4px;
+  }
+
+  .profile-menu .menu-exit {
+    color: var(--rose);
+  }
+
+  .profile-trigger {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 10px;
+    border-radius: 14px;
+    background: var(--surface-2);
+    border: 1px solid var(--border);
+    text-align: left;
+    transition: border-color 0.16s, background 0.16s;
+  }
+
+  .profile-trigger:hover {
+    border-color: rgba(255, 122, 162, 0.35);
+    background: #1a1a1a;
+  }
+
+  .profile-trigger img {
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    object-fit: cover;
+  }
+
+  .profile-trigger strong {
+    display: block;
+    font-size: 12.5px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+
+  .profile-trigger span {
+    display: block;
+    font-size: 11px;
+    color: var(--muted);
+  }
+
+  /* Topbar 56px */
+  .topbar {
+    height: 56px;
+    padding: 0 18px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+    border-bottom: 1px solid var(--border);
+    background: rgba(6, 6, 6, 0.85);
+    position: sticky;
+    top: 0;
+    z-index: 20;
+    backdrop-filter: blur(16px);
+  }
+
+  .breadcrumb {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 13.5px;
+    font-weight: 600;
+  }
+
+  .icon-btn {
+    width: 34px;
+    height: 34px;
+    border-radius: 9px;
+    border: 1px solid transparent;
+    background: transparent;
+    display: grid;
+    place-items: center;
+    color: var(--muted);
+    transition: background 0.16s, color 0.16s, border-color 0.16s;
+  }
+
+  .icon-btn:hover {
+    background: rgba(255, 255, 255, 0.06);
+    color: #fff;
+    border-color: var(--border);
+  }
+
+  .topbar-actions {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+
+  .mode-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 9px;
+    padding: 6px 12px;
+    border-radius: 999px;
+    background: rgba(255, 92, 138, 0.16);
+    border: 1px solid rgba(255, 122, 162, 0.28);
+    color: #ff7aa2;
+    font-size: 12px;
+    font-weight: 700;
+  }
+
+  .mode-pill i {
+    width: 30px;
+    height: 16px;
+    border-radius: 999px;
+    background: #fff;
+    position: relative;
+    display: inline-block;
+  }
+
+  .mode-pill i::after {
+    content: "";
+    position: absolute;
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    background: var(--red);
+    top: 2px;
+    right: 2px;
+    transition: transform 0.2s var(--ease);
+  }
+
+  .mode-pill.is-off {
+    opacity: 0.6;
+    background: rgba(255, 255, 255, 0.05);
+    border-color: var(--border);
+    color: var(--muted);
+  }
+
+  .mode-pill.is-off i::after {
+    transform: translateX(-14px);
+    background: #333333;
+  }
+
+  .topbar-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 7px 12px;
+    border-radius: 10px;
+    font-size: 12.5px;
+    color: var(--muted);
+    transition: background 0.16s, color 0.16s;
+  }
+
+  .topbar-link:hover {
+    background: rgba(255, 255, 255, 0.06);
+    color: #fff;
+  }
+
+  /* Conteúdo principal max-width 1044px */
+  .main-content {
+    max-width: 1044px;
+    margin: 0 auto;
+    padding: 28px 32px 80px;
+  }
+
+  .page-head {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 16px;
+  }
+
+  .page-head h1 {
+    font-family: "Plus Jakarta Sans", Inter, sans-serif;
+    font-size: 28px;
+    font-weight: 800;
+    letter-spacing: -0.03em;
+  }
+
+  .page-head p {
+    color: var(--muted);
+    font-size: 14px;
+    margin-top: 6px;
+  }
+
+  .summary-strip {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 12px;
+    margin: 22px 0 26px;
+  }
+
+  .summary-tile {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    padding: 14px 18px;
+  }
+
+  .summary-tile small {
+    font-size: 11px;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--muted);
+  }
+
+  .summary-tile strong {
+    display: block;
+    font-family: "Plus Jakarta Sans", Inter, sans-serif;
+    font-size: 22px;
+    margin-top: 4px;
+  }
+
+  .tabs {
+    display: inline-flex;
+    gap: 6px;
+    padding: 5px;
+    border-radius: 14px;
+    background: #0e0e0e;
+    border: 1px solid var(--border);
+    margin-bottom: 22px;
+    flex-wrap: wrap;
+  }
+
+  .tabs button {
+    border: 0;
+    background: transparent;
+    color: var(--muted);
+    padding: 9px 14px;
+    border-radius: 10px;
+    font-size: 13px;
+    font-weight: 600;
+    transition: background 0.16s, color 0.16s;
+  }
+
+  .tabs button:hover {
+    color: #fff;
+  }
+
+  .tabs button.is-active {
+    background: #1e1e1e;
+    color: #fff;
+  }
+
+  .tabs em {
+    font-style: normal;
+    margin-left: 6px;
+    padding: 2px 7px;
+    border-radius: 6px;
+    background: rgba(255, 255, 255, 0.07);
+    font-size: 11.5px;
+  }
+
+  .tabs button.is-active em {
+    background: rgba(255, 92, 138, 0.35);
+    color: #ffdbe6;
+  }
+
+  .servers-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px;
+  }
+
+  .server-card {
+    border-radius: 24px;
+    padding: 32px 24px 22px;
+    text-align: center;
+    border: 1px solid var(--border);
+    position: relative;
+    overflow: hidden;
+    transition: transform 0.2s var(--ease), border-color 0.2s;
+  }
+
+  .server-card:hover {
+    transform: translateY(-2px);
+    border-color: rgba(255, 122, 162, 0.35);
+  }
+
+  .server-card.crimson {
+    background: linear-gradient(165deg, #1c1c1c 0%, #0c0c0c 72%);
+  }
+
+  .server-card.rose {
+    background: linear-gradient(165deg, #1e1e1e 0%, #0c0c0c 72%);
+  }
+
+  .server-card img {
+    width: 92px;
+    height: 92px;
+    border-radius: 24px;
+    object-fit: cover;
+    margin: 0 auto 16px;
+    border: 2px solid rgba(255, 255, 255, 0.14);
+  }
+
+  .server-card h2 {
+    font-size: 17px;
+    font-weight: 700;
+    margin-bottom: 4px;
+  }
+
+  .server-card .meta {
+    color: var(--muted);
+    font-size: 13px;
+    margin-bottom: 20px;
+  }
+
+  .server-actions {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 8px;
+  }
+
+  .server-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 42px;
+    padding: 0 12px;
+    border-radius: 12px;
+    font-size: 13px;
+    font-weight: 700;
+    border: 1px solid transparent;
+    transition: background 0.16s, border-color 0.16s;
+  }
+
+  .server-btn.primary {
+    background: #fff;
+    color: #0d0d0d;
+  }
+
+  .server-btn.primary:hover {
+    background: #ffe0e9;
+  }
+
+  .server-btn.secondary {
+    background: rgba(255, 255, 255, 0.06);
+    color: #fff;
+    border-color: rgba(255, 255, 255, 0.1);
+  }
+
+  .server-btn.secondary:hover {
+    background: rgba(255, 255, 255, 0.12);
+  }
+
+  .empty-servers {
+    grid-column: 1 / -1;
+    background: var(--surface);
+    border: 1px dashed rgba(255, 255, 255, 0.14);
+    border-radius: 22px;
+    padding: 48px 24px;
+    text-align: center;
+    color: var(--muted);
+  }
+
+  .empty-servers h3 {
+    color: #fff;
+    margin-bottom: 8px;
+    font-size: 17px;
+  }
+
+  .empty-servers p {
+    margin-bottom: 18px;
+  }
+
+  /* Toast leve para ações clicáveis Em breve */
+  .toast {
+    position: fixed;
+    right: 20px;
+    bottom: 20px;
+    z-index: 90;
+    background: #181818;
+    border: 1px solid rgba(255, 122, 162, 0.35);
+    color: #fff;
+    padding: 12px 16px;
+    border-radius: 14px;
+    font-size: 13px;
+    box-shadow: 0 18px 40px rgba(0, 0, 0, 0.55);
+    opacity: 0;
+    pointer-events: none;
+    transform: translateY(10px);
+    transition: opacity 0.2s, transform 0.2s;
+    max-width: 340px;
+  }
+
+  .toast.is-show {
+    opacity: 1;
+    transform: translateY(0);
+  }
+
+  /* Backdrop e bottom nav mobile */
+  .sidebar-backdrop {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.65);
+    z-index: 35;
+  }
+
+  .mobile-bottom-nav {
+    display: none;
+    position: fixed;
+    inset: auto 0 0 0;
+    height: 62px;
+    background: rgba(12, 12, 12, 0.95);
+    border-top: 1px solid var(--border);
+    backdrop-filter: blur(18px);
+    z-index: 30;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+
+  .mobile-bottom-nav a,
+  .mobile-bottom-nav button {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 3px;
+    font-size: 10.5px;
+    color: var(--muted);
+    background: none;
+    border: 0;
+  }
+
+  .mobile-bottom-nav .active {
+    color: var(--pink);
+    font-weight: 600;
+  }
+
+  @media (max-width: 860px) {
+    .dashboard {
+      padding-left: 0;
+      padding-bottom: 70px;
+    }
+    .sidebar {
+      translate: -100% 0;
+      visibility: hidden;
+    }
+    .dashboard[data-mobile-menu="true"] .sidebar {
+      translate: 0 0;
+      visibility: visible;
+    }
+    .dashboard[data-mobile-menu="true"] .sidebar-backdrop {
+      display: block;
+    }
+    .mobile-close {
+      display: inline-flex;
+    }
+    .mobile-bottom-nav {
+      display: grid;
+    }
+    .topbar-link {
+      display: none;
+    }
+    .main-content {
+      padding: 20px 18px 40px;
+    }
+    .summary-strip,
+    .servers-grid {
+      grid-template-columns: 1fr;
+    }
+  }
+
+  @keyframes cartaoSubir{from{transform:translateY(14px)}to{transform:none}}
+  .server-card{animation:cartaoSubir .6s var(--ease) both}
+  .server-card:nth-child(2){animation-delay:.1s}.server-card:nth-child(3){animation-delay:.2s}
+  .server-card:hover{transform:translateY(-4px)}
+  .sidebar,.topbar{animation:cartaoSubir .55s var(--ease) both}
+  @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+
+  *{scrollbar-width:thin;scrollbar-color:#3a3a3a transparent}
+  ::-webkit-scrollbar{width:8px;height:8px}
+  ::-webkit-scrollbar-thumb{background:#333;border-radius:99px}
+  ::-webkit-scrollbar-track{background:transparent}
+  .summary-tile{border-top:2px solid rgba(255,92,138,.55)}
+  .server-card{background:linear-gradient(180deg,#1a1a1a,#0d0d0d)}
+  .server-card img{box-shadow:0 16px 40px rgba(0,0,0,.5)}
+</style>
+</head>
+<body>
+<div class="dashboard" id="dashboard" data-sidebar="true" data-mobile-menu="false">
+  <div class="sidebar-backdrop" id="sidebarBackdrop"></div>
+
+  <aside class="sidebar" aria-label="Menu principal do dashboard">
+    <div class="sidebar-brand">
+      <a class="brand" href="dashboard.html">
+        <img src="https://cdn.discordapp.com/avatars/1572934664937668721/fde5ad8c991cea2e311407d788278c5e.png?size=256" alt="Obsessed 4PP">
+        <span><strong>Obsessed</strong><small>Dashboard</small></span>
+      </a>
+      <button type="button" class="mobile-close" id="mobileClose" aria-label="Fechar menu">✕</button>
+    </div>
+
+    <nav class="easy-nav">
+      <div class="easy-nav-group">
+        <span class="easy-nav-label">Comece aqui</span>
+        <a class="easy-nav-item active" href="dashboard.html" aria-current="page">
+          <span class="easy-nav-tile">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="7" rx="2"/><rect x="3" y="13" width="18" height="7" rx="2"/><circle cx="7" cy="7.5" r="1" fill="currentColor"/><circle cx="7" cy="16.5" r="1" fill="currentColor"/></svg>
+          </span>
+          <span class="easy-nav-text"><strong>Servidores</strong><small>Gerencie a Obsessed</small></span>
+        </a>
+      </div>
+
+      <div class="easy-nav-group">
+        <span class="easy-nav-label">Sua conta</span>
+        <button type="button" class="easy-nav-item" data-toast="Obsessed Premium está Em breve.">
+          <span class="easy-nav-tile">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 3h12l4 6-10 12L2 9z"/></svg>
+          </span>
+          <span class="easy-nav-text"><strong>Premium</strong><small>Planos e extras</small></span>
+          <span class="soon-dot">Em breve</span>
+        </button>
+        <button type="button" class="easy-nav-item" data-toast="Carteira web e loja (/shop) estão Em breve.">
+          <span class="easy-nav-tile">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="6" width="18" height="13" rx="3"/><path d="M3 10h18"/></svg>
+          </span>
+          <span class="easy-nav-text"><strong>Carteira</strong><small>Saldo e loja</small></span>
+          <span class="soon-dot">Em breve</span>
+        </button>
+      </div>
+
+      <div class="easy-nav-group">
+        <span class="easy-nav-label">Ferramentas</span>
+        <a class="easy-nav-item" href="comandos.html">
+          <span class="easy-nav-tile">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 17l6-5-6-5M12 19h8"/></svg>
+          </span>
+          <span class="easy-nav-text"><strong>Comandos</strong><small>Catálogo real (114 únicos)</small></span>
+        </a>
+        <button type="button" class="easy-nav-item" data-toast="Gráficos e edição web em tempo real estão Em breve. Use !analytics no Discord.">
+          <span class="easy-nav-tile">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19h16M7 16V9M12 16V5M17 16v-4"/></svg>
+          </span>
+          <span class="easy-nav-text"><strong>Análises web</strong><small>Painel de métricas</small></span>
+          <span class="soon-dot">Em breve</span>
+        </button>
+      </div>
+
+      <div class="easy-nav-group">
+        <span class="easy-nav-label">Navegação</span>
+        <a class="easy-nav-item" href="index.html">
+          <span class="easy-nav-tile">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 18l-6-6 6-6"/></svg>
+          </span>
+          <span class="easy-nav-text"><strong>Voltar ao início</strong><small>Página pública</small></span>
+        </a>
+      </div>
+    </nav>
+
+    <div class="sidebar-bottom">
+      <div class="profile-menu" id="profileMenu" role="menu">
+        <a href="index.html" role="menuitem">⌂ Voltar ao início</a>
+        <a href="dashboard.html" role="menuitem">❖ Seus servidores <em>2</em></a>
+        <a href="comandos.html" role="menuitem">›_ Catálogo de comandos <em>114</em></a>
+        <button type="button" role="menuitem" data-toast="Configurações avançadas web estão Em breve.">⚙ Configurações</button>
+        <button type="button" role="menuitem" data-toast="Idioma atual: Português (Brasil).">◎ Idioma: PT-BR</button>
+        <div class="menu-sep"></div>
+        <button type="button" role="menuitem" class="menu-exit" data-toast="Sessão local de demonstração encerrada.">⇥ Sair</button>
+      </div>
+
+      <button type="button" class="profile-trigger" id="profileTrigger" aria-expanded="false" aria-controls="profileMenu">
+        <img src="https://cdn.discordapp.com/avatars/1321935635631837208/7f405df9c0b04ef82369a00fd3f4cf79.png?size=128" alt="Mr Psycho">
+        <div style="min-width:0;flex:1">
+          <strong>Mr Psycho</strong>
+          <span>@eozffprivacy</span>
+        </div>
+        <span style="color:var(--muted);font-size:12px">⌃</span>
+      </button>
+    </div>
+  </aside>
+
+  <div>
+    <header class="topbar">
+      <div class="breadcrumb">
+        <button type="button" class="icon-btn" id="sidebarToggle" aria-label="Alternar menu lateral">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M9 4v16"/></svg>
+        </button>
+        <span style="color:#333333">|</span>
+        <span>Seus servidores</span>
+      </div>
+
+      <div class="topbar-actions">
+        <button type="button" class="mode-pill" id="easyModeBtn">✦ Modo fácil <i></i></button>
+        <a class="topbar-link" href="comandos.html">Comandos ↗</a>
+      </div>
+    </header>
+
+    <main class="main-content" id="main">
+      <div class="page-head">
+        <div>
+          <h1>Seus servidores</h1>
+          <p>Comunidades reais conectadas à Obsessed 4PP. Configuração web por servidor está marcada como Em breve.</p>
+        </div>
+        <button type="button" class="icon-btn" id="refreshBtn" title="Atualizar visualização" aria-label="Atualizar visualização">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12a9 9 0 1 1-2.6-6.4M21 4v5h-5"/></svg>
+        </button>
+      </div>
+
+      <div class="summary-strip">
+        <div class="summary-tile"><small>Servidores</small><strong>2</strong></div>
+        <div class="summary-tile"><small>Membros totais</small><strong>66</strong></div>
+        <div class="summary-tile"><small>Comandos ativos</small><strong>114</strong></div>
+      </div>
+
+      <div class="tabs" role="tablist" aria-label="Filtrar servidores">
+        <button type="button" role="tab" class="is-active" data-filter="all" aria-selected="true">Tudo<em>2</em></button>
+        <button type="button" role="tab" data-filter="installed" aria-selected="false">Com a Obsessed<em>2</em></button>
+        <button type="button" role="tab" data-filter="add" aria-selected="false">Adicionar Obsessed<em>0</em></button>
+      </div>
+
+      <div class="servers-grid" id="serversGrid"></div>
+    </main>
+  </div>
+
+  <nav class="mobile-bottom-nav" aria-label="Navegação mobile">
+    <a href="dashboard.html" class="active"><span>❖</span>Servidores</a>
+    <a href="comandos.html"><span>›_</span>Comandos</a>
+    <a href="index.html"><span>⌂</span>Início</a>
+    <button type="button" id="mobileMoreBtn"><span>≡</span>Menu</button>
+  </nav>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+  const OAUTH_URL = "https://discord.com/oauth2/authorize?client_id=1572934664937668721&permissions=8&scope=bot%20applications.commands";
+  const SERVERS = [
+    {
+      id: "1583499310161461400",
+      name: "RLK NO TOPO 🇧🇷",
+      members: 28,
+      role: "Administrador",
+      installed: true,
+      theme: "crimson",
+      icon: "https://cdn.discordapp.com/icons/1583499310161461400/87bb99eb75437a3846067062e2f9b24f.png?size=256",
+    },
+    {
+      id: "999135117366788127",
+      name: "MCB - Taverna MisTer",
+      members: 38,
+      role: "Administrador",
+      installed: true,
+      theme: "rose",
+      icon: "https://cdn.discordapp.com/icons/999135117366788127/e5dae031ca3de46138ef0c7a8052657b.png?size=256",
+    },
+  ];
+
+  const dashboard = document.getElementById("dashboard");
+  const serversGrid = document.getElementById("serversGrid");
+  const profileTrigger = document.getElementById("profileTrigger");
+  const profileMenu = document.getElementById("profileMenu");
+  const toast = document.getElementById("toast");
+  let toastTimer = null;
+
+  function showToast(msg) {
+    toast.textContent = msg;
+    toast.classList.add("is-show");
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(() => toast.classList.remove("is-show"), 2800);
+  }
+
+  function renderServers(filter) {
+    const list = SERVERS.filter((s) => {
+      if (filter === "installed") return s.installed;
+      if (filter === "add") return !s.installed;
+      return true;
+    });
+
+    if (!list.length) {
+      serversGrid.innerHTML = `
+        <div class="empty-servers">
+          <h3>Nenhum servidor pendente</h3>
+          <p>A Obsessed 4PP já está nos 2 servidores listados (RLK NO TOPO e MCB - Taverna MisTer).</p>
+          <a class="server-btn primary" style="display:inline-flex;padding:0 20px" href="${OAUTH_URL}" target="_blank" rel="noopener noreferrer">Adicionar em outro servidor</a>
+        </div>`;
+      return;
+    }
+
+    serversGrid.innerHTML = list.map((s) => `
+      <article class="server-card ${s.theme}">
+        <img src="${s.icon}" alt="${s.name}">
+        <h2>${s.name}</h2>
+        <p class="meta">${s.members} membros · ${s.role}</p>
+        <div class="server-actions">
+          <button type="button" class="server-btn primary" data-config="${s.name}">Configurar</button>
+          <a class="server-btn secondary" href="comandos.html">Comandos</a>
+        </div>
+      </article>`).join("");
+
+    serversGrid.querySelectorAll("[data-config]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        showToast(`Painel web de "${btn.dataset.config}" está Em breve. Configure no Discord com !help, !modlog ou !analytics.`);
+      });
+    });
+  }
+
+  document.querySelectorAll(".tabs button").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      document.querySelectorAll(".tabs button").forEach((b) => {
+        b.classList.remove("is-active");
+        b.setAttribute("aria-selected", "false");
+      });
+      btn.classList.add("is-active");
+      btn.setAttribute("aria-selected", "true");
+      renderServers(btn.dataset.filter);
+    });
+  });
+
+  // Menu de perfil abre no clique e fecha clicando fora
+  profileTrigger.addEventListener("click", (e) => {
+    e.stopPropagation();
+    const open = profileMenu.classList.toggle("is-open");
+    profileTrigger.setAttribute("aria-expanded", String(open));
+  });
+
+  document.addEventListener("click", (e) => {
+    if (!profileMenu.contains(e.target) && !profileTrigger.contains(e.target)) {
+      profileMenu.classList.remove("is-open");
+      profileTrigger.setAttribute("aria-expanded", "false");
+    }
+  });
+
+  // Toggle sidebar (desktop e mobile)
+  function toggleSidebar() {
+    if (window.innerWidth <= 860) {
+      const open = dashboard.dataset.mobileMenu === "true";
+      dashboard.dataset.mobileMenu = String(!open);
+    } else {
+      const open = dashboard.dataset.sidebar === "true";
+      dashboard.dataset.sidebar = String(!open);
+    }
+  }
+
+  document.getElementById("sidebarToggle").addEventListener("click", toggleSidebar);
+  document.getElementById("mobileMoreBtn").addEventListener("click", () => { dashboard.dataset.mobileMenu = "true"; });
+  document.getElementById("mobileClose").addEventListener("click", () => { dashboard.dataset.mobileMenu = "false"; });
+  document.getElementById("sidebarBackdrop").addEventListener("click", () => { dashboard.dataset.mobileMenu = "false"; });
+
+  document.getElementById("easyModeBtn").addEventListener("click", function () {
+    const off = this.classList.toggle("is-off");
+    showToast(off ? "Modo fácil desativado na prévia local." : "Modo fácil ativado na prévia local.");
+  });
+
+  document.getElementById("refreshBtn").addEventListener("click", () => {
+    showToast("Visualização atualizada: 2 servidores, 66 membros.");
+  });
+
+  document.querySelectorAll("[data-toast]").forEach((el) => {
+    el.addEventListener("click", () => showToast(el.dataset.toast));
+  });
+
+  renderServers("all");
+</script>
+</body>
+</html>

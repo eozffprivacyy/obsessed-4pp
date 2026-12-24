@@ -712,3 +712,12 @@ section:nth-of-type(2){animation-delay:.06s}section:nth-of-type(3){animation-del
 .perfil-decoracao{position:absolute;inset:-7px;width:calc(100% + 14px);height:calc(100% + 14px);pointer-events:none}
 .perfil-tag{display:inline-flex;align-items:center;white-space:nowrap;vertical-align:middle}
 .perfil-user{display:flex;align-items:center;gap:7px}
+
+/* Auditoria VoiceMaster: responsividade */
+html,body{overflow-x:hidden}
+img,video{max-width:100%}
+@media(max-width:620px){
+  .vm-buttons{grid-template-columns:repeat(5,1fr)}
+  .perfil-grid,.podio,.nt-grid{grid-template-columns:1fr}
+  h1{font-size:34px}
+}

@@ -933,8 +933,8 @@
           <div class="mais-discovery">
             <h4>◎ Discovery</h4>
             <p>Conheça comunidades com a Obsessed. 2</p>
-            <a class="mais-server" href="dashboard.html"><img src="https://cdn.discordapp.com/icons/1583499310161461400/87bb99eb75437a3846067062e2f9b24f.png?size=128" alt=""><span><b>RLK NO TOPO</b><span>♟ 28 membros</span><span class="mais-tag">música</span></span></a>
-            <a class="mais-server" href="dashboard.html"><img src="https://cdn.discordapp.com/icons/999135117366788127/e5dae031ca3de46138ef0c7a8052657b.png?size=128" alt=""><span><b>MCB - Taverna MisTer</b><span>♟ 38 membros</span><span class="mais-tag">comunidade</span></span></a>
+            <a class="mais-server" href="dashboard.html"><img src="https://cdn.discordapp.com/icons/1583499310161461400/87bb99eb75437a3846067062e2f9b24f.png?size=128" alt=""><span><b>RLK NO TOPO</b><span>♟ 29 membros</span><span class="mais-tag">música</span></span></a>
+            <a class="mais-server" href="dashboard.html"><img src="https://cdn.discordapp.com/icons/999135117366788127/e5dae031ca3de46138ef0c7a8052657b.png?size=128" alt=""><span><b>MCB - Taverna MisTer</b><span>♟ 39 membros</span><span class="mais-tag">comunidade</span></span></a>
             <a class="mais-explorar" href="dashboard.html">Explorar servidores →</a>
           </div>
           <div class="mais-links">
@@ -987,22 +987,22 @@
       </div>
 
       <div class="hero-proof">
-        <p>Atendendo <strong>66 membros</strong> em <strong>2 servidores</strong> reais</p>
+        <p>Atendendo <strong>68 membros</strong> em <strong>2 servidores</strong> reais</p>
         <div class="proof-guilds">
           <div class="proof-chip">
             <img src="https://cdn.discordapp.com/icons/1583499310161461400/87bb99eb75437a3846067062e2f9b24f.png?size=128" alt="RLK NO TOPO">
-            <div><strong>RLK NO TOPO 🇧🇷</strong><span>28 membros</span></div>
+            <div><strong>RLK NO TOPO 🇧🇷</strong><span>29 membros</span></div>
           </div>
           <div class="proof-chip">
             <img src="https://cdn.discordapp.com/icons/999135117366788127/e5dae031ca3de46138ef0c7a8052657b.png?size=128" alt="MCB - Taverna MisTer">
-            <div><strong>MCB - Taverna MisTer</strong><span>38 membros</span></div>
+            <div><strong>MCB - Taverna MisTer</strong><span>39 membros</span></div>
           </div>
         </div>
       </div>
 
       <div class="hero-stats" aria-label="Números reais da Obsessed">
         <div class="hero-stat">
-          <strong>66</strong>
+          <strong data-total-membros>68</strong>
           <span>Membros</span>
         </div>
         <div class="hero-stat">
@@ -1320,7 +1320,7 @@
       <div class="stats-panel">
         <div class="stat-tile">
           <small>Membros nos servidores</small>
-          <strong>66</strong>
+          <strong data-total-membros>68</strong>
           <span>RLK (28) · MCB (38)</span>
         </div>
         <div class="stat-tile">
@@ -1373,12 +1373,12 @@
       <div class="guild-card">
         <img src="https://cdn.discordapp.com/icons/1583499310161461400/87bb99eb75437a3846067062e2f9b24f.png?size=256" alt="RLK NO TOPO">
         <h3>RLK NO TOPO 🇧🇷</h3>
-        <p>28 membros</p>
+        <p>29 membros</p>
       </div>
       <div class="guild-card">
         <img src="https://cdn.discordapp.com/icons/999135117366788127/e5dae031ca3de46138ef0c7a8052657b.png?size=256" alt="MCB - Taverna MisTer">
         <h3>MCB - Taverna MisTer</h3>
-        <p>38 membros</p>
+        <p>39 membros</p>
       </div>
     </div>
   </section>
@@ -1397,7 +1397,7 @@
       </details>
       <details>
         <summary>Por que alguns recursos aparecem como Em breve?</summary>
-        <p>Para não prometer o que ainda não está pronto: VoiceMaster, Anti-Raid completo, Loja (<code>/shop</code>), Last.fm, gráficos no dashboard web e IA alterando o servidor automaticamente ficam marcados como Em breve. Tickets estão desativados na config do PC; a música está ativa.</p>
+        <p>Para não prometer o que ainda não está pronto: Anti-Raid completo, Loja (<code>/shop</code>), Last.fm, gráficos no dashboard web e IA alterando o servidor automaticamente ficam marcados como Em breve. O VoiceMaster já está ativo no bot, ainda em validação em servidor, e a música está ativa. Tickets estão desativados na config do PC.</p>
       </details>
       <details>
         <summary>O comando /analytics mostra números reais?</summary>
@@ -1451,7 +1451,7 @@
   </div>
   <div class="footer-bottom">
     <span>© 2026 Obsessed 4PP — Mr Psycho</span>
-    <span>66 membros · 2 servidores · 114 comandos ativos</span>
+    <span>68 membros · 2 servidores · 114 comandos ativos</span>
   </div>
 </footer>
 
@@ -1516,7 +1516,7 @@
 
 <script>
 fetch('ranking.json').then(r=>r.json()).then(d=>{
-  const grade=document.querySelector('.perfil-grid'); if(!grade||!d.perfis) return;
+  if(d.totalMembros){document.querySelectorAll('[data-total-membros]').forEach(e=>e.textContent=d.totalMembros);document.body.innerHTML=document.body.innerHTML.replace(/\b\d+ membros/g,d.totalMembros+' membros');} const grade=document.querySelector('.perfil-grid'); if(!grade||!d.perfis) return;
   const ordem=[d.perfis[1],d.perfis[0],d.perfis[2]].filter(Boolean);
   grade.innerHTML=ordem.map(p=>`
     <article class="perfil-card ${p.posicao===1?'primeiro':''}" style="background:${p.cor}">

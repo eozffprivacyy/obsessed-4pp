@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-24T06:51:58.344Z",
+  "atualizadoEm": "2026-12-24T11:15:52.470Z",
   "perfis": [
     {
       "posicao": 1,
@@ -13,7 +13,7 @@
       "decoracao": null,
       "cor": "linear-gradient(180deg,#232323,#000 60%)",
       "bio": "Sem bio pública no perfil.",
-      "tempoCall": "12h32",
+      "tempoCall": "13h57",
       "xp": 56,
       "nivel": 1,
       "desde": "26/12/2024"
@@ -120,5 +120,18 @@
       "nivel": 1,
       "desde": "29/11/2024"
     }
-  ]
+  ],
+  "servidores": [
+    {
+      "id": "999135117366788127",
+      "nome": "MCB - Taverna MisTer",
+      "membros": 39
+    },
+    {
+      "id": "1583499310161461400",
+      "nome": "RLK NO TOPO 🇧🇷",
+      "membros": 29
+    }
+  ],
+  "totalMembros": 68
 }

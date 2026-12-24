@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-24T18:43:48.314Z",
+  "atualizadoEm": "2026-12-24T21:24:02.519Z",
   "perfis": [
     {
       "posicao": 1,
@@ -13,7 +13,7 @@
       "decoracao": null,
       "cor": "linear-gradient(180deg,#232323,#000 60%)",
       "bio": "Sem bio pública no perfil.",
-      "tempoCall": "18h55",
+      "tempoCall": "21h25",
       "xp": 135,
       "nivel": 2,
       "desde": "26/12/2024"
@@ -31,7 +31,7 @@
       "cor": "linear-gradient(180deg,#55555e,#26262b 55%,#17171a)",
       "bio": "My insta:<br><a href=\"https://www.instagram.com/yan_047_00\" target=\"_blank\" rel=\"noopener noreferrer\">instagram.com/yan_047_00</a>",
       "tempoCall": "10h40",
-      "xp": 91,
+      "xp": 145,
       "nivel": 2,
       "desde": "14/03/2018"
     },
@@ -48,7 +48,7 @@
       "cor": "linear-gradient(180deg,#232323,#000 60%)",
       "bio": "Sem bio pública no perfil.",
       "tempoCall": "1h27",
-      "xp": 63,
+      "xp": 100,
       "nivel": 1,
       "desde": "24/05/2020"
     },
@@ -82,7 +82,7 @@
       "cor": "linear-gradient(180deg,#232323,#000 60%)",
       "bio": "Sem bio pública no perfil.",
       "tempoCall": "24min",
-      "xp": 59,
+      "xp": 69,
       "nivel": 1,
       "desde": "16/11/2026"
     },
@@ -130,8 +130,8 @@
     {
       "id": "1583499310161461400",
       "nome": "RLK NO TOPO 🇧🇷",
-      "membros": 29
+      "membros": 30
     }
   ],
-  "totalMembros": 68
+  "totalMembros": 69
 }

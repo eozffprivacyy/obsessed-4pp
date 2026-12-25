@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-24T21:24:02.519Z",
+  "atualizadoEm": "2026-12-25T03:30:53.290Z",
   "perfis": [
     {
       "posicao": 1,
@@ -13,8 +13,8 @@
       "decoracao": null,
       "cor": "linear-gradient(180deg,#232323,#000 60%)",
       "bio": "Sem bio pública no perfil.",
-      "tempoCall": "21h25",
-      "xp": 135,
+      "tempoCall": "27h15",
+      "xp": 330,
       "nivel": 2,
       "desde": "26/12/2024"
     },
@@ -30,9 +30,9 @@
       "decoracao": null,
       "cor": "linear-gradient(180deg,#55555e,#26262b 55%,#17171a)",
       "bio": "My insta:<br><a href=\"https://www.instagram.com/yan_047_00\" target=\"_blank\" rel=\"noopener noreferrer\">instagram.com/yan_047_00</a>",
-      "tempoCall": "10h40",
-      "xp": 145,
-      "nivel": 2,
+      "tempoCall": "12h11",
+      "xp": 73,
+      "nivel": 3,
       "desde": "14/03/2018"
     },
     {
@@ -64,9 +64,9 @@
       "decoracao": "https://cdn.discordapp.com/avatar-decoration-presets/a_13913a00bd9990ab4102a3bf069f0f3f.png?size=160",
       "cor": "linear-gradient(180deg,#7a1c40,#3d1022 55%,#1c0711)",
       "bio": "C.e.o dos Rlk<br><a href=\"https://discord.gg/5QaJmY7bu\" target=\"_blank\" rel=\"noopener noreferrer\">discord.gg/5QaJmY7bu</a>",
-      "tempoCall": "54min",
-      "xp": 18,
-      "nivel": 1,
+      "tempoCall": "59min",
+      "xp": 118,
+      "nivel": 2,
       "desde": "06/10/2026"
     },
     {
@@ -82,7 +82,7 @@
       "cor": "linear-gradient(180deg,#232323,#000 60%)",
       "bio": "Sem bio pública no perfil.",
       "tempoCall": "24min",
-      "xp": 69,
+      "xp": 85,
       "nivel": 1,
       "desde": "16/11/2026"
     },
@@ -99,7 +99,7 @@
       "cor": "linear-gradient(180deg,#232323,#000 60%)",
       "bio": "Sem bio pública no perfil.",
       "tempoCall": "7min",
-      "xp": 27,
+      "xp": 48,
       "nivel": 1,
       "desde": "28/12/2024"
     },
@@ -119,6 +119,23 @@
       "xp": 17,
       "nivel": 1,
       "desde": "29/11/2024"
+    },
+    {
+      "posicao": 8,
+      "id": "1564904777878601754",
+      "nome": "Fov dnv kakakakakakak",
+      "username": "fovdocv",
+      "avatar": "https://cdn.discordapp.com/avatars/1564904777878601754/d6dde3e72898967713f91383c53278fe.png?size=256",
+      "banner": null,
+      "tag": "RLK",
+      "tagIcone": "https://cdn.discordapp.com/clan-badges/1583499310161461400/518d5b14c12e9f247bf5135da76a729f.png?size=32",
+      "decoracao": null,
+      "cor": "linear-gradient(180deg,#232323,#000 60%)",
+      "bio": "Sem bio pública no perfil.",
+      "tempoCall": "0min",
+      "xp": 2,
+      "nivel": 1,
+      "desde": "28/10/2026"
     }
   ],
   "servidores": [
@@ -130,8 +147,8 @@
     {
       "id": "1583499310161461400",
       "nome": "RLK NO TOPO 🇧🇷",
-      "membros": 30
+      "membros": 32
     }
   ],
-  "totalMembros": 69
+  "totalMembros": 71
 }

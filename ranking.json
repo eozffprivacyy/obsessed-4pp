@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-25T18:02:16.614Z",
+  "atualizadoEm": "2026-12-25T23:00:09.017Z",
   "perfis": [
     {
       "posicao": 1,
@@ -13,8 +13,8 @@
       "decoracao": null,
       "cor": "linear-gradient(180deg,#232323,#000 60%)",
       "bio": "Sem bio pública no perfil.",
-      "tempoCall": "32h59",
-      "xp": 107,
+      "tempoCall": "37h54",
+      "xp": 155,
       "nivel": 3,
       "desde": "26/12/2024"
     },
@@ -25,8 +25,8 @@
       "username": "rlkfov",
       "avatar": "https://cdn.discordapp.com/avatars/423336578459369482/2cc92dbc8596fee77ded659e9bb2d97a.png?size=256",
       "banner": "https://cdn.discordapp.com/banners/423336578459369482/804980beb3b4082b359899617c6f5c05.png?size=512",
-      "tag": "RLK",
-      "tagIcone": "https://cdn.discordapp.com/clan-badges/1583499310161461400/518d5b14c12e9f247bf5135da76a729f.png?size=32",
+      "tag": "4x4",
+      "tagIcone": "https://cdn.discordapp.com/clan-badges/1328628864368246794/518d5b14c12e9f247bf5135da76a729f.png?size=32",
       "decoracao": null,
       "cor": "linear-gradient(180deg,#55555e,#26262b 55%,#17171a)",
       "bio": "My insta:<br><a href=\"https://www.instagram.com/yan_047_00\" target=\"_blank\" rel=\"noopener noreferrer\">instagram.com/yan_047_00</a>",
@@ -99,7 +99,7 @@
       "cor": "linear-gradient(180deg,#232323,#000 60%)",
       "bio": "Sem bio pública no perfil.",
       "tempoCall": "7min",
-      "xp": 65,
+      "xp": 78,
       "nivel": 1,
       "desde": "28/12/2024"
     },
@@ -147,8 +147,8 @@
     {
       "id": "1583499310161461400",
       "nome": "RLK NO TOPO 🇧🇷",
-      "membros": 33
+      "membros": 35
     }
   ],
-  "totalMembros": 72
+  "totalMembros": 74
 }

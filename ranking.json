@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-25T04:58:51.222Z",
+  "atualizadoEm": "2026-12-25T12:31:20.960Z",
   "perfis": [
     {
       "posicao": 1,
@@ -13,7 +13,7 @@
       "decoracao": null,
       "cor": "linear-gradient(180deg,#232323,#000 60%)",
       "bio": "Sem bio pública no perfil.",
-      "tempoCall": "28h06",
+      "tempoCall": "29h56",
       "xp": 48,
       "nivel": 3,
       "desde": "26/12/2024"
@@ -99,7 +99,7 @@
       "cor": "linear-gradient(180deg,#232323,#000 60%)",
       "bio": "Sem bio pública no perfil.",
       "tempoCall": "7min",
-      "xp": 48,
+      "xp": 65,
       "nivel": 1,
       "desde": "28/12/2024"
     },
@@ -108,7 +108,7 @@
       "id": "1312163406400323584",
       "nome": "MrWest",
       "username": "alkmihia",
-      "avatar": "https://cdn.discordapp.com/avatars/1312163406400323584/69b50ec86d5e9acf189c4b4704d2e2de.png?size=256",
+      "avatar": "https://cdn.discordapp.com/avatars/1312163406400323584/1efdb7a393f2a5eaa0954dac5ecfd8ec.png?size=256",
       "banner": null,
       "tag": "Mr",
       "tagIcone": "https://cdn.discordapp.com/clan-badges/1532160310880768211/03265d08e992400057e83d993438ca96.png?size=32",
@@ -147,8 +147,8 @@
     {
       "id": "1583499310161461400",
       "nome": "RLK NO TOPO 🇧🇷",
-      "membros": 32
+      "membros": 33
     }
   ],
-  "totalMembros": 71
+  "totalMembros": 72
 }

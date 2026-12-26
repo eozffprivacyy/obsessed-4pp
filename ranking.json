@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-26T11:12:35.310Z",
+  "atualizadoEm": "2026-12-26T23:12:35.312Z",
   "perfis": [
     {
       "posicao": 1,
@@ -23,7 +23,7 @@
       "id": "423336578459369482",
       "nome": "Fov ????",
       "username": "rlkfov",
-      "avatar": "https://cdn.discordapp.com/avatars/423336578459369482/2cc92dbc8596fee77ded659e9bb2d97a.png?size=256",
+      "avatar": "https://cdn.discordapp.com/avatars/423336578459369482/d909a4758a50b8b30782c617216ae036.png?size=256",
       "banner": "https://cdn.discordapp.com/banners/423336578459369482/804980beb3b4082b359899617c6f5c05.png?size=512",
       "tag": "4x4",
       "tagIcone": "https://cdn.discordapp.com/clan-badges/1328628864368246794/518d5b14c12e9f247bf5135da76a729f.png?size=32",
@@ -31,7 +31,7 @@
       "cor": "linear-gradient(180deg,#55555e,#26262b 55%,#17171a)",
       "bio": "My insta:<br><a href=\"https://www.instagram.com/yan_047_00\" target=\"_blank\" rel=\"noopener noreferrer\">instagram.com/yan_047_00</a>",
       "tempoCall": "12h11",
-      "xp": 552,
+      "xp": 558,
       "nivel": 3,
       "desde": "14/03/2018"
     },
@@ -48,8 +48,8 @@
       "cor": "linear-gradient(180deg,#232323,#000 60%)",
       "bio": "Sem bio pública no perfil.",
       "tempoCall": "1h27",
-      "xp": 100,
-      "nivel": 1,
+      "xp": 19,
+      "nivel": 2,
       "desde": "24/05/2020"
     },
     {
@@ -142,13 +142,13 @@
     {
       "id": "999135117366788127",
       "nome": "MCB - Taverna MisTer",
-      "membros": 39
+      "membros": 42
     },
     {
       "id": "1583499310161461400",
       "nome": "RLK NO TOPO 🇧🇷",
-      "membros": 35
+      "membros": 34
     }
   ],
-  "totalMembros": 74
+  "totalMembros": 76
 }

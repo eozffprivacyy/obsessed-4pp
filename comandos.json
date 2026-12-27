@@ -2455,7 +2455,7 @@
       },
       {
         "name": "obsessed",
-        "description": "conversa com a IA Obsessed 4PP (dono e Fov rlk)",
+        "description": "conversa com a IA Obsessed 4PP (dono)",
         "category": "UTILITY",
         "categoryLabel": "Utilidades",
         "categoryEmoji": "⚒",
@@ -4735,7 +4735,7 @@
       },
       {
         "name": "obsessed",
-        "description": "conversa com a IA Obsessed 4PP (dono e Fov rlk)",
+        "description": "conversa com a IA Obsessed 4PP (dono)",
         "category": "UTILITY",
         "categoryLabel": "Utilidades",
         "categoryEmoji": "⚒",

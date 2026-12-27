@@ -20,57 +20,6 @@
     },
     {
       "posicao": 2,
-      "id": "423336578459369482",
-      "nome": "Fov ????",
-      "username": "rlkfov",
-      "avatar": "https://cdn.discordapp.com/avatars/423336578459369482/a_250f37a991ca63d9e40d423cfb8fd06b.png?size=256",
-      "banner": "https://cdn.discordapp.com/banners/423336578459369482/a_ef74016420f8c9b6d2f647acdbd29b47.png?size=512",
-      "tag": null,
-      "tagIcone": null,
-      "decoracao": null,
-      "cor": "linear-gradient(180deg,#55555e,#26262b 55%,#17171a)",
-      "bio": "My insta:<br><a href=\"https://www.instagram.com/yan_047_00\" target=\"_blank\" rel=\"noopener noreferrer\">instagram.com/yan_047_00</a>",
-      "tempoCall": "12h11",
-      "xp": 592,
-      "nivel": 3,
-      "desde": "14/03/2018"
-    },
-    {
-      "posicao": 3,
-      "id": "713961107097911297",
-      "nome": "vt",
-      "username": "vyslm",
-      "avatar": "https://cdn.discordapp.com/avatars/713961107097911297/bfa6ba1bcdfe8d30dcb8a2752eb306bd.png?size=256",
-      "banner": null,
-      "tag": null,
-      "tagIcone": null,
-      "decoracao": null,
-      "cor": "linear-gradient(180deg,#232323,#000 60%)",
-      "bio": "Sem bio pública no perfil.",
-      "tempoCall": "1h27",
-      "xp": 76,
-      "nivel": 2,
-      "desde": "24/05/2020"
-    },
-    {
-      "posicao": 4,
-      "id": "1557217637451440239",
-      "nome": "Fov rlk",
-      "username": "naomemisturocomosiguais",
-      "avatar": "https://cdn.discordapp.com/avatars/1557217637451440239/877cf09be1aa533b3f4f0318f17f3ed0.png?size=256",
-      "banner": "https://cdn.discordapp.com/banners/1557217637451440239/360b8369d0187c24be52826330003c60.png?size=512",
-      "tag": null,
-      "tagIcone": null,
-      "decoracao": "https://cdn.discordapp.com/avatar-decoration-presets/a_13913a00bd9990ab4102a3bf069f0f3f.png?size=160",
-      "cor": "linear-gradient(180deg,#7a1c40,#3d1022 55%,#1c0711)",
-      "bio": "C.e.o dos Rlk<br><a href=\"https://discord.gg/5QaJmY7bu\" target=\"_blank\" rel=\"noopener noreferrer\">discord.gg/5QaJmY7bu</a>",
-      "tempoCall": "59min",
-      "xp": 118,
-      "nivel": 2,
-      "desde": "06/10/2026"
-    },
-    {
-      "posicao": 5,
       "id": "1572009827306184936",
       "nome": "Swy",
       "username": "swyzzw.",
@@ -87,7 +36,7 @@
       "desde": "16/11/2026"
     },
     {
-      "posicao": 6,
+      "posicao": 3,
       "id": "1322519675703398503",
       "nome": "D J.J",
       "username": "tomylixo",
@@ -104,7 +53,7 @@
       "desde": "28/12/2024"
     },
     {
-      "posicao": 7,
+      "posicao": 4,
       "id": "1312163406400323584",
       "nome": "MrWest",
       "username": "alkmihia",
@@ -121,7 +70,7 @@
       "desde": "29/11/2024"
     },
     {
-      "posicao": 8,
+      "posicao": 5,
       "id": "1564904777878601754",
       "nome": "lyn",
       "username": "fovdocv",

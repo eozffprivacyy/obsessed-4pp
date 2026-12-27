@@ -760,7 +760,7 @@
           <span class="easy-nav-text"><strong>Premium</strong><small>Planos e extras</small></span>
           <span class="soon-dot">Em breve</span>
         </button>
-        <button type="button" class="easy-nav-item" data-toast="Carteira web e loja (/shop) estão Em breve.">
+        <button type="button" class="easy-nav-item" data-toast="Carteira web está Em breve. No Discord: !saldo, !trabalhar e !bar já funcionam.">
           <span class="easy-nav-tile">
             <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="6" width="18" height="13" rx="3"/><path d="M3 10h18"/></svg>
           </span>
@@ -775,7 +775,7 @@
           <span class="easy-nav-tile">
             <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 17l6-5-6-5M12 19h8"/></svg>
           </span>
-          <span class="easy-nav-text"><strong>Comandos</strong><small>Catálogo real (114 únicos)</small></span>
+          <span class="easy-nav-text"><strong>Comandos</strong><small>Catálogo (112 únicos)</small></span>
         </a>
         <button type="button" class="easy-nav-item" data-toast="Gráficos e edição web em tempo real estão Em breve. Use !analytics no Discord.">
           <span class="easy-nav-tile">
@@ -801,7 +801,7 @@
       <div class="profile-menu" id="profileMenu" role="menu">
         <a href="index.html" role="menuitem">⌂ Voltar ao início</a>
         <a href="dashboard.html" role="menuitem">❖ Seus servidores <em>2</em></a>
-        <a href="comandos.html" role="menuitem">›_ Catálogo de comandos <em>114</em></a>
+        <a href="comandos.html" role="menuitem">›_ Catálogo de comandos <em>112</em></a>
         <button type="button" role="menuitem" data-toast="Configurações avançadas web estão Em breve.">⚙ Configurações</button>
         <button type="button" role="menuitem" data-toast="Idioma atual: Português (Brasil).">◎ Idioma: PT-BR</button>
         <div class="menu-sep"></div>
@@ -848,8 +848,8 @@
 
       <div class="summary-strip">
         <div class="summary-tile"><small>Servidores</small><strong>2</strong></div>
-        <div class="summary-tile"><small>Membros totais</small><strong data-total-membros>68</strong></div>
-        <div class="summary-tile"><small>Comandos ativos</small><strong>114</strong></div>
+        <div class="summary-tile"><small>Novidade</small><strong>Bar</strong></div>
+        <div class="summary-tile"><small>Comandos no catálogo</small><strong>112</strong></div>
       </div>
 
       <div class="tabs" role="tablist" aria-label="Filtrar servidores">
@@ -878,7 +878,7 @@
     {
       id: "1583499310161461400",
       name: "RLK NO TOPO 🇧🇷",
-      members: 28,
+      members: null,
       role: "Administrador",
       installed: true,
       theme: "crimson",
@@ -887,7 +887,7 @@
     {
       id: "999135117366788127",
       name: "MCB - Taverna MisTer",
-      members: 38,
+      members: null,
       role: "Administrador",
       installed: true,
       theme: "rose",
@@ -930,7 +930,7 @@
       <article class="server-card ${s.theme}">
         <img src="${s.icon}" alt="${s.name}">
         <h2>${s.name}</h2>
-        <p class="meta">${s.members} membros · ${s.role}</p>
+        <p class="meta">${s.role}</p>
         <div class="server-actions">
           <button type="button" class="server-btn primary" data-config="${s.name}">Configurar</button>
           <a class="server-btn secondary" href="comandos.html">Comandos</a>
@@ -992,7 +992,7 @@
   });
 
   document.getElementById("refreshBtn").addEventListener("click", () => {
-    showToast("Visualização atualizada: 2 servidores, 68 membros.");
+    showToast("Visualização atualizada: 2 servidores reais.");
   });
 
   document.querySelectorAll("[data-toast]").forEach((el) => {

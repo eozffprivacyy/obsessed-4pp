@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-23T19:59:43.469Z",
+  "generatedAt": "2026-12-27T11:26:00.000Z",
   "prefixDefault": "!",
   "summary": {
-    "prefixCount": 111,
-    "slashCount": 91,
-    "uniqueActiveCount": 114,
-    "disabledCategoryCount": 2,
+    "prefixCount": 109,
+    "slashCount": 89,
+    "uniqueActiveCount": 112,
+    "disabledCategoryCount": 1,
     "disabledByCategory": {
       "TICKET": 2
     },
@@ -44,16 +44,16 @@
       {
         "key": "FUN",
         "label": "Diversão",
-        "description": "Brincadeiras, fatos, memes e mini-atividades.",
+        "description": "Brincadeiras, fatos e mini-atividades.",
         "emoji": "☻",
-        "count": 6
+        "count": 5
       },
       {
         "key": "ECONOMY",
         "label": "Economia",
-        "description": "Carteira, banco, apostas, esmola e recompensa diária.",
+        "description": "Bar Pandemonium, saldo, trabalhar com minijogo, daily, banco, ajuda e ranking de economia.",
         "emoji": "◉",
-        "count": 4
+        "count": 8
       },
       {
         "key": "STATS",
@@ -63,16 +63,9 @@
         "count": 5
       },
       {
-        "key": "IMAGE",
-        "label": "Imagem",
-        "description": "Filtros, sobreposições e geradores de imagem.",
-        "emoji": "▣",
-        "count": 3
-      },
-      {
         "key": "INFORMATION",
         "label": "Informação",
-        "description": "Informações de servidor, membros, avatar, banner e rankings.",
+        "description": "Userinfo em containers, servidor, avatar, banner e rankings.",
         "emoji": "☰",
         "count": 5
       },
@@ -114,9 +107,9 @@
       {
         "key": "UTILITY",
         "label": "Utilidades",
-        "description": "Ajuda, tradução, clima, IA Obsessed e utilidades.",
+        "description": "Painel de comandos V2, painéis ticket/parceria, tradução, GitHub e IA Obsessed.",
         "emoji": "⚒",
-        "count": 11
+        "count": 9
       }
     ],
     "prefix": [
@@ -151,9 +144,9 @@
       {
         "key": "FUN",
         "label": "Diversão",
-        "description": "Brincadeiras, fatos, memes e mini-atividades.",
+        "description": "Brincadeiras, fatos e mini-atividades.",
         "emoji": "☻",
-        "count": 6
+        "count": 5
       },
       {
         "key": "OWNER",
@@ -165,9 +158,9 @@
       {
         "key": "ECONOMY",
         "label": "Economia",
-        "description": "Carteira, banco, apostas, esmola e recompensa diária.",
+        "description": "Bar Pandemonium, saldo, trabalhar com minijogo, daily, banco, ajuda e ranking de economia.",
         "emoji": "◉",
-        "count": 4
+        "count": 8
       },
       {
         "key": "STATS",
@@ -177,16 +170,9 @@
         "count": 5
       },
       {
-        "key": "IMAGE",
-        "label": "Imagem",
-        "description": "Filtros, sobreposições e geradores de imagem.",
-        "emoji": "▣",
-        "count": 3
-      },
-      {
         "key": "INFORMATION",
         "label": "Informação",
-        "description": "Informações de servidor, membros, avatar, banner e rankings.",
+        "description": "Userinfo em containers, servidor, avatar, banner e rankings.",
         "emoji": "☰",
         "count": 11
       },
@@ -228,9 +214,9 @@
       {
         "key": "UTILITY",
         "label": "Utilidades",
-        "description": "Ajuda, tradução, clima, IA Obsessed e utilidades.",
+        "description": "Painel de comandos V2, painéis ticket/parceria, tradução, GitHub e IA Obsessed.",
         "emoji": "⚒",
-        "count": 11
+        "count": 9
       }
     ]
   },
@@ -1095,30 +1081,6 @@
         ]
       },
       {
-        "name": "meme",
-        "description": "pega um meme aleatório",
-        "category": "FUN",
-        "categoryLabel": "Diversão",
-        "categoryEmoji": "☻",
-        "cooldown": 20,
-        "userPermissions": [],
-        "botPermissions": [
-          "EmbedLinks"
-        ],
-        "file": "src/commands/fun/meme.js",
-        "mode": "slash",
-        "usage": "/meme [category]",
-        "ephemeral": false,
-        "options": [
-          {
-            "name": "category",
-            "description": "categoria do meme",
-            "required": false,
-            "type": 3
-          }
-        ]
-      },
-      {
         "name": "snake",
         "description": "joga o jogo da cobrinha no discord",
         "category": "FUN",
@@ -1376,117 +1338,6 @@
             "name": "status",
             "description": "ativado ou desativado",
             "required": true,
-            "type": 3
-          }
-        ]
-      },
-      {
-        "name": "filter",
-        "description": "adiciona um filtro à imagem fornecida",
-        "category": "IMAGE",
-        "categoryLabel": "Imagem",
-        "categoryEmoji": "▣",
-        "cooldown": 5,
-        "userPermissions": [],
-        "botPermissions": [
-          "EmbedLinks",
-          "AttachFiles"
-        ],
-        "file": "src/commands/image/filters.js",
-        "mode": "slash",
-        "usage": "/filter <name> [user] [link]",
-        "ephemeral": false,
-        "options": [
-          {
-            "name": "name",
-            "description": "o tipo de filtro",
-            "required": true,
-            "type": 3
-          },
-          {
-            "name": "user",
-            "description": "o usuário cujo avatar receberá o filtro",
-            "required": false,
-            "type": 6
-          },
-          {
-            "name": "link",
-            "description": "o link da imagem que receberá o filtro",
-            "required": false,
-            "type": 3
-          }
-        ]
-      },
-      {
-        "name": "generator",
-        "description": "gera um meme para a imagem fornecida",
-        "category": "IMAGE",
-        "categoryLabel": "Imagem",
-        "categoryEmoji": "▣",
-        "cooldown": 1,
-        "userPermissions": [],
-        "botPermissions": [
-          "EmbedLinks",
-          "AttachFiles"
-        ],
-        "file": "src/commands/image/generators.js",
-        "mode": "slash",
-        "usage": "/generator <name> [user] [link]",
-        "ephemeral": false,
-        "options": [
-          {
-            "name": "name",
-            "description": "o tipo de gerador",
-            "required": true,
-            "type": 3
-          },
-          {
-            "name": "user",
-            "description": "o usuário cujo avatar será usado no gerador",
-            "required": false,
-            "type": 6
-          },
-          {
-            "name": "link",
-            "description": "o link da imagem que será usada no gerador",
-            "required": false,
-            "type": 3
-          }
-        ]
-      },
-      {
-        "name": "overlay",
-        "description": "adiciona uma sobreposição à imagem fornecida",
-        "category": "IMAGE",
-        "categoryLabel": "Imagem",
-        "categoryEmoji": "▣",
-        "cooldown": 5,
-        "userPermissions": [],
-        "botPermissions": [
-          "EmbedLinks",
-          "AttachFiles"
-        ],
-        "file": "src/commands/image/overlay.js",
-        "mode": "slash",
-        "usage": "/overlay <name> [user] [link]",
-        "ephemeral": false,
-        "options": [
-          {
-            "name": "name",
-            "description": "o tipo de sobreposição",
-            "required": true,
-            "type": 3
-          },
-          {
-            "name": "user",
-            "description": "o usuário cujo avatar receberá a sobreposição",
-            "required": false,
-            "type": 6
-          },
-          {
-            "name": "link",
-            "description": "o link da imagem que receberá a sobreposição",
-            "required": false,
             "type": 3
           }
         ]
@@ -2555,30 +2406,6 @@
         ]
       },
       {
-        "name": "covid",
-        "description": "obter estatísticas da covid para um país",
-        "category": "UTILITY",
-        "categoryLabel": "Utilidades",
-        "categoryEmoji": "⚒",
-        "cooldown": 5,
-        "userPermissions": [],
-        "botPermissions": [
-          "EmbedLinks"
-        ],
-        "file": "src/commands/utility/covid.js",
-        "mode": "slash",
-        "usage": "/covid <country>",
-        "ephemeral": false,
-        "options": [
-          {
-            "name": "country",
-            "description": "nome do país para obter as estatísticas da covid",
-            "required": true,
-            "type": 3
-          }
-        ]
-      },
-      {
         "name": "github",
         "description": "mostra estatísticas do github de um usuário",
         "category": "UTILITY",
@@ -2679,55 +2506,6 @@
         ]
       },
       {
-        "name": "pokedex",
-        "description": "mostra informações de pokémon",
-        "category": "UTILITY",
-        "categoryLabel": "Utilidades",
-        "categoryEmoji": "⚒",
-        "cooldown": 5,
-        "userPermissions": [],
-        "botPermissions": [
-          "EmbedLinks"
-        ],
-        "file": "src/commands/utility/pokedex.js",
-        "mode": "slash",
-        "usage": "/pokedex <pokemon>",
-        "ephemeral": false,
-        "options": [
-          {
-            "name": "pokemon",
-            "description": "nome do pokémon para buscar informações",
-            "required": true,
-            "type": 3
-          }
-        ]
-      },
-      {
-        "name": "proxies",
-        "description": "busca proxies. Tipos disponíveis: http, socks4, socks5",
-        "category": "UTILITY",
-        "categoryLabel": "Utilidades",
-        "categoryEmoji": "⚒",
-        "cooldown": 5,
-        "userPermissions": [],
-        "botPermissions": [
-          "EmbedLinks",
-          "AttachFiles"
-        ],
-        "file": "src/commands/utility/proxies.js",
-        "mode": "slash",
-        "usage": "/proxies <type>",
-        "ephemeral": false,
-        "options": [
-          {
-            "name": "type",
-            "description": "tipo de proxy",
-            "required": true,
-            "type": 3
-          }
-        ]
-      },
-      {
         "name": "translate",
         "description": "traduz de um idioma para outro",
         "category": "UTILITY",
@@ -2782,32 +2560,8 @@
         ]
       },
       {
-        "name": "weather",
-        "description": "obtém informações do clima",
-        "category": "UTILITY",
-        "categoryLabel": "Utilidades",
-        "categoryEmoji": "⚒",
-        "cooldown": 5,
-        "userPermissions": [],
-        "botPermissions": [
-          "EmbedLinks"
-        ],
-        "file": "src/commands/utility/weather.js",
-        "mode": "slash",
-        "usage": "/weather <place>",
-        "ephemeral": false,
-        "options": [
-          {
-            "name": "place",
-            "description": "nome do país/cidade para obter informações do clima",
-            "required": true,
-            "type": 3
-          }
-        ]
-      },
-      {
         "name": "voicemaster",
-        "description": "configurar salas de voz temporárias com painel de botões",
+        "description": "salas de voz temporárias com painel de botões (em validação em servidor)",
         "category": "ADMIN",
         "categoryLabel": "Administração",
         "categoryEmoji": "⚙",
@@ -2846,6 +2600,128 @@
             "type": 8
           }
         ]
+      },
+      {
+        "name": "bar",
+        "description": "Bar Pandemonium: duelo Shot Trick contra a Femme Soule, com cartas, bebidas e níveis",
+        "category": "ECONOMY",
+        "categoryLabel": "Economia",
+        "categoryEmoji": "◉",
+        "cooldown": 0,
+        "userPermissions": [],
+        "botPermissions": [
+          "EmbedLinks"
+        ],
+        "file": "src/commands/economy/bar.js",
+        "mode": "slash",
+        "usage": "/bar",
+        "ephemeral": false,
+        "options": []
+      },
+      {
+        "name": "saldo",
+        "description": "cartão de saldo Obsessed com carteira e banco",
+        "category": "ECONOMY",
+        "categoryLabel": "Economia",
+        "categoryEmoji": "◉",
+        "cooldown": 0,
+        "userPermissions": [],
+        "botPermissions": [
+          "EmbedLinks"
+        ],
+        "file": "src/commands/economy/saldo.js",
+        "mode": "slash",
+        "usage": "/saldo",
+        "ephemeral": false,
+        "options": []
+      },
+      {
+        "name": "trabalhar",
+        "description": "trabalhe a cada 1h: conclua o pedido, ganhe gorjeta e suba de cargo",
+        "category": "ECONOMY",
+        "categoryLabel": "Economia",
+        "categoryEmoji": "◉",
+        "cooldown": 0,
+        "userPermissions": [],
+        "botPermissions": [
+          "EmbedLinks"
+        ],
+        "file": "src/commands/economy/trabalhar.js",
+        "mode": "slash",
+        "usage": "/trabalhar",
+        "ephemeral": false,
+        "options": []
+      },
+      {
+        "name": "economia",
+        "description": "ajuda e ranking da economia Obsessed",
+        "category": "ECONOMY",
+        "categoryLabel": "Economia",
+        "categoryEmoji": "◉",
+        "cooldown": 0,
+        "userPermissions": [],
+        "botPermissions": [
+          "EmbedLinks"
+        ],
+        "file": "src/commands/economy/economia.js",
+        "mode": "slash",
+        "usage": "/economia ajuda | /economia ranking",
+        "ephemeral": false,
+        "options": [
+          {
+            "name": "ajuda",
+            "description": "mostra os comandos de economia",
+            "required": false,
+            "type": 1
+          },
+          {
+            "name": "ranking",
+            "description": "top 10 moedas do servidor",
+            "required": false,
+            "type": 1
+          }
+        ]
+      },
+      {
+        "name": "painel",
+        "description": "painéis visuais de ticket e parceria com banner Obsessed",
+        "category": "UTILITY",
+        "categoryLabel": "Utilidades",
+        "categoryEmoji": "⚒",
+        "cooldown": 0,
+        "userPermissions": [],
+        "botPermissions": [
+          "EmbedLinks"
+        ],
+        "file": "src/commands/utility/painel.js",
+        "mode": "slash",
+        "usage": "/painel ticket | /painel parceria",
+        "ephemeral": false,
+        "options": [
+          {
+            "name": "tipo",
+            "description": "ticket ou parceria",
+            "required": false,
+            "type": 3
+          }
+        ]
+      },
+      {
+        "name": "comandos",
+        "description": "painel de comandos em Components V2, com Detalhes, selects e paginação",
+        "category": "UTILITY",
+        "categoryLabel": "Utilidades",
+        "categoryEmoji": "⚒",
+        "cooldown": 0,
+        "userPermissions": [],
+        "botPermissions": [
+          "EmbedLinks"
+        ],
+        "file": "src/commands/utility/comandos.js",
+        "mode": "slash",
+        "usage": "/comandos",
+        "ephemeral": false,
+        "options": []
       }
     ],
     "prefix": [
@@ -3478,23 +3354,6 @@
         ]
       },
       {
-        "name": "meme",
-        "description": "pega um meme aleatório",
-        "category": "FUN",
-        "categoryLabel": "Diversão",
-        "categoryEmoji": "☻",
-        "cooldown": 20,
-        "userPermissions": [],
-        "botPermissions": [
-          "EmbedLinks"
-        ],
-        "file": "src/commands/fun/meme.js",
-        "mode": "prefix",
-        "usage": "!meme [category]",
-        "aliases": [],
-        "subcommands": []
-      },
-      {
         "name": "snake",
         "description": "joga o jogo da cobrinha no discord",
         "category": "FUN",
@@ -3774,107 +3633,6 @@
         "subcommands": []
       },
       {
-        "name": "filter",
-        "description": "adiciona um filtro à imagem fornecida",
-        "category": "IMAGE",
-        "categoryLabel": "Imagem",
-        "categoryEmoji": "▣",
-        "cooldown": 5,
-        "userPermissions": [],
-        "botPermissions": [
-          "EmbedLinks",
-          "AttachFiles"
-        ],
-        "file": "src/commands/image/filters.js",
-        "mode": "prefix",
-        "usage": "!filter",
-        "aliases": [
-          "blur",
-          "brighten",
-          "burn",
-          "darken",
-          "distort",
-          "greyscale",
-          "invert",
-          "pixelate",
-          "sepia",
-          "sharpen",
-          "threshold"
-        ],
-        "subcommands": []
-      },
-      {
-        "name": "generator",
-        "description": "gera um meme para a imagem fornecida",
-        "category": "IMAGE",
-        "categoryLabel": "Imagem",
-        "categoryEmoji": "▣",
-        "cooldown": 1,
-        "userPermissions": [],
-        "botPermissions": [
-          "EmbedLinks",
-          "AttachFiles"
-        ],
-        "file": "src/commands/image/generators.js",
-        "mode": "prefix",
-        "usage": "!generator",
-        "aliases": [
-          "ad",
-          "affect",
-          "beautiful",
-          "bobross",
-          "challenger",
-          "confusedstonk",
-          "delete",
-          "dexter",
-          "facepalm",
-          "hitler",
-          "jail",
-          "jokeoverhead",
-          "karaba",
-          "kyon-gun",
-          "mms",
-          "notstonk",
-          "poutine",
-          "rip",
-          "shit",
-          "stonk",
-          "tattoo",
-          "thomas",
-          "trash",
-          "wanted",
-          "worthless"
-        ],
-        "subcommands": []
-      },
-      {
-        "name": "overlay",
-        "description": "adiciona uma sobreposição à imagem fornecida",
-        "category": "IMAGE",
-        "categoryLabel": "Imagem",
-        "categoryEmoji": "▣",
-        "cooldown": 5,
-        "userPermissions": [],
-        "botPermissions": [
-          "EmbedLinks",
-          "AttachFiles"
-        ],
-        "file": "src/commands/image/overlay.js",
-        "mode": "prefix",
-        "usage": "!overlay",
-        "aliases": [
-          "approved",
-          "brazzers",
-          "gay",
-          "halloween",
-          "rejected",
-          "thuglife",
-          "to-be-continued",
-          "wasted"
-        ],
-        "subcommands": []
-      },
-      {
         "name": "avatar",
         "description": "mostra informações do avatar de um usuário",
         "category": "INFORMATION",
@@ -4053,7 +3811,7 @@
       },
       {
         "name": "userinfo",
-        "description": "mostra informações sobre o usuário",
+        "description": "perfil do membro em containers: avatar, datas, barra e selects",
         "category": "INFORMATION",
         "categoryLabel": "Informação",
         "categoryEmoji": "☰",
@@ -4940,23 +4698,6 @@
         "subcommands": []
       },
       {
-        "name": "covid",
-        "description": "obter estatísticas da covid para um país",
-        "category": "UTILITY",
-        "categoryLabel": "Utilidades",
-        "categoryEmoji": "⚒",
-        "cooldown": 5,
-        "userPermissions": [],
-        "botPermissions": [
-          "EmbedLinks"
-        ],
-        "file": "src/commands/utility/covid.js",
-        "mode": "prefix",
-        "usage": "!covid <country>",
-        "aliases": [],
-        "subcommands": []
-      },
-      {
         "name": "github",
         "description": "mostra estatísticas do github de um usuário",
         "category": "UTILITY",
@@ -5025,41 +4766,6 @@
         "subcommands": []
       },
       {
-        "name": "pokedex",
-        "description": "mostra informações de pokémon",
-        "category": "UTILITY",
-        "categoryLabel": "Utilidades",
-        "categoryEmoji": "⚒",
-        "cooldown": 5,
-        "userPermissions": [],
-        "botPermissions": [
-          "EmbedLinks"
-        ],
-        "file": "src/commands/utility/pokedex.js",
-        "mode": "prefix",
-        "usage": "!pokedex <pokemon>",
-        "aliases": [],
-        "subcommands": []
-      },
-      {
-        "name": "proxies",
-        "description": "busca proxies. Tipos disponíveis: http, socks4, socks5",
-        "category": "UTILITY",
-        "categoryLabel": "Utilidades",
-        "categoryEmoji": "⚒",
-        "cooldown": 5,
-        "userPermissions": [],
-        "botPermissions": [
-          "EmbedLinks",
-          "AttachFiles"
-        ],
-        "file": "src/commands/utility/proxies.js",
-        "mode": "prefix",
-        "usage": "!proxies [type]",
-        "aliases": [],
-        "subcommands": []
-      },
-      {
         "name": "translate",
         "description": "traduz de um idioma para outro",
         "category": "UTILITY",
@@ -5096,25 +4802,8 @@
         "subcommands": []
       },
       {
-        "name": "weather",
-        "description": "obtém informações do clima",
-        "category": "UTILITY",
-        "categoryLabel": "Utilidades",
-        "categoryEmoji": "⚒",
-        "cooldown": 5,
-        "userPermissions": [],
-        "botPermissions": [
-          "EmbedLinks"
-        ],
-        "file": "src/commands/utility/weather.js",
-        "mode": "prefix",
-        "usage": "!weather <place>",
-        "aliases": [],
-        "subcommands": []
-      },
-      {
         "name": "voicemaster",
-        "description": "configurar salas de voz temporárias com painel de botões",
+        "description": "salas de voz temporárias com painel de botões (em validação em servidor)",
         "category": "ADMIN",
         "categoryLabel": "Administração",
         "categoryEmoji": "⚙",
@@ -5127,6 +4816,128 @@
         "mode": "prefix",
         "usage": "!voicemaster setup",
         "aliases": [],
+        "subcommands": []
+      },
+      {
+        "name": "bar",
+        "description": "Bar Pandemonium: duelo Shot Trick contra a Femme Soule, com cartas, bebidas e níveis",
+        "category": "ECONOMY",
+        "categoryLabel": "Economia",
+        "categoryEmoji": "◉",
+        "cooldown": 0,
+        "userPermissions": [],
+        "botPermissions": [
+          "EmbedLinks"
+        ],
+        "file": "src/commands/economy/bar.js",
+        "mode": "prefix",
+        "usage": "!bar",
+        "aliases": [],
+        "subcommands": []
+      },
+      {
+        "name": "saldo",
+        "description": "cartão de saldo Obsessed com carteira e banco",
+        "category": "ECONOMY",
+        "categoryLabel": "Economia",
+        "categoryEmoji": "◉",
+        "cooldown": 0,
+        "userPermissions": [],
+        "botPermissions": [
+          "EmbedLinks"
+        ],
+        "file": "src/commands/economy/saldo.js",
+        "mode": "prefix",
+        "usage": "!saldo",
+        "aliases": [],
+        "subcommands": []
+      },
+      {
+        "name": "trabalhar",
+        "description": "trabalhe a cada 1h: conclua o pedido, ganhe gorjeta e suba de cargo",
+        "category": "ECONOMY",
+        "categoryLabel": "Economia",
+        "categoryEmoji": "◉",
+        "cooldown": 0,
+        "userPermissions": [],
+        "botPermissions": [
+          "EmbedLinks"
+        ],
+        "file": "src/commands/economy/trabalhar.js",
+        "mode": "prefix",
+        "usage": "!trabalhar",
+        "aliases": [],
+        "subcommands": []
+      },
+      {
+        "name": "economia",
+        "description": "ajuda e ranking da economia Obsessed",
+        "category": "ECONOMY",
+        "categoryLabel": "Economia",
+        "categoryEmoji": "◉",
+        "cooldown": 0,
+        "userPermissions": [],
+        "botPermissions": [
+          "EmbedLinks"
+        ],
+        "file": "src/commands/economy/economia.js",
+        "mode": "prefix",
+        "usage": "!economia ajuda | !economia ranking",
+        "aliases": [],
+        "subcommands": [
+          {
+            "trigger": "ajuda",
+            "description": "mostra os comandos de economia"
+          },
+          {
+            "trigger": "ranking",
+            "description": "top 10 moedas do servidor"
+          }
+        ]
+      },
+      {
+        "name": "painel",
+        "description": "painéis visuais de ticket e parceria com banner Obsessed",
+        "category": "UTILITY",
+        "categoryLabel": "Utilidades",
+        "categoryEmoji": "⚒",
+        "cooldown": 0,
+        "userPermissions": [],
+        "botPermissions": [
+          "EmbedLinks"
+        ],
+        "file": "src/commands/utility/painel.js",
+        "mode": "prefix",
+        "usage": "!painel ticket | !painel parceria",
+        "aliases": [],
+        "subcommands": [
+          {
+            "trigger": "ticket",
+            "description": "painel de suporte (visual; canal de ticket em desenvolvimento)"
+          },
+          {
+            "trigger": "parceria",
+            "description": "painel de parceria"
+          }
+        ]
+      },
+      {
+        "name": "comandos",
+        "description": "painel de comandos em Components V2, com Detalhes, selects e paginação",
+        "category": "UTILITY",
+        "categoryLabel": "Utilidades",
+        "categoryEmoji": "⚒",
+        "cooldown": 0,
+        "userPermissions": [],
+        "botPermissions": [
+          "EmbedLinks"
+        ],
+        "file": "src/commands/utility/comandos.js",
+        "mode": "prefix",
+        "usage": "!comandos",
+        "aliases": [
+          "ajuda"
+        ],
         "subcommands": []
       }
     ]

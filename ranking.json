@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-27T13:18:04.714Z",
+  "atualizadoEm": "2026-12-27T19:36:02.190Z",
   "perfis": [
     {
       "posicao": 1,
@@ -91,8 +91,15 @@
     {
       "id": "999135117366788127",
       "nome": "MCB - Taverna MisTer",
-      "membros": 43
+      "membros": 43,
+      "icone": "https://cdn.discordapp.com/icons/999135117366788127/e5dae031ca3de46138ef0c7a8052657b.png?size=256"
+    },
+    {
+      "id": "1559310703217614980",
+      "nome": "Plataforma K",
+      "membros": 35,
+      "icone": "https://cdn.discordapp.com/icons/1559310703217614980/1f952d77bfa91d7d6c64edaeae605cfa.png?size=256"
     }
   ],
-  "totalMembros": 43
+  "totalMembros": 78
 }

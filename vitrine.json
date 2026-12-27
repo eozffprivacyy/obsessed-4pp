@@ -1,0 +1,29 @@
+{
+  "atualizadoEm": "2026-12-27T19:36:02.190Z",
+  "servidores": [
+    {
+      "id": "999135117366788127",
+      "nome": "MCB - Taverna MisTer",
+      "membros": 43,
+      "icone": "https://cdn.discordapp.com/icons/999135117366788127/e5dae031ca3de46138ef0c7a8052657b.png?size=256"
+    },
+    {
+      "id": "1559310703217614980",
+      "nome": "Plataforma K",
+      "membros": 35,
+      "icone": "https://cdn.discordapp.com/icons/1559310703217614980/1f952d77bfa91d7d6c64edaeae605cfa.png?size=256"
+    }
+  ],
+  "totalServidores": 2,
+  "totalMembros": 78,
+  "comandos": {
+    "prefixCount": 116,
+    "slashCount": 96,
+    "uniqueActiveCount": 119,
+    "disabledCategoryCount": 1,
+    "disabledByCategory": {
+      "TICKET": 2
+    },
+    "errors": []
+  }
+}

@@ -464,11 +464,11 @@
           <div class="mais-discovery">
             <h4>◎ Discovery</h4>
             <p>Conheça a comunidade com a Obsessed.</p>
-            <a class="mais-server" href="index.html#comunidades"><img src="https://cdn.discordapp.com/icons/999135117366788127/e5dae031ca3de46138ef0c7a8052657b.png?size=128" alt=""><span><b>MCB - Taverna MisTer</b><span>comunidade</span><span class="mais-tag">comunidade</span></span></a>
+            <span data-auto="mais-servidores"></span>
             <a class="mais-explorar" href="index.html#comunidades">Ver servidores reais →</a>
           </div>
           <div class="mais-links">
-            <a class="mais-link" href="index.html#comunidades"><span class="icone">▣</span><span><b>Servidores reais</b><p>MCB - Taverna MisTer.</p></span></a>
+            <a class="mais-link" href="index.html#comunidades"><span class="icone">▣</span><span><b>Servidores reais</b><p data-auto="servidores-nomes">Carregando servidores…</p></span></a>
             <a class="mais-link" href="index.html#recursos"><span class="icone">☰</span><span><b>Recursos</b><p>Conheça tudo o que a Obsessed pode fazer.</p></span></a>
             <a class="mais-link" href="index.html#faq"><span class="icone">?</span><span><b>Dúvidas frequentes</b><p>Encontre respostas para suas perguntas.</p></span></a>
             <a class="mais-link" href="https://discord.com/oauth2/authorize?client_id=1572934664937668721&permissions=8&scope=bot%20applications.commands" target="_blank" rel="noopener noreferrer"><span class="icone">✦</span><span><b>Comunidade</b><p>Converse com a gente no Discord.</p></span></a>
@@ -800,6 +800,14 @@
     });
     document.addEventListener("keydown", (e) => { if (e.key === "Escape") maisMenu.classList.remove("aberto"); });
   }
+</script>
+
+<script>
+(async()=>{try{const v=await (await fetch('vitrine.json')).json();const serv=v.servidores||[];
+document.querySelectorAll('[data-auto="servidores-nomes"]').forEach(e=>e.textContent=serv.map(g=>g.nome).join(' · ')+'.');
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+document.querySelectorAll('[data-auto="mais-servidores"]').forEach(e=>e.innerHTML=serv.map(g=>`<a class="mais-server" href="index.html#comunidades">${g.icone?`<img src="${esc(g.icone)}" alt="">`:''}<span><b>${esc(g.nome)}</b><span>${g.membros} membros</span><span class="mais-tag">comunidade</span></span></a>`).join(''));
+}catch(e){}})();
 </script>
 </body>
 </html>

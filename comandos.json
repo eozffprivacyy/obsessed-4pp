@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-28T19:16:40.389Z",
+  "generatedAt": "2026-12-28T19:47:56.759Z",
   "prefixDefault": "!",
   "summary": {
     "prefixCount": 126,
-    "slashCount": 100,
+    "slashCount": 97,
     "uniqueActiveCount": 129,
     "disabledCategoryCount": 1,
     "disabledByCategory": {
@@ -42,18 +42,11 @@
         "count": 9
       },
       {
-        "key": "FUN",
-        "label": "Diversão",
-        "description": "Brincadeiras, fatos e mini-atividades.",
-        "emoji": "☻",
-        "count": 5
-      },
-      {
         "key": "ECONOMY",
         "label": "Economia",
         "description": "Bar Pandemonium, saldo, trabalhar com minijogo, daily, banco, ajuda e ranking de economia.",
         "emoji": "◉",
-        "count": 12
+        "count": 18
       },
       {
         "key": "STATS",
@@ -116,7 +109,7 @@
         "label": "Utilidades",
         "description": "Painel de comandos V2, painéis, código Project-Space, parcerias, tradução, GitHub e IA Obsessed.",
         "emoji": "⚒",
-        "count": 13
+        "count": 9
       }
     ],
     "prefix": [
@@ -323,29 +316,6 @@
         "usage": "/analytics",
         "ephemeral": false,
         "options": []
-      },
-      {
-        "name": "animal",
-        "description": "mostra uma imagem de animal aleatória",
-        "category": "FUN",
-        "categoryLabel": "Diversão",
-        "categoryEmoji": "☻",
-        "cooldown": 5,
-        "userPermissions": [],
-        "botPermissions": [
-          "EmbedLinks"
-        ],
-        "mode": "slash",
-        "usage": "/animal <name>",
-        "ephemeral": false,
-        "options": [
-          {
-            "name": "name",
-            "description": "tipo de animal",
-            "required": true,
-            "type": 3
-          }
-        ]
       },
       {
         "name": "anti",
@@ -660,29 +630,6 @@
         "options": []
       },
       {
-        "name": "bigemoji",
-        "description": "ampliar um emoji",
-        "category": "UTILITY",
-        "categoryLabel": "Utilidades",
-        "categoryEmoji": "⚒",
-        "cooldown": 0,
-        "userPermissions": [],
-        "botPermissions": [
-          "EmbedLinks"
-        ],
-        "mode": "slash",
-        "usage": "/bigemoji <emoji>",
-        "ephemeral": false,
-        "options": [
-          {
-            "name": "emoji",
-            "description": "emoji para ampliar",
-            "required": true,
-            "type": 3
-          }
-        ]
-      },
-      {
         "name": "bot",
         "description": "comandos relacionados ao bot",
         "category": "INFORMATION",
@@ -757,6 +704,20 @@
         ]
       },
       {
+        "name": "colecao",
+        "description": "minha colecao de cartas",
+        "category": "ECONOMY",
+        "categoryLabel": "Economia",
+        "categoryEmoji": "◉",
+        "cooldown": 0,
+        "userPermissions": [],
+        "botPermissions": [],
+        "mode": "slash",
+        "usage": "/colecao",
+        "ephemeral": false,
+        "options": []
+      },
+      {
         "name": "comandos",
         "description": "painel de comandos",
         "category": "UTILITY",
@@ -820,6 +781,20 @@
         "options": []
       },
       {
+        "name": "devolver",
+        "description": "devolve carta ao dono original",
+        "category": "ECONOMY",
+        "categoryLabel": "Economia",
+        "categoryEmoji": "◉",
+        "cooldown": 0,
+        "userPermissions": [],
+        "botPermissions": [],
+        "mode": "slash",
+        "usage": "/devolver",
+        "ephemeral": false,
+        "options": []
+      },
+      {
         "name": "economia",
         "description": "ajuda e ranking da economia",
         "category": "ECONOMY",
@@ -868,29 +843,6 @@
             "description": "canal para enviar a mensagem embutida",
             "required": true,
             "type": 7
-          }
-        ]
-      },
-      {
-        "name": "facts",
-        "description": "mostra curiosidades aleatórias sobre animais",
-        "category": "FUN",
-        "categoryLabel": "Diversão",
-        "categoryEmoji": "☻",
-        "cooldown": 5,
-        "userPermissions": [],
-        "botPermissions": [
-          "EmbedLinks"
-        ],
-        "mode": "slash",
-        "usage": "/facts <name>",
-        "ephemeral": false,
-        "options": [
-          {
-            "name": "name",
-            "description": "tipo de animal",
-            "required": true,
-            "type": 3
           }
         ]
       },
@@ -1015,35 +967,6 @@
             "description": "ativado ou desativado",
             "required": true,
             "type": 3
-          }
-        ]
-      },
-      {
-        "name": "flip",
-        "description": "joga uma moeda ou mensagem",
-        "category": "FUN",
-        "categoryLabel": "Diversão",
-        "categoryEmoji": "☻",
-        "cooldown": 0,
-        "userPermissions": [],
-        "botPermissions": [
-          "EmbedLinks"
-        ],
-        "mode": "slash",
-        "usage": "/flip [coin] [text]",
-        "ephemeral": false,
-        "options": [
-          {
-            "name": "coin",
-            "description": "flip a coin",
-            "required": false,
-            "type": 1
-          },
-          {
-            "name": "text",
-            "description": "inverte a mensagem enviada",
-            "required": false,
-            "type": 1
           }
         ]
       },
@@ -1855,35 +1778,6 @@
         ]
       },
       {
-        "name": "paste",
-        "description": "Cole algo no sourceb.in",
-        "category": "UTILITY",
-        "categoryLabel": "Utilidades",
-        "categoryEmoji": "⚒",
-        "cooldown": 5,
-        "userPermissions": [],
-        "botPermissions": [
-          "EmbedLinks"
-        ],
-        "mode": "slash",
-        "usage": "/paste <title> <content>",
-        "ephemeral": false,
-        "options": [
-          {
-            "name": "title",
-            "description": "título para o seu conteúdo",
-            "required": true,
-            "type": 3
-          },
-          {
-            "name": "content",
-            "description": "conteúdo a ser postado no bin",
-            "required": true,
-            "type": 3
-          }
-        ]
-      },
-      {
         "name": "pause",
         "description": "pausa o player de música",
         "category": "MUSIC",
@@ -1894,6 +1788,22 @@
         "botPermissions": [],
         "mode": "slash",
         "usage": "/pause",
+        "ephemeral": false,
+        "options": []
+      },
+      {
+        "name": "perfil",
+        "description": "carta colecionavel Obsessed",
+        "category": "ECONOMY",
+        "categoryLabel": "Economia",
+        "categoryEmoji": "◉",
+        "cooldown": 0,
+        "userPermissions": [],
+        "botPermissions": [
+          "AttachFiles"
+        ],
+        "mode": "slash",
+        "usage": "/perfil",
         "ephemeral": false,
         "options": []
       },
@@ -2034,6 +1944,20 @@
         ]
       },
       {
+        "name": "rankingcartas",
+        "description": "ranking de colecionadores",
+        "category": "ECONOMY",
+        "categoryLabel": "Economia",
+        "categoryEmoji": "◉",
+        "cooldown": 0,
+        "userPermissions": [],
+        "botPermissions": [],
+        "mode": "slash",
+        "usage": "/rankingcartas",
+        "ephemeral": false,
+        "options": []
+      },
+      {
         "name": "react",
         "description": "reações de anime",
         "category": "ANIME",
@@ -2113,6 +2037,20 @@
         ]
       },
       {
+        "name": "resetar",
+        "description": "reseta cartas (Psycho+San)",
+        "category": "ECONOMY",
+        "categoryLabel": "Economia",
+        "categoryEmoji": "◉",
+        "cooldown": 0,
+        "userPermissions": [],
+        "botPermissions": [],
+        "mode": "slash",
+        "usage": "/resetar",
+        "ephemeral": false,
+        "options": []
+      },
+      {
         "name": "resetinvites",
         "description": "limpar os convites adicionados de um usuário",
         "category": "INVITE",
@@ -2148,6 +2086,22 @@
         "botPermissions": [],
         "mode": "slash",
         "usage": "/resume",
+        "ephemeral": false,
+        "options": []
+      },
+      {
+        "name": "roleta",
+        "description": "carta colecionavel Obsessed",
+        "category": "ECONOMY",
+        "categoryLabel": "Economia",
+        "categoryEmoji": "◉",
+        "cooldown": 0,
+        "userPermissions": [],
+        "botPermissions": [
+          "AttachFiles"
+        ],
+        "mode": "slash",
+        "usage": "/roleta",
         "ephemeral": false,
         "options": []
       },
@@ -2292,26 +2246,6 @@
             "type": 7
           }
         ]
-      },
-      {
-        "name": "snake",
-        "description": "joga o jogo da cobrinha no discord",
-        "category": "FUN",
-        "categoryLabel": "Diversão",
-        "categoryEmoji": "☻",
-        "cooldown": 300,
-        "userPermissions": [],
-        "botPermissions": [
-          "SendMessages",
-          "EmbedLinks",
-          "AddReactions",
-          "ReadMessageHistory",
-          "ManageMessages"
-        ],
-        "mode": "slash",
-        "usage": "/snake",
-        "ephemeral": false,
-        "options": []
       },
       {
         "name": "softban",
@@ -2542,29 +2476,6 @@
         ]
       },
       {
-        "name": "together",
-        "description": "discord together",
-        "category": "FUN",
-        "categoryLabel": "Diversão",
-        "categoryEmoji": "☻",
-        "cooldown": 0,
-        "userPermissions": [],
-        "botPermissions": [
-          "EmbedLinks"
-        ],
-        "mode": "slash",
-        "usage": "/together <type>",
-        "ephemeral": false,
-        "options": [
-          {
-            "name": "type",
-            "description": "type",
-            "required": true,
-            "type": 3
-          }
-        ]
-      },
-      {
         "name": "trabalhar",
         "description": "trabalhe a cada 1h e suba de cargo",
         "category": "ECONOMY",
@@ -2579,35 +2490,6 @@
         "usage": "/trabalhar",
         "ephemeral": false,
         "options": []
-      },
-      {
-        "name": "translate",
-        "description": "traduz de um idioma para outro",
-        "category": "UTILITY",
-        "categoryLabel": "Utilidades",
-        "categoryEmoji": "⚒",
-        "cooldown": 20,
-        "userPermissions": [],
-        "botPermissions": [
-          "EmbedLinks"
-        ],
-        "mode": "slash",
-        "usage": "/translate <language> <text>",
-        "ephemeral": false,
-        "options": [
-          {
-            "name": "language",
-            "description": "idioma de tradução",
-            "required": true,
-            "type": 3
-          },
-          {
-            "name": "text",
-            "description": "o texto que precisa de tradução",
-            "required": true,
-            "type": 3
-          }
-        ]
       },
       {
         "name": "trocar",
@@ -2712,29 +2594,6 @@
             "name": "reason",
             "description": "motivo do castigo",
             "required": false,
-            "type": 3
-          }
-        ]
-      },
-      {
-        "name": "urban",
-        "description": "pesquisa no urban dictionary",
-        "category": "UTILITY",
-        "categoryLabel": "Utilidades",
-        "categoryEmoji": "⚒",
-        "cooldown": 5,
-        "userPermissions": [],
-        "botPermissions": [
-          "EmbedLinks"
-        ],
-        "mode": "slash",
-        "usage": "/urban <word>",
-        "ephemeral": false,
-        "options": [
-          {
-            "name": "word",
-            "description": "a palavra cujo significado você quer buscar",
-            "required": true,
             "type": 3
           }
         ]

@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-27T19:36:00.507Z",
+  "generatedAt": "2026-12-28T19:16:40.389Z",
   "prefixDefault": "!",
   "summary": {
-    "prefixCount": 116,
-    "slashCount": 96,
-    "uniqueActiveCount": 119,
+    "prefixCount": 126,
+    "slashCount": 100,
+    "uniqueActiveCount": 129,
     "disabledCategoryCount": 1,
     "disabledByCategory": {
       "TICKET": 2
@@ -53,7 +53,7 @@
         "label": "Economia",
         "description": "Bar Pandemonium, saldo, trabalhar com minijogo, daily, banco, ajuda e ranking de economia.",
         "emoji": "◉",
-        "count": 8
+        "count": 12
       },
       {
         "key": "STATS",
@@ -167,7 +167,7 @@
         "label": "Economia",
         "description": "Bar Pandemonium, saldo, trabalhar com minijogo, daily, banco, ajuda e ranking de economia.",
         "emoji": "◉",
-        "count": 8
+        "count": 18
       },
       {
         "key": "STATS",
@@ -716,6 +716,22 @@
             "type": 1
           }
         ]
+      },
+      {
+        "name": "carta",
+        "description": "carta colecionavel Obsessed",
+        "category": "ECONOMY",
+        "categoryLabel": "Economia",
+        "categoryEmoji": "◉",
+        "cooldown": 0,
+        "userPermissions": [],
+        "botPermissions": [
+          "AttachFiles"
+        ],
+        "mode": "slash",
+        "usage": "/carta",
+        "ephemeral": false,
+        "options": []
       },
       {
         "name": "codigo",
@@ -2473,6 +2489,22 @@
         ]
       },
       {
+        "name": "summon",
+        "description": "invoca carta colecionavel de membro",
+        "category": "ECONOMY",
+        "categoryLabel": "Economia",
+        "categoryEmoji": "◉",
+        "cooldown": 0,
+        "userPermissions": [],
+        "botPermissions": [
+          "AttachFiles"
+        ],
+        "mode": "slash",
+        "usage": "/summon",
+        "ephemeral": false,
+        "options": []
+      },
+      {
         "name": "timeout",
         "description": "silencia o membro especificado",
         "category": "MODERATION",
@@ -2576,6 +2608,20 @@
             "type": 3
           }
         ]
+      },
+      {
+        "name": "trocar",
+        "description": "propoe troca de cartas",
+        "category": "ECONOMY",
+        "categoryLabel": "Economia",
+        "categoryEmoji": "◉",
+        "cooldown": 0,
+        "userPermissions": [],
+        "botPermissions": [],
+        "mode": "slash",
+        "usage": "/trocar",
+        "ephemeral": false,
+        "options": []
       },
       {
         "name": "unban",
@@ -2692,6 +2738,22 @@
             "type": 3
           }
         ]
+      },
+      {
+        "name": "vercard",
+        "description": "ver carta colecionavel",
+        "category": "ECONOMY",
+        "categoryLabel": "Economia",
+        "categoryEmoji": "◉",
+        "cooldown": 0,
+        "userPermissions": [],
+        "botPermissions": [
+          "AttachFiles"
+        ],
+        "mode": "slash",
+        "usage": "/vercard",
+        "ephemeral": false,
+        "options": []
       },
       {
         "name": "voice",
@@ -3288,6 +3350,22 @@
         "subcommands": []
       },
       {
+        "name": "carta",
+        "description": "carta colecionavel Obsessed",
+        "category": "ECONOMY",
+        "categoryLabel": "Economia",
+        "categoryEmoji": "◉",
+        "cooldown": 0,
+        "userPermissions": [],
+        "botPermissions": [
+          "AttachFiles"
+        ],
+        "mode": "prefix",
+        "usage": "!carta",
+        "aliases": [],
+        "subcommands": []
+      },
+      {
         "name": "channelinfo",
         "description": "mostra informações sobre um canal",
         "category": "INFORMATION",
@@ -3318,6 +3396,20 @@
         ],
         "mode": "prefix",
         "usage": "!codigo <codigo>",
+        "aliases": [],
+        "subcommands": []
+      },
+      {
+        "name": "colecao",
+        "description": "minha colecao de cartas",
+        "category": "ECONOMY",
+        "categoryLabel": "Economia",
+        "categoryEmoji": "◉",
+        "cooldown": 0,
+        "userPermissions": [],
+        "botPermissions": [],
+        "mode": "prefix",
+        "usage": "!colecao",
         "aliases": [],
         "subcommands": []
       },
@@ -3389,6 +3481,20 @@
         ],
         "mode": "prefix",
         "usage": "!deafen <ID|@member> [reason]",
+        "aliases": [],
+        "subcommands": []
+      },
+      {
+        "name": "devolver",
+        "description": "devolve carta ao dono original",
+        "category": "ECONOMY",
+        "categoryLabel": "Economia",
+        "categoryEmoji": "◉",
+        "cooldown": 0,
+        "userPermissions": [],
+        "botPermissions": [],
+        "mode": "prefix",
+        "usage": "!devolver",
         "aliases": [],
         "subcommands": []
       },
@@ -4288,6 +4394,22 @@
         "subcommands": []
       },
       {
+        "name": "perfil",
+        "description": "carta colecionavel Obsessed",
+        "category": "ECONOMY",
+        "categoryLabel": "Economia",
+        "categoryEmoji": "◉",
+        "cooldown": 0,
+        "userPermissions": [],
+        "botPermissions": [
+          "AttachFiles"
+        ],
+        "mode": "prefix",
+        "usage": "!perfil",
+        "aliases": [],
+        "subcommands": []
+      },
+      {
         "name": "ping",
         "description": "mostra o ping atual do bot com os servidores do Discord",
         "category": "INFORMATION",
@@ -4489,6 +4611,20 @@
         "subcommands": []
       },
       {
+        "name": "rankingcartas",
+        "description": "ranking de colecionadores",
+        "category": "ECONOMY",
+        "categoryLabel": "Economia",
+        "categoryEmoji": "◉",
+        "cooldown": 0,
+        "userPermissions": [],
+        "botPermissions": [],
+        "mode": "prefix",
+        "usage": "!rankingcartas",
+        "aliases": [],
+        "subcommands": []
+      },
+      {
         "name": "react",
         "description": "reações de anime",
         "category": "ANIME",
@@ -4546,6 +4682,20 @@
         ]
       },
       {
+        "name": "resetar",
+        "description": "reseta cartas (Psycho+San)",
+        "category": "ECONOMY",
+        "categoryLabel": "Economia",
+        "categoryEmoji": "◉",
+        "cooldown": 0,
+        "userPermissions": [],
+        "botPermissions": [],
+        "mode": "prefix",
+        "usage": "!resetar",
+        "aliases": [],
+        "subcommands": []
+      },
+      {
         "name": "resetinvites",
         "description": "limpar os convites adicionados de um usuário",
         "category": "INVITE",
@@ -4576,6 +4726,22 @@
         "botPermissions": [],
         "mode": "prefix",
         "usage": "!resume",
+        "aliases": [],
+        "subcommands": []
+      },
+      {
+        "name": "roleta",
+        "description": "carta colecionavel Obsessed",
+        "category": "ECONOMY",
+        "categoryLabel": "Economia",
+        "categoryEmoji": "◉",
+        "cooldown": 0,
+        "userPermissions": [],
+        "botPermissions": [
+          "AttachFiles"
+        ],
+        "mode": "prefix",
+        "usage": "!roleta",
         "aliases": [],
         "subcommands": []
       },
@@ -4840,6 +5006,22 @@
         ]
       },
       {
+        "name": "summon",
+        "description": "invoca carta colecionavel de membro",
+        "category": "ECONOMY",
+        "categoryLabel": "Economia",
+        "categoryEmoji": "◉",
+        "cooldown": 0,
+        "userPermissions": [],
+        "botPermissions": [
+          "AttachFiles"
+        ],
+        "mode": "prefix",
+        "usage": "!summon",
+        "aliases": [],
+        "subcommands": []
+      },
+      {
         "name": "timeout",
         "description": "silencia o membro especificado",
         "category": "MODERATION",
@@ -4909,6 +5091,20 @@
         "aliases": [
           "tr"
         ],
+        "subcommands": []
+      },
+      {
+        "name": "trocar",
+        "description": "propoe troca de cartas",
+        "category": "ECONOMY",
+        "categoryLabel": "Economia",
+        "categoryEmoji": "◉",
+        "cooldown": 0,
+        "userPermissions": [],
+        "botPermissions": [],
+        "mode": "prefix",
+        "usage": "!trocar",
+        "aliases": [],
         "subcommands": []
       },
       {
@@ -5034,6 +5230,22 @@
           "uinfo",
           "memberinfo"
         ],
+        "subcommands": []
+      },
+      {
+        "name": "vercard",
+        "description": "ver carta colecionavel",
+        "category": "ECONOMY",
+        "categoryLabel": "Economia",
+        "categoryEmoji": "◉",
+        "cooldown": 0,
+        "userPermissions": [],
+        "botPermissions": [
+          "AttachFiles"
+        ],
+        "mode": "prefix",
+        "usage": "!vercard",
+        "aliases": [],
         "subcommands": []
       },
       {

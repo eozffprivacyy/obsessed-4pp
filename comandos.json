@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-28T19:47:56.759Z",
+  "generatedAt": "2026-12-29T15:41:02.494Z",
   "prefixDefault": "!",
   "summary": {
-    "prefixCount": 126,
-    "slashCount": 97,
-    "uniqueActiveCount": 129,
+    "prefixCount": 127,
+    "slashCount": 98,
+    "uniqueActiveCount": 130,
     "disabledCategoryCount": 1,
     "disabledByCategory": {
       "TICKET": 2
@@ -46,7 +46,7 @@
         "label": "Economia",
         "description": "Bar Pandemonium, saldo, trabalhar com minijogo, daily, banco, ajuda e ranking de economia.",
         "emoji": "◉",
-        "count": 18
+        "count": 19
       },
       {
         "key": "STATS",
@@ -160,7 +160,7 @@
         "label": "Economia",
         "description": "Bar Pandemonium, saldo, trabalhar com minijogo, daily, banco, ajuda e ranking de economia.",
         "emoji": "◉",
-        "count": 18
+        "count": 19
       },
       {
         "key": "STATS",
@@ -1804,6 +1804,20 @@
         ],
         "mode": "slash",
         "usage": "/perfil",
+        "ephemeral": false,
+        "options": []
+      },
+      {
+        "name": "perfilbar",
+        "description": "perfil Pandemonium conquistas",
+        "category": "ECONOMY",
+        "categoryLabel": "Economia",
+        "categoryEmoji": "◉",
+        "cooldown": 0,
+        "userPermissions": [],
+        "botPermissions": [],
+        "mode": "slash",
+        "usage": "/perfilbar",
         "ephemeral": false,
         "options": []
       },
@@ -4265,6 +4279,20 @@
         ],
         "mode": "prefix",
         "usage": "!perfil",
+        "aliases": [],
+        "subcommands": []
+      },
+      {
+        "name": "perfilbar",
+        "description": "perfil Pandemonium conquistas",
+        "category": "ECONOMY",
+        "categoryLabel": "Economia",
+        "categoryEmoji": "◉",
+        "cooldown": 0,
+        "userPermissions": [],
+        "botPermissions": [],
+        "mode": "prefix",
+        "usage": "!perfilbar",
         "aliases": [],
         "subcommands": []
       },

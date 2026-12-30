@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-30T17:24:25.481Z",
+  "atualizadoEm": "2026-12-30T20:38:21.700Z",
   "servidores": [
     {
       "id": "999135117366788127",
@@ -10,12 +10,12 @@
     {
       "id": "1559310703217614980",
       "nome": "Plataforma K",
-      "membros": 37,
+      "membros": 38,
       "icone": "https://cdn.discordapp.com/icons/1559310703217614980/1f952d77bfa91d7d6c64edaeae605cfa.png?size=256"
     }
   ],
   "totalServidores": 2,
-  "totalMembros": 80,
+  "totalMembros": 81,
   "comandos": {
     "prefixCount": 127,
     "slashCount": 98,

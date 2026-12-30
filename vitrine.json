@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-30T20:38:21.700Z",
+  "atualizadoEm": "2026-12-30T21:36:27.755Z",
   "servidores": [
     {
       "id": "999135117366788127",
@@ -17,9 +17,9 @@
   "totalServidores": 2,
   "totalMembros": 81,
   "comandos": {
-    "prefixCount": 127,
+    "prefixCount": 128,
     "slashCount": 98,
-    "uniqueActiveCount": 130,
+    "uniqueActiveCount": 131,
     "disabledCategoryCount": 1,
     "disabledByCategory": {
       "TICKET": 2

@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-31T00:06:10.099Z",
+  "generatedAt": "2026-12-31T01:31:38.254Z",
   "prefixDefault": "!",
   "summary": {
     "prefixCount": 129,
-    "slashCount": 98,
+    "slashCount": 99,
     "uniqueActiveCount": 132,
     "disabledCategoryCount": 1,
     "disabledByCategory": {
@@ -40,6 +40,13 @@
         "description": "Rastreamento de convites e cargos por convites.",
         "emoji": "✉",
         "count": 9
+      },
+      {
+        "key": "FUN",
+        "label": "Diversão",
+        "description": "Brincadeiras, fatos e mini-atividades.",
+        "emoji": "☻",
+        "count": 1
       },
       {
         "key": "ECONOMY",
@@ -777,6 +784,25 @@
         ],
         "mode": "slash",
         "usage": "/daily",
+        "ephemeral": false,
+        "options": []
+      },
+      {
+        "name": "ddlc",
+        "description": "Doki Doki Literature Club jogável no Discord",
+        "category": "FUN",
+        "categoryLabel": "Diversão",
+        "categoryEmoji": "☻",
+        "cooldown": 0,
+        "userPermissions": [],
+        "botPermissions": [
+          "SendMessages",
+          "EmbedLinks",
+          "AttachFiles",
+          "ReadMessageHistory"
+        ],
+        "mode": "slash",
+        "usage": "/ddlc",
         "ephemeral": false,
         "options": []
       },

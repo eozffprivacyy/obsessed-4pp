@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T03:45:07.926Z",
+  "generatedAt": "2026-12-31T17:38:00.497Z",
   "prefixDefault": "!",
   "summary": {
     "prefixCount": 130,
@@ -1635,7 +1635,7 @@
       },
       {
         "name": "obsessed",
-        "description": "conversa com a IA Obsessed 4PP (dono e Fov rlk)",
+        "description": "conversa com a IA Obsessed 4PP",
         "category": "UTILITY",
         "categoryLabel": "Utilidades",
         "categoryEmoji": "⚒",
@@ -4211,7 +4211,7 @@
       },
       {
         "name": "obsessed",
-        "description": "conversa com a IA Obsessed 4PP (dono e Fov rlk)",
+        "description": "conversa com a IA Obsessed 4PP",
         "category": "UTILITY",
         "categoryLabel": "Utilidades",
         "categoryEmoji": "⚒",

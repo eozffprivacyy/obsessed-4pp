@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T18:01:11.563Z",
+  "generatedAt": "2026-12-31T18:07:02.354Z",
   "prefixDefault": "!",
   "summary": {
     "prefixCount": 131,
@@ -18,7 +18,7 @@
         "label": "Administração",
         "description": "Configurações gerais do servidor, prefixo, logs e boas-vindas.",
         "emoji": "⚙",
-        "count": 12
+        "count": 11
       },
       {
         "key": "ANIME",
@@ -46,7 +46,7 @@
         "label": "Diversão",
         "description": "Brincadeiras, fatos e mini-atividades.",
         "emoji": "☻",
-        "count": 2
+        "count": 3
       },
       {
         "key": "ECONOMY",
@@ -999,29 +999,6 @@
         ]
       },
       {
-        "name": "flagtranslation",
-        "description": "configurar tradução por bandeira no servidor",
-        "category": "ADMIN",
-        "categoryLabel": "Administração",
-        "categoryEmoji": "⚙",
-        "cooldown": 0,
-        "userPermissions": [
-          "ManageGuild"
-        ],
-        "botPermissions": [],
-        "mode": "slash",
-        "usage": "/flagtranslation <status>",
-        "ephemeral": true,
-        "options": [
-          {
-            "name": "status",
-            "description": "ativado ou desativado",
-            "required": true,
-            "type": 3
-          }
-        ]
-      },
-      {
         "name": "gamble",
         "description": "tente a sorte apostando",
         "category": "ECONOMY",
@@ -1908,6 +1885,24 @@
             "type": 3
           }
         ]
+      },
+      {
+        "name": "prototipo",
+        "description": "Mostra o protótipo Godot 2.5D do Buckshot e manda o projeto",
+        "category": "FUN",
+        "categoryLabel": "Diversão",
+        "categoryEmoji": "☻",
+        "cooldown": 0,
+        "userPermissions": [],
+        "botPermissions": [
+          "SendMessages",
+          "EmbedLinks",
+          "AttachFiles"
+        ],
+        "mode": "slash",
+        "usage": "/prototipo",
+        "ephemeral": false,
+        "options": []
       },
       {
         "name": "purge",

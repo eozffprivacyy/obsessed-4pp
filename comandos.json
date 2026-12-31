@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T23:55:08.535Z",
+  "generatedAt": "2026-12-31T00:06:10.099Z",
   "prefixDefault": "!",
   "summary": {
     "prefixCount": 129,
@@ -3341,7 +3341,7 @@
       },
       {
         "name": "ddlc",
-        "description": "Visual novel Doki Doki Pandemonium Club",
+        "description": "Doki Doki Literature Club jogável no Discord",
         "category": "FUN",
         "categoryLabel": "Diversão",
         "categoryEmoji": "☻",

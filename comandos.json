@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-31T17:38:00.497Z",
+  "generatedAt": "2026-12-31T18:01:11.563Z",
   "prefixDefault": "!",
   "summary": {
-    "prefixCount": 130,
+    "prefixCount": 131,
     "slashCount": 100,
-    "uniqueActiveCount": 133,
+    "uniqueActiveCount": 134,
     "disabledCategoryCount": 1,
     "disabledByCategory": {
       "TICKET": 2
@@ -153,7 +153,7 @@
         "label": "Diversão",
         "description": "Brincadeiras, fatos e mini-atividades.",
         "emoji": "☻",
-        "count": 7
+        "count": 8
       },
       {
         "key": "OWNER",
@@ -4433,6 +4433,28 @@
         "mode": "prefix",
         "usage": "!playlist <salvar|tocar|listar|apagar> [nome]",
         "aliases": [],
+        "subcommands": []
+      },
+      {
+        "name": "prototipo",
+        "description": "Mostra o protótipo Godot 2.5D do Buckshot e manda o projeto",
+        "category": "FUN",
+        "categoryLabel": "Diversão",
+        "categoryEmoji": "☻",
+        "cooldown": 0,
+        "userPermissions": [],
+        "botPermissions": [
+          "SendMessages",
+          "EmbedLinks",
+          "AttachFiles"
+        ],
+        "mode": "prefix",
+        "usage": "!prototipo",
+        "aliases": [
+          "godot",
+          "buckshot25d",
+          "prototipogodot"
+        ],
         "subcommands": []
       },
       {

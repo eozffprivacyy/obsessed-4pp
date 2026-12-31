@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-31T01:31:38.254Z",
+  "generatedAt": "2026-12-31T02:23:15.995Z",
   "prefixDefault": "!",
   "summary": {
-    "prefixCount": 129,
-    "slashCount": 99,
-    "uniqueActiveCount": 132,
+    "prefixCount": 130,
+    "slashCount": 100,
+    "uniqueActiveCount": 133,
     "disabledCategoryCount": 1,
     "disabledByCategory": {
       "TICKET": 2
@@ -46,7 +46,7 @@
         "label": "Diversão",
         "description": "Brincadeiras, fatos e mini-atividades.",
         "emoji": "☻",
-        "count": 1
+        "count": 2
       },
       {
         "key": "ECONOMY",
@@ -153,7 +153,7 @@
         "label": "Diversão",
         "description": "Brincadeiras, fatos e mini-atividades.",
         "emoji": "☻",
-        "count": 6
+        "count": 7
       },
       {
         "key": "OWNER",
@@ -668,6 +668,31 @@
             "description": "obtém o tempo de atividade do bot",
             "required": false,
             "type": 1
+          }
+        ]
+      },
+      {
+        "name": "buckshot",
+        "description": "Buckshot Roulette X1 contra outra pessoa",
+        "category": "FUN",
+        "categoryLabel": "Diversão",
+        "categoryEmoji": "☻",
+        "cooldown": 0,
+        "userPermissions": [],
+        "botPermissions": [
+          "SendMessages",
+          "EmbedLinks",
+          "AttachFiles"
+        ],
+        "mode": "slash",
+        "usage": "/buckshot <oponente>",
+        "ephemeral": false,
+        "options": [
+          {
+            "name": "oponente",
+            "description": "Pessoa que tu quer desafiar",
+            "required": true,
+            "type": 6
           }
         ]
       },
@@ -3245,6 +3270,26 @@
         "aliases": [
           "botstat",
           "botinfo"
+        ],
+        "subcommands": []
+      },
+      {
+        "name": "buckshot",
+        "description": "Buckshot Roulette X1 contra outra pessoa",
+        "category": "FUN",
+        "categoryLabel": "Diversão",
+        "categoryEmoji": "☻",
+        "cooldown": 0,
+        "userPermissions": [],
+        "botPermissions": [
+          "SendMessages",
+          "EmbedLinks",
+          "AttachFiles"
+        ],
+        "mode": "prefix",
+        "usage": "!buckshot",
+        "aliases": [
+          "buckshotroulette"
         ],
         "subcommands": []
       },

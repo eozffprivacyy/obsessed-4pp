@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T02:23:15.995Z",
+  "generatedAt": "2026-12-31T03:45:07.926Z",
   "prefixDefault": "!",
   "summary": {
     "prefixCount": 130,
@@ -673,7 +673,7 @@
       },
       {
         "name": "buckshot",
-        "description": "Buckshot Roulette X1 contra outra pessoa",
+        "description": "Buckshot Roulette X1 em 3 rounds contra outra pessoa",
         "category": "FUN",
         "categoryLabel": "Diversão",
         "categoryEmoji": "☻",
@@ -3275,7 +3275,7 @@
       },
       {
         "name": "buckshot",
-        "description": "Buckshot Roulette X1 contra outra pessoa",
+        "description": "Buckshot Roulette X1 em 3 rounds contra outra pessoa",
         "category": "FUN",
         "categoryLabel": "Diversão",
         "categoryEmoji": "☻",

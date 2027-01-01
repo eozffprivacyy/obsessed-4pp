@@ -18,9 +18,9 @@
     "catalogCommandsSlash": 100
   },
   "pricingBotConfirmedBRL": {
-    "mensal": { "label": "Mensal", "duration": "1 mês", "price": 20.00, "badge": "" },
-    "trimestral": { "label": "Trimestral", "duration": "3 meses", "price": 60.00, "badge": "" },
-    "anual": { "label": "Anual", "duration": "12 meses", "price": 210.00, "badge": "Economize Sob consulta" }
+    "mensal": { "label": "Mensal", "duration": "1 mês", "price": "Sob consulta", "badge": "" },
+    "trimestral": { "label": "Trimestral", "duration": "3 meses", "price": "Sob consulta", "badge": "" },
+    "anual": { "label": "Anual", "duration": "12 meses", "price": "Sob consulta", "badge": "Sob consulta" }
   },
   "originalImageUrls": {
     "botAvatar": "https://cdn.discordapp.com/avatars/1572934664937668721/fde5ad8c991cea2e311407d788278c5e.png?size=256",

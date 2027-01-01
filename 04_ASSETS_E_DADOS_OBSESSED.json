@@ -1,0 +1,112 @@
+{
+  "project": {
+    "name": "Obsessed Service Discord",
+    "botName": "Obsessed 4PP",
+    "aesthetic": "Femme Soule (preto, cinza e rosa)",
+    "baseSite": "https://eozffprivacyy.github.io/obsessed-4pp/",
+    "layoutReference": "https://larpbots.com/",
+    "oauth2Invite": "https://discord.com/oauth2/authorize?client_id=1572934664937668721&permissions=8&scope=bot%20applications.commands",
+    "supportDiscordInvite": "[INSERIR_LINK_CONVITE_DISCORD]",
+    "partnerUrl": "https://hacktheworld.lat/",
+    "knownBugToFix": "comandos.html requisita gif1.gif (HTTP 404); substituir pelo avatar oficial do bot."
+  },
+  "statsReal": {
+    "realGuilds": 2,
+    "totalMembersInRealGuilds": 83,
+    "catalogCommandsTotal": 134,
+    "catalogCommandsPrefix": 131,
+    "catalogCommandsSlash": 100
+  },
+  "pricingBotConfirmedBRL": {
+    "mensal": { "label": "Mensal", "duration": "1 mês", "price": 20.00, "badge": "" },
+    "trimestral": { "label": "Trimestral", "duration": "3 meses", "price": 60.00, "badge": "" },
+    "anual": { "label": "Anual", "duration": "12 meses", "price": 210.00, "badge": "Economize Sob consulta" }
+  },
+  "originalImageUrls": {
+    "botAvatar": "https://cdn.discordapp.com/avatars/1572934664937668721/fde5ad8c991cea2e311407d788278c5e.png?size=256",
+    "botBanner": "https://cdn.discordapp.com/banners/1572934664937668721/19cb719cb9de86021947471bb6ea0e81.png?size=1024",
+    "sanAvatar": "https://cdn.discordapp.com/avatars/1495422398122692891/08e1688dc252c6e1aa28ce35031e0379.png?size=256",
+    "sanBanner": "https://cdn.discordapp.com/banners/1495422398122692891/a_4ef6dee3c87782a0ba9329e3b62e77d5.gif?size=512",
+    "sanClanBadge": "https://cdn.discordapp.com/clan-badges/1483519604600082575/e0fb315519bcb35d53e4ac4fb5b81b8c.png?size=32",
+    "zffAvatarLive": "https://cdn.discordapp.com/avatars/1321935635631837208/34f81119744c45e0d643af70635dae9f.png?size=256",
+    "zffAvatarOldRanking": "https://cdn.discordapp.com/avatars/1321935635631837208/754a8723d35a97fa6f5287c7a27f5d2a.png?size=256",
+    "zffClanBadge": "https://cdn.discordapp.com/clan-badges/1532160310880768211/03265d08e992400057e83d993438ca96.png?size=32",
+    "guildMcb": "https://cdn.discordapp.com/icons/999135117366788127/e5dae031ca3de46138ef0c7a8052657b.png?size=256",
+    "guildPlataformaK": "https://cdn.discordapp.com/icons/1559310703217614980/1f952d77bfa91d7d6c64edaeae605cfa.png?size=256",
+    "swyAvatar": "https://cdn.discordapp.com/avatars/1572009827306184936/21f670c59a860a6ab1872d1c6a99b835.png?size=256",
+    "djjAvatar": "https://cdn.discordapp.com/avatars/1322519675703398503/62fcc4fc70e528c305976ec28ed0db2c.png?size=256",
+    "mrWestAvatar": "https://cdn.discordapp.com/avatars/1312163406400323584/1efdb7a393f2a5eaa0954dac5ecfd8ec.png?size=256",
+    "lynAvatar": "https://cdn.discordapp.com/avatars/1564904777878601754/d6dde3e72898967713f91383c53278fe.png?size=256",
+    "localExtractedInZip": [
+      "assets_originais/bot_avatar.png",
+      "assets_originais/bot_banner.png",
+      "assets_originais/san_avatar.png",
+      "assets_originais/san_banner.gif",
+      "assets_originais/san_clan_jk.png",
+      "assets_originais/zff_avatar_live.png",
+      "assets_originais/zff_avatar.png",
+      "assets_originais/zff_clan_mr.png",
+      "assets_originais/guild_mcb.png",
+      "assets_originais/guild_pk.png",
+      "assets_originais/swy_avatar.png",
+      "assets_originais/djj_avatar.png",
+      "assets_originais/hero_femme_soule.webp",
+      "assets_originais/bar_pandemonium.webp",
+      "assets_originais/hacktheworld_banner.webp"
+    ]
+  },
+  "realGuilds": [
+    { "id": "999135117366788127", "name": "MCB - Taverna MisTer", "members": 43 },
+    { "id": "1559310703217614980", "name": "Plataforma K", "members": 40 }
+  ],
+  "developersSchema": [
+    {
+      "id": "san",
+      "discordUserId": "1495422398122692891",
+      "syncEndpoint": "https://japi.rest/discord/v1/user/1495422398122692891",
+      "name": "𝐌͟ʀ S̷an Ϟ / Jokerzin !",
+      "handle": "@san_oficial",
+      "role": "Co-Founder & Lead Developer",
+      "status": "online",
+      "auraColor": "#a855f7",
+      "clanTag": "𝐉𝐊",
+      "clanBadgeUrl": "https://cdn.discordapp.com/clan-badges/1483519604600082575/e0fb315519bcb35d53e4ac4fb5b81b8c.png?size=32",
+      "nitro": true,
+      "createdAt": "19/04/2026",
+      "quote": "Construindo automações limpas e integrações rápidas.",
+      "bio": "Desenvolvedor focado em arquitetura de bots Discord, integrações de APIs, webhooks e painéis administrativos sob medida.",
+      "skills": ["Discord.js", "Integrações & APIs", "Webhooks", "UI / Painéis"],
+      "discord": "@san_oficial · 1495422398122692891",
+      "avatarUrl": "assets_originais/san_avatar.png",
+      "bannerUrl": "assets_originais/san_banner.gif"
+    },
+    {
+      "id": "zff",
+      "discordUserId": "1321935635631837208",
+      "syncEndpoint": "https://japi.rest/discord/v1/user/1321935635631837208",
+      "name": "⏣ 𝐌ʀ 𝐏𝐬𝐲𝐜𝐡𝐨 - 滅-𝐙𝐟𝐟",
+      "handle": "@eozffprivacy",
+      "role": "Founder & Bot Architect",
+      "status": "dnd",
+      "auraColor": "#ff5c8a",
+      "clanTag": "Mr",
+      "clanBadgeUrl": "https://cdn.discordapp.com/clan-badges/1532160310880768211/03265d08e992400057e83d993438ca96.png?size=32",
+      "nitro": false,
+      "createdAt": "26/12/2024",
+      "quote": "Obsessed 4PP · estética Femme Soule.",
+      "bio": "Criador da Obsessed 4PP. Responsável pela economia V2, Bar Pandemonium, IA !obsessed com memória, análises reais em MongoDB e identidade visual cinza, preto e rosa.",
+      "skills": ["Obsessed 4PP", "MongoDB", "IA com memória", "Components V2"],
+      "discord": "@eozffprivacy · 1321935635631837208",
+      "avatarUrl": "assets_originais/zff_avatar_live.png",
+      "bannerUrl": ""
+    }
+  ],
+  "contributorsDefault": [
+    { "id": "c1", "name": "HackTheWorld", "badge": "Parceira Oficial", "color": "#fb7185", "image": "assets_originais/hacktheworld_banner.webp", "desc": "Comunidade de hacking ético, labs CTF e Arena 1v1 — parceira oficial da Obsessed 4PP." },
+    { "id": "c2", "name": "MCB - Taverna MisTer", "badge": "Servidor Real", "color": "#ff5c8a", "image": "assets_originais/guild_mcb.png", "desc": "43 membros ativos ajudando a validar comandos, economia e ranking real." },
+    { "id": "c3", "name": "Plataforma K", "badge": "Servidor Real", "color": "#c084fc", "image": "assets_originais/guild_pk.png", "desc": "40 membros presentes nos testes contínuos do catálogo Obsessed 4PP." },
+    { "id": "c4", "name": "Swy", "badge": "Tester · Rank #2", "color": "#38bdf8", "image": "assets_originais/swy_avatar.png", "desc": "Destaque no leaderboard real (XP & call) apoiando testes de uso no dia a dia." },
+    { "id": "c5", "name": "D J.J", "badge": "Comunidade · Rank #3", "color": "#5eead4", "image": "assets_originais/djj_avatar.png", "desc": "Membro ativo no ranking dos servidores reais acompanhando atualizações." },
+    { "id": "c6", "name": "Sua vaga aqui", "badge": "Em aberto", "color": "#a1a1b0", "image": "", "desc": "Espaço reservado para novos testers, designers e moderadores da Obsessed." }
+  ]
+}

@@ -1905,7 +1905,7 @@
     }
 
     // ---------- ADMIN PANEL MODAL ----------
-    function openAdminModal(targetDev=null,targetSection=null){return; /* sem dashboard */ function _unused(){
+    function openAdminModal(){return;} function _adminUnused(){
       document.getElementById("adminModal").classList.remove("hidden");
       if (targetSection) admSection = targetSection;
       else if (targetDev) admSection = targetDev;

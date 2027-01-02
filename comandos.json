@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T18:07:02.354Z",
+  "generatedAt": "2027-01-02T02:18:15.407Z",
   "prefixDefault": "!",
   "summary": {
     "prefixCount": 131,
@@ -4728,7 +4728,7 @@
       },
       {
         "name": "roles",
-        "description": "postar painel de auto roles com banner e botões fora do container",
+        "description": "postar painel de cargos com banner, embeds por grupo e botões",
         "category": "ADMIN",
         "categoryLabel": "Administração",
         "categoryEmoji": "⚙",

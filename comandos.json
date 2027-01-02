@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2027-01-02T02:18:15.407Z",
+  "generatedAt": "2027-01-02T03:36:04.646Z",
   "prefixDefault": "!",
   "summary": {
-    "prefixCount": 131,
+    "prefixCount": 140,
     "slashCount": 100,
-    "uniqueActiveCount": 134,
+    "uniqueActiveCount": 143,
     "disabledCategoryCount": 1,
     "disabledByCategory": {
       "TICKET": 2
@@ -46,14 +46,14 @@
         "label": "Diversão",
         "description": "Brincadeiras, fatos e mini-atividades.",
         "emoji": "☻",
-        "count": 3
+        "count": 4
       },
       {
         "key": "ECONOMY",
         "label": "Economia",
         "description": "Bar Pandemonium, saldo, trabalhar com minijogo, daily, banco, ajuda e ranking de economia.",
         "emoji": "◉",
-        "count": 19
+        "count": 17
       },
       {
         "key": "STATS",
@@ -116,7 +116,7 @@
         "label": "Utilidades",
         "description": "Painel de comandos V2, painéis, código Project-Space, parcerias, tradução, GitHub e IA Obsessed.",
         "emoji": "⚒",
-        "count": 9
+        "count": 10
       }
     ],
     "prefix": [
@@ -153,7 +153,7 @@
         "label": "Diversão",
         "description": "Brincadeiras, fatos e mini-atividades.",
         "emoji": "☻",
-        "count": 8
+        "count": 16
       },
       {
         "key": "OWNER",
@@ -230,7 +230,7 @@
         "label": "Utilidades",
         "description": "Painel de comandos V2, painéis, código Project-Space, parcerias, tradução, GitHub e IA Obsessed.",
         "emoji": "⚒",
-        "count": 13
+        "count": 14
       }
     ]
   },
@@ -673,7 +673,7 @@
       },
       {
         "name": "buckshot",
-        "description": "Buckshot Roulette X1 em 3 rounds contra outra pessoa",
+        "description": "Buckshot Roulette (Solo vs Dealer IA ou X1 PvP com apostas)",
         "category": "FUN",
         "categoryLabel": "Diversão",
         "categoryEmoji": "☻",
@@ -685,20 +685,26 @@
           "AttachFiles"
         ],
         "mode": "slash",
-        "usage": "/buckshot <oponente>",
+        "usage": "/buckshot [oponente] [aposta]",
         "ephemeral": false,
         "options": [
           {
             "name": "oponente",
-            "description": "Pessoa que tu quer desafiar",
-            "required": true,
+            "description": "Pessoa para desafiar (vazio = Solo vs Dealer IA)",
+            "required": false,
             "type": 6
+          },
+          {
+            "name": "aposta",
+            "description": "Moedas para apostar (opcional)",
+            "required": false,
+            "type": 4
           }
         ]
       },
       {
         "name": "carta",
-        "description": "carta colecionavel Obsessed",
+        "description": "carta colecionável Obsessed (sua ou de outro membro)",
         "category": "ECONOMY",
         "categoryLabel": "Economia",
         "categoryEmoji": "◉",
@@ -708,9 +714,16 @@
           "AttachFiles"
         ],
         "mode": "slash",
-        "usage": "/carta",
+        "usage": "/carta [membro]",
         "ephemeral": false,
-        "options": []
+        "options": [
+          {
+            "name": "membro",
+            "description": "membro para ver a carta",
+            "required": false,
+            "type": 6
+          }
+        ]
       },
       {
         "name": "codigo",
@@ -737,7 +750,7 @@
       },
       {
         "name": "colecao",
-        "description": "minha colecao de cartas",
+        "description": "minha coleção de cartas",
         "category": "ECONOMY",
         "categoryLabel": "Economia",
         "categoryEmoji": "◉",
@@ -745,13 +758,20 @@
         "userPermissions": [],
         "botPermissions": [],
         "mode": "slash",
-        "usage": "/colecao",
+        "usage": "/colecao [membro]",
         "ephemeral": false,
-        "options": []
+        "options": [
+          {
+            "name": "membro",
+            "description": "membro para ver a coleção",
+            "required": false,
+            "type": 6
+          }
+        ]
       },
       {
         "name": "comandos",
-        "description": "painel de comandos",
+        "description": "painel interativo de comandos por categoria",
         "category": "UTILITY",
         "categoryLabel": "Utilidades",
         "categoryEmoji": "⚒",
@@ -841,9 +861,16 @@
         "userPermissions": [],
         "botPermissions": [],
         "mode": "slash",
-        "usage": "/devolver",
+        "usage": "/devolver <membro>",
         "ephemeral": false,
-        "options": []
+        "options": [
+          {
+            "name": "membro",
+            "description": "carta a devolver",
+            "required": true,
+            "type": 6
+          }
+        ]
       },
       {
         "name": "economia",
@@ -1000,7 +1027,7 @@
       },
       {
         "name": "gamble",
-        "description": "tente a sorte apostando",
+        "description": "tente a sorte apostando no caça-níquel",
         "category": "ECONOMY",
         "categoryLabel": "Economia",
         "categoryEmoji": "◉",
@@ -1134,6 +1161,29 @@
             "description": "edit a giveaway",
             "required": false,
             "type": 1
+          }
+        ]
+      },
+      {
+        "name": "help",
+        "description": "menu de ajuda de comandos",
+        "category": "UTILITY",
+        "categoryLabel": "Utilidades",
+        "categoryEmoji": "⚒",
+        "cooldown": 0,
+        "userPermissions": [],
+        "botPermissions": [
+          "EmbedLinks"
+        ],
+        "mode": "slash",
+        "usage": "/help [command]",
+        "ephemeral": false,
+        "options": [
+          {
+            "name": "command",
+            "description": "nome do comando",
+            "required": false,
+            "type": 3
           }
         ]
       },
@@ -1350,6 +1400,84 @@
             "description": "status da configuração",
             "required": true,
             "type": 3
+          }
+        ]
+      },
+      {
+        "name": "jogos",
+        "description": "central de jogos do Arcade Obsessed (8 minigames + placar)",
+        "category": "FUN",
+        "categoryLabel": "Diversão",
+        "categoryEmoji": "☻",
+        "cooldown": 0,
+        "userPermissions": [],
+        "botPermissions": [
+          "SendMessages",
+          "EmbedLinks"
+        ],
+        "mode": "slash",
+        "usage": "/jogos [menu] [blackjack] [velha] [snake] [campominado] [memoria] [forca] [termo] [trivia] [placar]",
+        "ephemeral": false,
+        "options": [
+          {
+            "name": "menu",
+            "description": "abre a central interativa de jogos",
+            "required": false,
+            "type": 1
+          },
+          {
+            "name": "blackjack",
+            "description": "jogue Blackjack (21) contra o Dealer",
+            "required": false,
+            "type": 1
+          },
+          {
+            "name": "velha",
+            "description": "jogue Jogo da Velha (Solo vs IA ou X1)",
+            "required": false,
+            "type": 1
+          },
+          {
+            "name": "snake",
+            "description": "jogue o Jogo da Cobrinha com botões",
+            "required": false,
+            "type": 1
+          },
+          {
+            "name": "campominado",
+            "description": "jogue Campo Minado interativo",
+            "required": false,
+            "type": 1
+          },
+          {
+            "name": "memoria",
+            "description": "jogue Jogo da Memória 4x4",
+            "required": false,
+            "type": 1
+          },
+          {
+            "name": "forca",
+            "description": "jogue Jogo da Forca PT-BR",
+            "required": false,
+            "type": 1
+          },
+          {
+            "name": "termo",
+            "description": "jogue Termo (Wordle PT-BR de 5 letras)",
+            "required": false,
+            "type": 1
+          },
+          {
+            "name": "trivia",
+            "description": "jogue Trivia / Quiz PT-BR com combo",
+            "required": false,
+            "type": 1
+          },
+          {
+            "name": "placar",
+            "description": "veja o ranking global ou por jogo do Arcade",
+            "required": false,
+            "type": 1
           }
         ]
       },
@@ -2097,20 +2225,6 @@
         ]
       },
       {
-        "name": "resetar",
-        "description": "reseta cartas (Psycho+San)",
-        "category": "ECONOMY",
-        "categoryLabel": "Economia",
-        "categoryEmoji": "◉",
-        "cooldown": 0,
-        "userPermissions": [],
-        "botPermissions": [],
-        "mode": "slash",
-        "usage": "/resetar",
-        "ephemeral": false,
-        "options": []
-      },
-      {
         "name": "resetinvites",
         "description": "limpar os convites adicionados de um usuário",
         "category": "INVITE",
@@ -2167,7 +2281,7 @@
       },
       {
         "name": "saldo",
-        "description": "veja seu saldo em cartao",
+        "description": "veja seu saldo em cartão",
         "category": "ECONOMY",
         "categoryLabel": "Economia",
         "categoryEmoji": "◉",
@@ -2484,7 +2598,7 @@
       },
       {
         "name": "summon",
-        "description": "invoca carta colecionavel de membro",
+        "description": "invoca carta colecionável de membro",
         "category": "ECONOMY",
         "categoryLabel": "Economia",
         "categoryEmoji": "◉",
@@ -2494,9 +2608,16 @@
           "AttachFiles"
         ],
         "mode": "slash",
-        "usage": "/summon",
+        "usage": "/summon [membro]",
         "ephemeral": false,
-        "options": []
+        "options": [
+          {
+            "name": "membro",
+            "description": "membro para invocar a carta",
+            "required": false,
+            "type": 6
+          }
+        ]
       },
       {
         "name": "timeout",
@@ -2553,7 +2674,7 @@
       },
       {
         "name": "trocar",
-        "description": "propoe troca de cartas",
+        "description": "propõe ou responde troca de cartas",
         "category": "ECONOMY",
         "categoryLabel": "Economia",
         "categoryEmoji": "◉",
@@ -2561,9 +2682,22 @@
         "userPermissions": [],
         "botPermissions": [],
         "mode": "slash",
-        "usage": "/trocar",
+        "usage": "/trocar [membro] [acao]",
         "ephemeral": false,
-        "options": []
+        "options": [
+          {
+            "name": "membro",
+            "description": "membro com quem trocar",
+            "required": false,
+            "type": 6
+          },
+          {
+            "name": "acao",
+            "description": "aceitar ou recusar uma proposta pendente",
+            "required": false,
+            "type": 3
+          }
+        ]
       },
       {
         "name": "unban",
@@ -2657,22 +2791,6 @@
             "type": 3
           }
         ]
-      },
-      {
-        "name": "vercard",
-        "description": "ver carta colecionavel",
-        "category": "ECONOMY",
-        "categoryLabel": "Economia",
-        "categoryEmoji": "◉",
-        "cooldown": 0,
-        "userPermissions": [],
-        "botPermissions": [
-          "AttachFiles"
-        ],
-        "mode": "slash",
-        "usage": "/vercard",
-        "ephemeral": false,
-        "options": []
       },
       {
         "name": "voice",
@@ -3234,6 +3352,26 @@
         "subcommands": []
       },
       {
+        "name": "blackjack",
+        "description": "jogue Blackjack (21) contra o Dealer com apostas opcionais",
+        "category": "FUN",
+        "categoryLabel": "Diversão",
+        "categoryEmoji": "☻",
+        "cooldown": 5,
+        "userPermissions": [],
+        "botPermissions": [
+          "SendMessages",
+          "EmbedLinks"
+        ],
+        "mode": "prefix",
+        "usage": "!blackjack [aposta]",
+        "aliases": [
+          "21",
+          "bj"
+        ],
+        "subcommands": []
+      },
+      {
         "name": "botinvite",
         "description": "fornece o convite do bot",
         "category": "INFORMATION",
@@ -3270,7 +3408,7 @@
       },
       {
         "name": "buckshot",
-        "description": "Buckshot Roulette X1 em 3 rounds contra outra pessoa",
+        "description": "Buckshot Roulette (Solo vs Dealer IA ou X1 PvP com apostas)",
         "category": "FUN",
         "categoryLabel": "Diversão",
         "categoryEmoji": "☻",
@@ -3282,15 +3420,35 @@
           "AttachFiles"
         ],
         "mode": "prefix",
-        "usage": "!buckshot",
+        "usage": "!buckshot [@oponente] [aposta]",
         "aliases": [
           "buckshotroulette"
         ],
         "subcommands": []
       },
       {
+        "name": "campominado",
+        "description": "jogue Campo Minado interativo com botões e recompensas",
+        "category": "FUN",
+        "categoryLabel": "Diversão",
+        "categoryEmoji": "☻",
+        "cooldown": 5,
+        "userPermissions": [],
+        "botPermissions": [
+          "SendMessages",
+          "EmbedLinks"
+        ],
+        "mode": "prefix",
+        "usage": "!campominado [facil|medio|dificil]",
+        "aliases": [
+          "minas",
+          "minesweeper"
+        ],
+        "subcommands": []
+      },
+      {
         "name": "carta",
-        "description": "carta colecionavel Obsessed",
+        "description": "carta colecionável Obsessed (sua ou de outro membro)",
         "category": "ECONOMY",
         "categoryLabel": "Economia",
         "categoryEmoji": "◉",
@@ -3300,7 +3458,7 @@
           "AttachFiles"
         ],
         "mode": "prefix",
-        "usage": "!carta",
+        "usage": "!carta [@membro]",
         "aliases": [],
         "subcommands": []
       },
@@ -3340,7 +3498,7 @@
       },
       {
         "name": "colecao",
-        "description": "minha colecao de cartas",
+        "description": "minha coleção de cartas",
         "category": "ECONOMY",
         "categoryLabel": "Economia",
         "categoryEmoji": "◉",
@@ -3348,13 +3506,13 @@
         "userPermissions": [],
         "botPermissions": [],
         "mode": "prefix",
-        "usage": "!colecao",
+        "usage": "!colecao [@membro]",
         "aliases": [],
         "subcommands": []
       },
       {
         "name": "comandos",
-        "description": "painel de comandos",
+        "description": "painel interativo de comandos por categoria",
         "category": "UTILITY",
         "categoryLabel": "Utilidades",
         "categoryEmoji": "⚒",
@@ -3366,7 +3524,6 @@
         "mode": "prefix",
         "usage": "!comandos",
         "aliases": [
-          "help",
           "ajuda"
         ],
         "subcommands": []
@@ -3455,7 +3612,7 @@
         "userPermissions": [],
         "botPermissions": [],
         "mode": "prefix",
-        "usage": "!devolver",
+        "usage": "!devolver <@membro>",
         "aliases": [],
         "subcommands": []
       },
@@ -3666,7 +3823,7 @@
       },
       {
         "name": "flip",
-        "description": "joga uma moeda ou mensagem",
+        "description": "joga cara ou coroa (com aposta opcional) ou inverte texto",
         "category": "FUN",
         "categoryLabel": "Diversão",
         "categoryEmoji": "☻",
@@ -3677,11 +3834,14 @@
         ],
         "mode": "prefix",
         "usage": "!flip",
-        "aliases": [],
+        "aliases": [
+          "moeda",
+          "caracoroa"
+        ],
         "subcommands": [
           {
-            "trigger": "coin",
-            "description": "joga uma moeda cara ou coroa"
+            "trigger": "coin [cara|coroa] [aposta]",
+            "description": "joga cara ou coroa com aposta opcional"
           },
           {
             "trigger": "text <input>",
@@ -3690,8 +3850,27 @@
         ]
       },
       {
+        "name": "forca",
+        "description": "jogue Jogo da Forca em português com categorias e dicas",
+        "category": "FUN",
+        "categoryLabel": "Diversão",
+        "categoryEmoji": "☻",
+        "cooldown": 5,
+        "userPermissions": [],
+        "botPermissions": [
+          "SendMessages",
+          "EmbedLinks"
+        ],
+        "mode": "prefix",
+        "usage": "!forca [animais|jogos|filmes|paises|comida|tecnologia]",
+        "aliases": [
+          "hangman"
+        ],
+        "subcommands": []
+      },
+      {
         "name": "gamble",
-        "description": "tente a sorte apostando",
+        "description": "tente a sorte apostando no caça-níquel",
         "category": "ECONOMY",
         "categoryLabel": "Economia",
         "categoryEmoji": "◉",
@@ -3701,9 +3880,11 @@
           "EmbedLinks"
         ],
         "mode": "prefix",
-        "usage": "!gamble <amount>",
+        "usage": "!gamble <quantia|tudo|metade>",
         "aliases": [
-          "slot"
+          "slot",
+          "slots",
+          "apostar"
         ],
         "subcommands": []
       },
@@ -3830,6 +4011,22 @@
         "subcommands": []
       },
       {
+        "name": "help",
+        "description": "menu de ajuda de comandos",
+        "category": "UTILITY",
+        "categoryLabel": "Utilidades",
+        "categoryEmoji": "⚒",
+        "cooldown": 0,
+        "userPermissions": [],
+        "botPermissions": [
+          "EmbedLinks"
+        ],
+        "mode": "prefix",
+        "usage": "!help [command]",
+        "aliases": [],
+        "subcommands": []
+      },
+      {
         "name": "invitecodes",
         "description": "lista todos os seus códigos de convite neste servidor",
         "category": "INVITE",
@@ -3952,6 +4149,26 @@
         "usage": "!invitetracker <ON|OFF>",
         "aliases": [
           "invitetracking"
+        ],
+        "subcommands": []
+      },
+      {
+        "name": "jogos",
+        "description": "central de jogos do Arcade Obsessed (8 minigames + placar)",
+        "category": "FUN",
+        "categoryLabel": "Diversão",
+        "categoryEmoji": "☻",
+        "cooldown": 0,
+        "userPermissions": [],
+        "botPermissions": [
+          "SendMessages",
+          "EmbedLinks"
+        ],
+        "mode": "prefix",
+        "usage": "!jogos [placar]",
+        "aliases": [
+          "arcade",
+          "games"
         ],
         "subcommands": []
       },
@@ -4124,6 +4341,25 @@
             "description": "define a ação a ser feita após o limite de avisos"
           }
         ]
+      },
+      {
+        "name": "memoria",
+        "description": "jogue Jogo da Memória 4x4 interativo com recompensas",
+        "category": "FUN",
+        "categoryLabel": "Diversão",
+        "categoryEmoji": "☻",
+        "cooldown": 5,
+        "userPermissions": [],
+        "botPermissions": [
+          "SendMessages",
+          "EmbedLinks"
+        ],
+        "mode": "prefix",
+        "usage": "!memoria",
+        "aliases": [
+          "memory"
+        ],
+        "subcommands": []
       },
       {
         "name": "modlog",
@@ -4760,7 +4996,7 @@
       },
       {
         "name": "saldo",
-        "description": "veja seu saldo em cartao",
+        "description": "veja seu saldo em cartão",
         "category": "ECONOMY",
         "categoryLabel": "Economia",
         "categoryEmoji": "◉",
@@ -4870,22 +5106,21 @@
       },
       {
         "name": "snake",
-        "description": "joga o jogo da cobrinha no discord",
+        "description": "joga o jogo da cobrinha moderno com botões e placar",
         "category": "FUN",
         "categoryLabel": "Diversão",
         "categoryEmoji": "☻",
-        "cooldown": 300,
+        "cooldown": 10,
         "userPermissions": [],
         "botPermissions": [
           "SendMessages",
-          "EmbedLinks",
-          "AddReactions",
-          "ReadMessageHistory",
-          "ManageMessages"
+          "EmbedLinks"
         ],
         "mode": "prefix",
-        "usage": "!snake",
-        "aliases": [],
+        "usage": "!snake [livre]",
+        "aliases": [
+          "cobrinha"
+        ],
         "subcommands": []
       },
       {
@@ -4934,8 +5169,7 @@
         "mode": "prefix",
         "usage": "!statstracking <on|off>",
         "aliases": [
-          "statssystem",
-          "statstracking"
+          "statssystem"
         ],
         "subcommands": []
       },
@@ -5020,7 +5254,7 @@
       },
       {
         "name": "summon",
-        "description": "invoca carta colecionavel de membro",
+        "description": "invoca carta colecionável de membro",
         "category": "ECONOMY",
         "categoryLabel": "Economia",
         "categoryEmoji": "◉",
@@ -5030,8 +5264,27 @@
           "AttachFiles"
         ],
         "mode": "prefix",
-        "usage": "!summon",
+        "usage": "!summon [@membro]",
         "aliases": [],
+        "subcommands": []
+      },
+      {
+        "name": "termo",
+        "description": "jogue Termo (Wordle PT-BR de 5 letras) com dicas e prêmios",
+        "category": "FUN",
+        "categoryLabel": "Diversão",
+        "categoryEmoji": "☻",
+        "cooldown": 5,
+        "userPermissions": [],
+        "botPermissions": [
+          "SendMessages",
+          "EmbedLinks"
+        ],
+        "mode": "prefix",
+        "usage": "!termo",
+        "aliases": [
+          "wordle"
+        ],
         "subcommands": []
       },
       {
@@ -5107,8 +5360,27 @@
         "subcommands": []
       },
       {
+        "name": "trivia",
+        "description": "quiz PT-BR com categorias, combo multiplicador e moedas",
+        "category": "FUN",
+        "categoryLabel": "Diversão",
+        "categoryEmoji": "☻",
+        "cooldown": 5,
+        "userPermissions": [],
+        "botPermissions": [
+          "SendMessages",
+          "EmbedLinks"
+        ],
+        "mode": "prefix",
+        "usage": "!trivia [games|anime|ciencia|tecnologia|geral]",
+        "aliases": [
+          "quiz"
+        ],
+        "subcommands": []
+      },
+      {
         "name": "trocar",
-        "description": "propoe troca de cartas",
+        "description": "propõe ou responde troca de cartas",
         "category": "ECONOMY",
         "categoryLabel": "Economia",
         "categoryEmoji": "◉",
@@ -5116,7 +5388,7 @@
         "userPermissions": [],
         "botPermissions": [],
         "mode": "prefix",
-        "usage": "!trocar",
+        "usage": "!trocar <@membro|aceitar|recusar>",
         "aliases": [],
         "subcommands": []
       },
@@ -5246,8 +5518,28 @@
         "subcommands": []
       },
       {
+        "name": "velha",
+        "description": "jogue Jogo da Velha (Solo vs IA ou X1 PvP com apostas)",
+        "category": "FUN",
+        "categoryLabel": "Diversão",
+        "categoryEmoji": "☻",
+        "cooldown": 5,
+        "userPermissions": [],
+        "botPermissions": [
+          "SendMessages",
+          "EmbedLinks"
+        ],
+        "mode": "prefix",
+        "usage": "!velha [@oponente|facil|medio|impossivel] [aposta]",
+        "aliases": [
+          "ttt",
+          "jogodavelha"
+        ],
+        "subcommands": []
+      },
+      {
         "name": "vercard",
-        "description": "ver carta colecionavel",
+        "description": "ver carta colecionável",
         "category": "ECONOMY",
         "categoryLabel": "Economia",
         "categoryEmoji": "◉",
@@ -5257,7 +5549,7 @@
           "AttachFiles"
         ],
         "mode": "prefix",
-        "usage": "!vercard",
+        "usage": "!vercard [@membro]",
         "aliases": [],
         "subcommands": []
       },

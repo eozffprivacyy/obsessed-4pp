@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-02T03:36:04.646Z",
+  "generatedAt": "2027-01-02T04:56:44.146Z",
   "prefixDefault": "!",
   "summary": {
     "prefixCount": 140,
@@ -704,7 +704,7 @@
       },
       {
         "name": "carta",
-        "description": "carta colecionável Obsessed (sua ou de outro membro)",
+        "description": "carta colecionável animada Obsessed (10 raridades)",
         "category": "ECONOMY",
         "categoryLabel": "Economia",
         "categoryEmoji": "◉",
@@ -714,7 +714,7 @@
           "AttachFiles"
         ],
         "mode": "slash",
-        "usage": "/carta [membro]",
+        "usage": "/carta [membro] [raridade]",
         "ephemeral": false,
         "options": [
           {
@@ -722,6 +722,12 @@
             "description": "membro para ver a carta",
             "required": false,
             "type": 6
+          },
+          {
+            "name": "raridade",
+            "description": "pré-visualizar uma das 10 molduras animadas",
+            "required": false,
+            "type": 3
           }
         ]
       },
@@ -3448,7 +3454,7 @@
       },
       {
         "name": "carta",
-        "description": "carta colecionável Obsessed (sua ou de outro membro)",
+        "description": "carta colecionável animada Obsessed (10 raridades)",
         "category": "ECONOMY",
         "categoryLabel": "Economia",
         "categoryEmoji": "◉",
@@ -3458,7 +3464,7 @@
           "AttachFiles"
         ],
         "mode": "prefix",
-        "usage": "!carta [@membro]",
+        "usage": "!carta [@membro] [raridade]",
         "aliases": [],
         "subcommands": []
       },

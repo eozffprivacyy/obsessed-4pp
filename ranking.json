@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2027-01-02T02:18:17.244Z",
+  "atualizadoEm": "2027-01-02T04:56:45.581Z",
   "perfis": [
     {
       "posicao": 1,
@@ -97,9 +97,9 @@
     {
       "id": "1559310703217614980",
       "nome": "Plataforma K",
-      "membros": 40,
+      "membros": 41,
       "icone": "https://cdn.discordapp.com/icons/1559310703217614980/1f952d77bfa91d7d6c64edaeae605cfa.png?size=256"
     }
   ],
-  "totalMembros": 83
+  "totalMembros": 84
 }
